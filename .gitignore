@@ -1,0 +1,45 @@
+# Dataset / video (tải lại từ nguồn chính thức, xem project/dataset.md)
+*.avi
+*.mp4
+*.mkv
+*.rar
+*.zip
+*.tar
+*.tar.gz
+data/
+datasets/
+
+# Checkpoint / trọng số mô hình (tải từ HF / Google Drive, xem project/environment.md)
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Kết quả lớn: đặc trưng, tensor trung gian. Giữ preds.pkl (logit ~1–2 MB/lần chạy) để tính lại metric.
+experiments/results/**/*.pkl
+!experiments/results/**/preds.pkl
+experiments/results/**/*.npy
+experiments/results/**/*.npz
+experiments/results/**/*.h5
+
+# Python / Jupyter / môi trường
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+wandb/
+
+# File tạm Office (xuất hiện khi đang mở file)
+~$*
+
+# Hệ điều hành
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Bí mật – KHÔNG BAO GIỜ commit
+.env
+kaggle.json
+*.token
