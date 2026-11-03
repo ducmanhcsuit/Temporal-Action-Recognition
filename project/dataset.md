@@ -26,6 +26,14 @@ Kay et al. 2017, arXiv 1705.06950: 400 lớp, 306.245 video. **Không tải** �
 |---|---|---|---|
 | Số file `.avi` | 13.320 | | |
 | Số lớp | 101 | | |
-| Dòng `val1.txt` của TC-CLIP | 3.783 | | |
+| Dòng `val1.txt` của TC-CLIP | 3.783 | 3.783 (file repo @ `8728fe4`) | 03/11/2026 |
 | Mọi video trong `val1.txt` tồn tại và decode được bằng decord | 100% | | |
-| Nguồn tải (chính thức / mirror – ghi URL) | | | |
+| Nguồn tải (chính thức / mirror – ghi URL) | chính thức `https://www.crcv.ucf.edu/data/UCF101/UCF101.rar` (HEAD 03/11/2026: 6.932.971.618 byte) hoặc Kaggle mirror có đủ 13.320 file | | |
+
+Các ô trống do notebook `experiments/notebooks/E001_E002_tcclip_zeroshot_kaggle.ipynb` điền, kết quả ở `results/E001/integrity.json`.
+
+Đã kiểm tra local (03/11/2026) bằng `experiments/scripts/make_ucf101_dev1000.py` trên `UCF101TrainTestSplits-RecognitionTask.zip` chính thức (sha256 `5c0d1a53…24bd27`):
+- `trainlist01.txt` có 9.537 dòng, `testlist01.txt` có 3.783 dòng.
+- Tập video trong `val1.txt` của TC-CLIP trùng đúng với `testlist01.txt`.
+- Nhãn của TC-CLIP = id trong `classInd.txt` − 1. Đã đối chiếu trên cả 3.783 video, không có video nào lệch.
+- Kết quả ghi ra `experiments/configs/ucf101_dev1000.txt`: 1.000 dòng, 101 lớp (91 lớp có 10 video, 10 lớp có 9 video), seed 0, không trùng testlist01, sha256 `fbf0c80a…0a5a95`.

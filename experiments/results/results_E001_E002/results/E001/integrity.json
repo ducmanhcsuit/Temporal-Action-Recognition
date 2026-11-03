@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-02",
+ "source": "Kaggle input /kaggle/input/datasets/pevogam/ucf101/UCF101/UCF-101 (13320 .avi, 13320 unique names)",
+ "num_avi": 13320,
+ "num_avi_expected": 13320,
+ "num_classes": 101,
+ "num_classes_expected": 101,
+ "val1_lines": 3783,
+ "val1_lines_expected": 3783,
+ "val1_missing": [],
+ "val1_decode_failed": [],
+ "val1_decode_ok_pct": 100.0,
+ "decode_check": "decord.VideoReader + get_batch([0, n//2, n-1])",
+ "decode_check_seconds": 72.3
+}

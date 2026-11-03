@@ -1,0 +1,15 @@
+#@package _global_
+# E002: TC-CLIP data config restricted to UCF101 split 1 test (3,783 videos).
+# Copy to tc-clip/configs/data/e002_ucf101_val1.yaml and select with `data=e002_ucf101_val1`.
+# Same fields as the ucf101_val1 entry of tc-clip configs/data/zero_shot_k400.yaml (commit 8728fe4),
+# without HMDB51 / K600 / splits 2-3.
+data:
+  test:
+    - name: ucf101_val
+      protocol: top1
+      dataset_list:
+      - dataset_name: ucf101_val1
+        root: ${ucf101.root}
+        num_classes: ${ucf101.num_classes.default}
+        label_file: ${ucf101.label_files.default}
+        ann_file: ${ucf101.ann_files.val1}

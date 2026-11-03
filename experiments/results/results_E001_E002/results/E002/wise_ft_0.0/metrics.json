@@ -1,0 +1,23 @@
+{
+ "exp_id": "E002",
+ "protocol": "zero-shot K400 -> UCF101 split1 test",
+ "top1": 81.15,
+ "top5": 96.85,
+ "top1_from_log": 81.153,
+ "num_videos": 3783,
+ "num_frames": 16,
+ "views": "2x1",
+ "input_size": 224,
+ "wise_ft": 0.0,
+ "precision": "fp16 torch.autocast (opt_level=O0; original repo: Apex O1)",
+ "test_batch_size": 8,
+ "seed": 1024,
+ "tcclip_commit": "8728fe4ca2b27f00e7235ed8f81f59cb933c8ed9",
+ "ckpt": "HF byminji/TC-CLIP@b6dba44770bf01c4814a7e602a971fa623eb30ad zero_shot_k400/zero_shot_k400_tc_clip.pth",
+ "ckpt_sha256": "5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "wall_time_s": 1275.7,
+ "wall_time_includes": "model build + checkpoint load + video decoding + 2-view inference",
+ "command": "cd /kaggle/tmp/tc-clip && torchrun --nproc_per_node=1 main.py -cn zero_shot data=e002_ucf101_val1 trainer=tc_clip eval=test resume=/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth output=/kaggle/working/results/E002/wise_ft_0.0 wise_ft=0.0 ucf101.root=/kaggle/tmp/ucf101_flat opt_level=O0 use_wandb=false test_batch_size=8 +amp_fp16=true +dump_preds=true +gather_filename=true"
+}

@@ -1,0 +1,15 @@
+{
+ "input_shape": [
+  2,
+  16,
+  3,
+  224,
+  224
+ ],
+ "logits_shape": [
+  2,
+  101
+ ],
+ "params_m": 127.48,
+ "peak_mem_gb": 1.2
+}

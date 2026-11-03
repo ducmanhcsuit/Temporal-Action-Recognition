@@ -1,0 +1,4 @@
+{
+ "tcclip_ckpt": "https://huggingface.co/byminji/TC-CLIP/resolve/b6dba44770bf01c4814a7e602a971fa623eb30ad/zero_shot_k400/zero_shot_k400_tc_clip.pth",
+ "clip_vit_b16": "downloaded by tc-clip (OpenAI URL)"
+}
