@@ -1,0 +1,18 @@
+{
+ "wise_ft": 0.0,
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "top1": [
+  81.18,
+  80.48,
+  79.36
+ ],
+ "mean": 80.34,
+ "std_ddof0": 0.75,
+ "std_ddof1": 0.92,
+ "paper_ref": "80.4 \u00b1 0.9 (wise_ft=0) / 82.9 \u00b1 0.6 (WE), TC-CLIP Table 2"
+}

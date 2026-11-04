@@ -1,0 +1,19 @@
+{
+ "model": "ViFi-CLIP",
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "top1": [
+  77.53,
+  76.73,
+  76.0
+ ],
+ "mean": 76.75,
+ "std_ddof0": 0.62,
+ "std_ddof1": 0.77,
+ "paper_ref": "76.8 \u00b1 0.7 (ViFi-CLIP paper Table 1, 32f single view, mean over 3 splits)",
+ "tcclip_table2_ref": "78.9 \u00b1 1.1 (TC-CLIP re-implementation, no WE; different protocol)"
+}
