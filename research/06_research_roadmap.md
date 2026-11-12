@@ -43,6 +43,8 @@ gantt
 | E008 | RQ6 | A+ vs A trên TC-CLIP; cùng lịch trên ViFi-CLIP (checkpoint zero-shot K400 – [chưa xác minh] có công bố) | M | 4 | ≈ 3 h |
 | E009 | RQ5 | Throughput đo thật cho 3–5 cấu hình tốt nhất | M | 4 | < 0,5 h |
 | E010 | RQ7 | HMDB51 zero-shot với cấu hình tốt nhất (cùng checkpoint) | T | 4 (hoặc 5) | ≈ 1 h |
+| E011 | RQ7 | Tải + kiểm tra HMDB51; TC-CLIP zero-shot HMDB51 split 1 (tham chiếu 54,2) để kiểm tra pipeline | M | 1–2 | ≈ 0,5 h |
+| E012 | RQ6–7 | Baseline ViFi-CLIP zero-shot (UCF101 + HMDB51 split 1; 16f và 32f; CLIP gốc làm mức sàn), điều kiện trước của E008. Checkpoint phải tải tay từ SharePoint | M | 1–2 | ≈ 1,5 h |
 
 Tổng Tuần 3–4 ≈ 12–16 giờ GPU → vừa hạn mức Kaggle nếu chạy 1 view và dùng lưới thu gọn. [Ước lượng, chưa xác minh]
 

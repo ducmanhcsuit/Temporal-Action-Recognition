@@ -1,0 +1,22 @@
+{
+ "uniform_vs_official": {
+  "n_videos": 48,
+  "max_abs_diff": 0.0,
+  "shape": [
+   16,
+   3,
+   224,
+   224
+  ]
+ },
+ "random_same_seed_max_abs_diff": 0.0,
+ "random_seed0_vs_seed1_frac_videos_different": 1.0,
+ "random_vs_uniform_frac_videos_different": 1.0,
+ "uniform_T4_shape": [
+  4,
+  3,
+  224,
+  224
+ ],
+ "pass": true
+}

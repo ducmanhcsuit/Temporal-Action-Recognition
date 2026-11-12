@@ -1,0 +1,15 @@
+#@package _global_
+# E011/E012: TC-CLIP data config restricted to HMDB51 split 1 test (1,530 videos).
+# Copy to tc-clip/configs/data/e011_hmdb51_val1.yaml and select with `data=e011_hmdb51_val1`.
+# Same fields as the hmdb51_val1 entry of tc-clip configs/data/zero_shot_k400.yaml (commit 8728fe4),
+# without UCF101 / K600 / splits 2-3.
+data:
+  test:
+    - name: hmdb51_val
+      protocol: top1
+      dataset_list:
+      - dataset_name: hmdb51_val1
+        root: ${hmdb51.root}
+        num_classes: ${hmdb51.num_classes.default}
+        label_file: ${hmdb51.label_files.default}
+        ann_file: ${hmdb51.ann_files.val1}

@@ -1,0 +1,42 @@
+{
+  "fields": [
+    {
+      "name": "source",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "url",
+      "type": "string",
+      "format": "uri"
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "format": "default"
+    },
+    {
+      "name": "related_paper",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "insight",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "type",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "reliability",
+      "type": "string",
+      "format": "default"
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

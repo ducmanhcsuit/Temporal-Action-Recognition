@@ -1,0 +1,195 @@
+id,tmp_id,tracks,dup_count,title,url
+L01,,"T3,T7",2,Leveraging Temporal Contextualization for Video Action Recognition (TC-CLIP),https://arxiv.org/abs/2404.09490
+L02,,T2,1,TempMe: Video Temporal Token Merging for Efficient Text-Video Retrieval,https://arxiv.org/abs/2409.01156
+L03,,T1,1,vid-TLDR: Training Free Token Merging for Light-weight Video Transformer,https://openaccess.thecvf.com/content/CVPR2024/html/Choi_vid-TLDR_Training_Free_Token_Merging_for_Light-weight_Video_Transformer_CVPR_2024_paper.html
+L04,,T1,1,Prune Spatio-temporal Tokens by Semantic-aware Temporal Accumulation (STA),https://openaccess.thecvf.com/content/ICCV2023/html/Ding_Prune_Spatio-temporal_Tokens_by_Semantic-aware_Temporal_Accumulation_ICCV_2023_paper.html
+L05,,T1,1,Token Merging: Your ViT But Faster (ToMe),https://arxiv.org/abs/2210.09461
+L06,,T1,1,"Video, How Do Your Tokens Merge?",https://openaccess.thecvf.com/content/CVPR2025W/eLVM/html/Pollard_Video_How_Do_Your_Tokens_Merge_CVPRW_2025_paper.html
+L07,,T1,1,Don't Look Twice: Faster Video Transformers with Run-Length Tokenization (RLT),https://proceedings.neurips.cc/paper_files/paper/2024/hash/3181db351fd3ced43cd589b0b572675d-Abstract-Conference.html
+L08,,T1,1,Efficient Video Transformers with Spatial-Temporal Token Selection (STTS),https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3837_ECCV_2022_paper.php
+L09,,"T1,T7",2,Principles of Visual Tokens for Efficient Video Understanding (LITE),https://openaccess.thecvf.com/content/ICCV2025/html/Hao_Principles_of_Visual_Tokens_for_Efficient_Video_Understanding_ICCV_2025_paper.html
+L10,,T1,1,Efficient Video Transformers via Spatial-temporal Token Merging for Action Recognition (STTM),https://doi.org/10.1145/3633781
+L11,,T2,1,TESTA: Temporal-Spatial Token Aggregation for Long-form Video-Language Understanding,https://aclanthology.org/2023.findings-emnlp.66/
+L12,,T1,1,Efficient Video Action Detection with Token Dropout and Context Refinement (EVAD),https://openaccess.thecvf.com/content/ICCV2023/html/Chen_Efficient_Video_Action_Detection_with_Token_Dropout_and_Context_Refinement_ICCV_2023_paper.html
+L13,,T5,1,FrameFusion: Combining Similarity and Importance for Video Token Reduction on Large Vision Language Models,https://arxiv.org/abs/2501.01986
+L14,,T5,1,Multi-Granular Spatio-Temporal Token Merging for Training-Free Acceleration of Video LLMs,https://arxiv.org/abs/2507.07990
+L15,,T5,1,DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models,https://arxiv.org/abs/2411.15024
+L16,,T5,1,PruneVid: Visual Token Pruning for Efficient Video Large Language Models,https://aclanthology.org/2025.findings-acl.1024/
+L17,,T5,1,FastVID: Dynamic Density Pruning for Fast Video Large Language Models,https://arxiv.org/abs/2503.11187
+L18,,T5,1,HoliTom: Holistic Token Merging for Fast Video Large Language Models,https://arxiv.org/abs/2505.21334
+L19,,T5,1,An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models (FastV),https://arxiv.org/abs/2403.06764
+L20,,T4,1,DynamicViT: Efficient Vision Transformers with Dynamic Token Sparsification,https://arxiv.org/abs/2106.02034
+L21,,T4,1,Not All Patches are What You Need: Expediting Vision Transformers via Token Reorganizations (EViT),https://openreview.net/forum?id=BjyvwnXXVn_
+L22,,T4,1,AdaViT: Adaptive Vision Transformers for Efficient Image Recognition,https://openaccess.thecvf.com/content/CVPR2022/html/Meng_AdaViT_Adaptive_Vision_Transformers_for_Efficient_Image_Recognition_CVPR_2022_paper.html
+L23,,T4,1,A-ViT: Adaptive Tokens for Efficient Vision Transformer,https://openaccess.thecvf.com/content/CVPR2022/html/Yin_A-ViT_Adaptive_Tokens_for_Efficient_Vision_Transformer_CVPR_2022_paper.html
+L24,,T4,1,Evo-ViT: Slow-Fast Token Evolution for Dynamic Vision Transformer,https://doi.org/10.1609/aaai.v36i3.20202
+L25,,T4,1,PPT: Token Pruning and Pooling for Efficient Vision Transformers,https://arxiv.org/abs/2310.01812
+L26,,T6,1,AdaFrame: Adaptive Frame Selection for Fast Video Recognition,https://arxiv.org/abs/1811.12432
+L27,,T6,1,SCSampler: Sampling Salient Clips From Video for Efficient Action Recognition,https://arxiv.org/abs/1904.04289
+L28,,T6,1,FrameExit: Conditional Early Exiting for Efficient Video Recognition,https://arxiv.org/abs/2104.13400
+L29,,T6,1,Adaptive Focus for Efficient Video Recognition (AdaFocus),https://arxiv.org/abs/2105.03245
+L30,,T6,1,AdaFocus V2: End-to-End Training of Spatial Dynamic Networks for Video Recognition,https://arxiv.org/abs/2112.14238
+L31,,T6,1,OCSampler: Compressing Videos to One Clip With Single-Step Sampling,https://arxiv.org/abs/2201.04388
+L32,,T6,1,AR-Net: Adaptive Frame Resolution for Efficient Action Recognition,https://arxiv.org/abs/2007.15796
+L33,,T7,1,Two-Stream Convolutional Networks for Action Recognition in Videos,https://papers.nips.cc/paper_files/paper/2014/hash/ca007296a63f7d1721a2399d56363022-Abstract.html
+L34,,T7,1,Temporal Segment Networks: Towards Good Practices for Deep Action Recognition (TSN),https://doi.org/10.1007/978-3-319-46484-8_2
+L35,,T7,1,TSM: Temporal Shift Module for Efficient Video Understanding,https://openaccess.thecvf.com/content_ICCV_2019/html/Lin_TSM_Temporal_Shift_Module_for_Efficient_Video_Understanding_ICCV_2019_paper.html
+L36,,T7,1,"Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset (I3D)",https://openaccess.thecvf.com/content_cvpr_2017/html/Carreira_Quo_Vadis_Action_CVPR_2017_paper.html
+L37,,T7,1,SlowFast Networks for Video Recognition,https://openaccess.thecvf.com/content_ICCV_2019/html/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.html
+L38,,T7,1,X3D: Expanding Architectures for Efficient Video Recognition,https://openaccess.thecvf.com/content_CVPR_2020/html/Feichtenhofer_X3D_Expanding_Architectures_for_Efficient_Video_Recognition_CVPR_2020_paper.html
+L39,,T7,1,Is Space-Time Attention All You Need for Video Understanding? (TimeSformer),https://proceedings.mlr.press/v139/bertasius21a.html
+L40,,T7,1,ViViT: A Video Vision Transformer,https://openaccess.thecvf.com/content/ICCV2021/html/Arnab_ViViT_A_Video_Vision_Transformer_ICCV_2021_paper.html
+L41,,T7,1,Video Swin Transformer,https://openaccess.thecvf.com/content/CVPR2022/html/Liu_Video_Swin_Transformer_CVPR_2022_paper.html
+L42,,T7,1,Multiscale Vision Transformers (MViT),https://openaccess.thecvf.com/content/ICCV2021/html/Fan_Multiscale_Vision_Transformers_ICCV_2021_paper.html
+L43,,T7,1,MViTv2: Improved Multiscale Vision Transformers for Classification and Detection,https://openaccess.thecvf.com/content/CVPR2022/html/Li_MViTv2_Improved_Multiscale_Vision_Transformers_for_Classification_and_Detection_CVPR_2022_paper.html
+L44,,T7,1,VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training,https://papers.nips.cc/paper_files/paper/2022/hash/416f9cb3276121c42eebb86352a4354a-Abstract-Conference.html
+L45,,T7,1,UniFormer: Unified Transformer for Efficient Spatial-Temporal Representation Learning,https://openreview.net/forum?id=nBU_u6DLvoK
+L46,,T7,1,UniFormerV2: Unlocking the Potential of Image ViTs for Video Understanding,https://openaccess.thecvf.com/content/ICCV2023/html/Li_UniFormerV2_Unlocking_the_Potential_of_Image_ViTs_for_Video_Understanding_ICCV_2023_paper.html
+L47,,T3,1,ActionCLIP: Adapting Language-Image Pretrained Models for Video Action Recognition,https://arxiv.org/abs/2109.08472
+L48,,T3,1,Expanding Language-Image Pretrained Models for General Video Recognition (X-CLIP),https://arxiv.org/abs/2208.02816
+L49,,"T3,T7",2,Fine-tuned CLIP Models are Efficient Video Learners (ViFi-CLIP),https://arxiv.org/abs/2212.03640
+L50,,T3,1,Frozen CLIP Models are Efficient Video Learners (EVL),https://arxiv.org/abs/2208.03550
+L51,,T3,1,ST-Adapter: Parameter-Efficient Image-to-Video Transfer Learning,https://arxiv.org/abs/2206.13559
+L52,,T3,1,AIM: Adapting Image Models for Efficient Video Action Recognition,https://openreview.net/forum?id=CIoSZ_HKHS7
+L53,,T3,1,Vita-CLIP: Video and Text Adaptive CLIP via Multimodal Prompting,https://arxiv.org/abs/2304.03307
+L54,,T3,1,Open-VCLIP: Transforming CLIP to an Open-vocabulary Video Model via Interpolated Weight Optimization,https://proceedings.mlr.press/v202/weng23b.html
+L55,,T3,1,OST: Refining Text Knowledge with Optimal Spatio-Temporal Descriptor for General Video Recognition,https://arxiv.org/abs/2312.00096
+L56,,T3,1,FROSTER: Frozen CLIP Is A Strong Teacher for Open-Vocabulary Action Recognition,https://openreview.net/forum?id=zYXFMeHRtO
+L57,,T3,1,"MAtch, eXpand and Improve: Unsupervised Finetuning for Zero-Shot Action Recognition with Language Knowledge (MAXI)",https://arxiv.org/abs/2303.08914
+L58,,T3,1,Revisiting Classifier: Transferring Vision-Language Models for Video Recognition (Text4Vis),https://arxiv.org/abs/2207.01297
+L59,,T3,1,What Can Simple Arithmetic Operations Do for Temporal Modeling? (ATM),https://arxiv.org/abs/2307.08908
+L60,,T7,1,UCF101: A Dataset of 101 Human Actions Classes From Videos in The Wild,https://arxiv.org/abs/1212.0402
+L61,,T7,1,The Kinetics Human Action Video Dataset,https://arxiv.org/abs/1705.06950
+L62,,T7,1,HMDB: A Large Video Database for Human Motion Recognition,https://doi.org/10.1109/ICCV.2011.6126543
+L63,,T7,1,"The ""something something"" video database for learning and evaluating visual common sense",https://openaccess.thecvf.com/content_iccv_2017/html/Goyal_The_Something_Something_ICCV_2017_paper.html
+L64,T6-15,T6,1,"Sample Less, Learn More: Efficient Action Recognition via Frame Feature Restoration (SLLM)",https://doi.org/10.1145/3581783.3611696
+L65,T2-10,"T1,T2,T3,T6",4,Dynamic and Compressive Adaptation of Transformers From Images to Videos (InTI),https://arxiv.org/abs/2408.06840
+L66,T2-11,"T2,T3,T4",3,ResidualViT for Efficient Temporally Dense Video Encoding,https://arxiv.org/abs/2509.13255
+L67,T1-02,"T1,T2,T5",3,EarlyTom: Early Token Compression Completes Fast Video Understanding,https://openaccess.thecvf.com/content/CVPR2026/html/Wang_EarlyTom_Early_Token_Compression_Completes_Fast_Video_Understanding_CVPR_2026_paper.html
+L68,T5-02,T5,1,Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models (AOT),https://arxiv.org/abs/2603.01400
+L69,T3-01,T3,1,MoTE: Reconciling Generalization with Specialization for Visual-Language to Video Knowledge Transfer,https://arxiv.org/abs/2410.10589
+L70,T3-04,T3,1,BDC-CLIP: Brownian Distance Covariance for Adapting CLIP to Action Recognition,https://proceedings.mlr.press/v267/long25a.html
+L71,T3-02,T3,1,Building a Multi-modal Spatiotemporal Expert for Zero-shot Action Recognition with CLIP (STDD),https://arxiv.org/abs/2412.09895
+L72,T2-01,"T2,T3,T6",3,Is Temporal Prompting All We Need For Limited Labeled Action Recognition? (TP-CLIP),https://arxiv.org/abs/2504.01890
+L73,T3-07,T3,1,Spatio-Temporal Similarity Volume Aggregation for Open-Vocabulary Action Recognition (SimVA),https://arxiv.org/abs/2605.23288
+L74,T7-12,T7,1,Learning Transferable Visual Models From Natural Language Supervision (CLIP),https://proceedings.mlr.press/v139/radford21a.html
+L75,T6-03,T6,1,MGSampler: An Explainable Sampling Strategy for Video Action Recognition,https://arxiv.org/abs/2104.09952
+L76,T6-02,T6,1,Frame Flexible Network,https://arxiv.org/abs/2303.14817
+L77,T6-01,T6,1,Search-Map-Search: A Frame Selection Paradigm for Action Recognition,https://arxiv.org/abs/2304.10316
+L78,T6-20,T6,1,Scalable Frame Sampling for Video Classification: A Semi-Optimal Policy Approach with Reduced Search Space (SOSampler),https://arxiv.org/abs/2409.05260
+L79,T4-08,T4,1,Adaptive Token Sampling for Efficient Vision Transformers (ATS),https://doi.org/10.1007/978-3-031-20083-0_24
+L80,T6-18,"T1,T6",2,Eventful Transformers: Leveraging Temporal Redundancy in Vision Transformers,https://arxiv.org/abs/2308.13494
+L81,T2-02,T2,1,Déjà Vu: Efficient Video-Language Query Engine with Learning-based Inter-Frame Computation Reuse,https://arxiv.org/abs/2506.14107
+L82,T4-05,T4,1,Beyond Attentive Tokens: Incorporating Token Importance and Diversity for Efficient Vision Transformers (BAT),https://openaccess.thecvf.com/content/CVPR2023/html/Long_Beyond_Attentive_Tokens_Incorporating_Token_Importance_and_Diversity_for_Efficient_CVPR_2023_paper.html
+L83,T4-02,T4,1,Joint Token Pruning and Squeezing Towards More Aggressive Compression of Vision Transformers (TPS),https://openaccess.thecvf.com/content/CVPR2023/html/Wei_Joint_Token_Pruning_and_Squeezing_Towards_More_Aggressive_Compression_of_CVPR_2023_paper.html
+L84,T4-18,"T1,T4",2,Memory Consolidation Enables Long-Context Video Understanding (MC-ViT),https://arxiv.org/abs/2402.05861
+L85,T4-01,T4,1,Token Fusion: Bridging the Gap Between Token Pruning and Token Merging (ToFu),https://openaccess.thecvf.com/content/WACV2024/html/Kim_Token_Fusion_Bridging_the_Gap_Between_Token_Pruning_and_Token_WACV_2024_paper.html
+L86,T5-23,T5,1,DyMU: Dynamic Merging and Virtual Unmerging for Efficient Variable-Length VLMs,https://arxiv.org/abs/2504.17040
+L87,T4-14,T4,1,Frequency-Aware Token Reduction for Efficient Vision Transformer,https://arxiv.org/abs/2511.21477
+L88,T3-09,"T1,T3",2,Is Less More? Exploring Token Condensation as Training-free Test-time Adaptation (TCA),https://arxiv.org/abs/2410.14729
+L89,T5-10,T5,1,LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models,https://openaccess.thecvf.com/content/ICCV2025/html/Shang_LLaVA-PruMerge_Adaptive_Token_Reduction_for_Efficient_Large_Multimodal_Models_ICCV_2025_paper.html
+L90,T5-09,T5,1,VisionZip: Longer is Better but Not Necessary in Vision Language Models,https://arxiv.org/abs/2412.04467
+L91,T5-25,T5,1,iLLaVA: An Image is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models,https://arxiv.org/abs/2412.06263
+L92,T1-03,T1,1,MaMe: Matrix-Based Token Merging,https://openaccess.thecvf.com/content/CVPR2026F/html/Huo_MaMe_Matrix-Based_Token_Merging_CVPRF_2026_paper.html
+L93,T1-04,"T1,T4",2,Representation Shift: Unifying Token Compression with FlashAttention,https://openaccess.thecvf.com/content/ICCV2025/html/Choi_Representation_Shift_Unifying_Token_Compression_with_FlashAttention_ICCV_2025_paper.html
+L94,T5-17,T5,1,Stop Looking for “Important Tokens” in Multimodal Language Models: Duplication Matters More (DART),https://aclanthology.org/2025.emnlp-main.505/
+L95,T4-06,T4,1,Token Cropr: Faster ViTs for Quite a Few Tasks,https://openaccess.thecvf.com/content/CVPR2025/html/Bergner_Token_Cropr_Faster_ViTs_for_Quite_a_Few_Tasks_CVPR_2025_paper.html
+L96,T5-20,T5,1,HiPrune: Hierarchical Attention for Efficient Token Pruning in Vision-Language Models,https://aclanthology.org/2026.findings-acl.162/
+L97,T5-08,T5,1,QuietPrune: Query-Guided Early Token Pruning for Vision-Language Models,https://openaccess.thecvf.com/content/CVPR2026/html/Gao_QuietPrune_Query-Guided_Early_Token_Pruning_for_Vision-Language_Models_CVPR_2026_paper.html
+L98,T6-05,T6,1,BOLT: Boost Large Vision-Language Model Without Training for Long-form Video Understanding,https://arxiv.org/abs/2503.21483
+L99,T5-18,T5,1,METok: Multi-Stage Event-based Token Compression for Efficient Long Video Understanding,https://aclanthology.org/2025.emnlp-main.954/
+L100,T5-03,T5,1,Accelerating Streaming Video Large Language Models via Hierarchical Token Compression (STC),https://arxiv.org/abs/2512.00891
+L101,T6-07,T6,1,MaxInfo: A Training-Free Key-Frame Selection Method Using Maximum Volume for Enhanced Video Understanding,https://arxiv.org/abs/2502.03183
+L102,T5-26,T5,1,SURGE: Surprise-Guided Token Reduction for Efficient Video Understanding with VLMs,https://openreview.net/forum?id=rCFPSIjqMf
+L103,T5-04,T5,1,Unified Spatiotemporal Token Compression for Video-LLMs at Ultra-Low Retention,https://arxiv.org/abs/2603.21957
+L104,T7-04,"T6,T7",2,What Makes a Video a Video: Analyzing Temporal Information in Video Understanding Models and Datasets,https://openaccess.thecvf.com/content_cvpr_2018/html/Huang_What_Makes_a_CVPR_2018_paper.html
+L105,T7-02,T7,1,Why Can't I Dance in the Mall? Learning to Mitigate Scene Bias in Action Recognition,https://arxiv.org/abs/1912.05534
+L106,T7-05,T7,1,The Efficiency Misnomer,https://openreview.net/forum?id=iulEMLYh1uR
+L107,T6-04,"T2,T6",2,An Empirical Study of Frame Selection for Text-to-Video Retrieval,https://aclanthology.org/2023.findings-emnlp.455
+L108,T7-06,"T4,T7",2,Which Tokens to Use? Investigating Token Reduction in Vision Transformers,https://openaccess.thecvf.com/content/ICCV2023W/NIVT/html/Haurum_Which_Tokens_to_Use_Investigating_Token_Reduction_in_Vision_Transformers_ICCVW_2023_paper.html
+L109,T4-11,T4,1,Vision Transformers Need Registers,https://openreview.net/forum?id=2dnO3LLiJ1
+L110,T5-14,T5,1,Feather the Throttle: Revisiting Visual Token Pruning for Vision-Language Model Acceleration,https://openaccess.thecvf.com/content/ICCV2025/html/Endo_Feather_the_Throttle_Revisiting_Visual_Token_Pruning_for_Vision-Language_Model_ICCV_2025_paper.html
+L111,T4-12,T4,1,Vision Transformers Don't Need Trained Registers,https://openreview.net/forum?id=bA02DmQN5d
+L112,T5-27,"T5,T7",2,Are We Using the Right Benchmark: An Evaluation Framework for Visual Token Compression Methods,https://aclanthology.org/2026.acl-long.195/
+L113,T5-34,T5,1,Rethinking Visual Token Compression for Video Large Language Models: A Simple Yet Strong Baseline (SimpleCluster),https://arxiv.org/abs/2609.35394
+L114,T5-07,T5,1,When Token Pruning is Worse than Random: Understanding Visual Token Information in VLLMs,https://arxiv.org/abs/2512.07580
+L115,T7-07,"T5,T7",2,Token Pruning in Multimodal Large Language Models: Are We Solving the Right Problem?,https://aclanthology.org/2025.findings-acl.802/
+L116,T7-01,T7,1,RESOUND: Towards Action Recognition without Representation Bias,https://doi.org/10.1007/978-3-030-01231-1_32
+L117,T7-09,"T6,T7",2,Only Time Can Tell: Discovering Temporal Data for Temporal Modeling,https://openaccess.thecvf.com/content/WACV2021/html/Sevilla-Lara_Only_Time_Can_Tell_Discovering_Temporal_Data_for_Temporal_Modeling_WACV_2021_paper.html
+L118,T3-06,T3,1,Effectiveness of Max-Pooling for Fine-Tuning CLIP on Videos,https://openaccess.thecvf.com/content/CVPR2025W/eLVM/html/Zohra_Effectiveness_of_Max-Pooling_for_Fine-Tuning_CLIP_on_Videos_CVPRW_2025_paper.html
+L119,T3-03,T3,1,Learning to Generalize without Bias for Open-Vocabulary Action Recognition (Open-MeDe),https://arxiv.org/abs/2502.20158
+L120,T3-18,T3,1,T2L: Efficient Zero-Shot Action Recognition with Temporal Token Learning (arXiv v1-v2 title: EZ-CLIP),https://arxiv.org/abs/2312.08010
+L121,T3-12,T3,1,The Role of Video Generation in Enhancing Data-Limited Action Understanding,https://arxiv.org/abs/2505.19495
+L122,T4-17,T4,1,LookupViT: Compressing Visual Information to a Limited Number of Tokens,https://arxiv.org/abs/2407.12753
+L123,T4-09,T4,1,DiffRate: Differentiable Compression Rate for Efficient Vision Transformers,https://openaccess.thecvf.com/content/ICCV2023/html/Chen_DiffRate__Differentiable_Compression_Rate_for_Efficient_Vision_Transformers_ICCV_2023_paper.html
+L124,T4-15,T4,1,ToFe: Lagged Token Freezing and Reusing for Efficient Vision Transformer Inference,https://arxiv.org/abs/2507.16260
+L125,T6-09,T6,1,Uni-AdaFocus: Spatial-Temporal Dynamic Computation for Video Recognition,https://doi.org/10.1109/TPAMI.2024.3514654
+L126,T4-20,T4,1,Token Pooling in Vision Transformers for Image Classification,https://openaccess.thecvf.com/content/WACV2023/html/Marin_Token_Pooling_in_Vision_Transformers_for_Image_Classification_WACV_2023_paper.html
+L127,T4-10,T4,1,Accelerating Transformers with Spectrum-Preserving Token Merging (PiToMe),https://arxiv.org/abs/2405.16148
+L128,T4-23,T4,1,Agglomerative Token Clustering (ATC),https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7441_ECCV_2024_paper.php
+L129,T4-22,T4,1,Multi-criteria Token Fusion with One-step-ahead Attention for Efficient Vision Transformers (MCTF),https://openaccess.thecvf.com/content/CVPR2024/html/Lee_Multi-criteria_Token_Fusion_with_One-step-ahead_Attention_for_Efficient_Vision_Transformers_CVPR_2024_paper.html
+L130,T1-09,T1,1,Video Token Merging for Long Video Understanding (VTM),https://papers.neurips.cc/paper_files/paper/2024/hash/194fa4536bf36f35a4505d20cd5dd6fc-Abstract-Conference.html
+L131,T4-16,T4,1,Token Transforming: A Unified and Training-Free Token Compression Framework for Vision Transformer Acceleration,https://arxiv.org/abs/2506.05709
+L132,T4-03,T4,1,SPViT: Enabling Faster Vision Transformers via Latency-Aware Soft Token Pruning,https://doi.org/10.1007/978-3-031-20083-0_37
+L133,T2-05,T2,1,SViTT: Temporal Learning of Sparse Video-Text Transformers,https://openaccess.thecvf.com/content/CVPR2023/html/Li_SViTT_Temporal_Learning_of_Sparse_Video-Text_Transformers_CVPR_2023_paper.html
+L134,T4-07,T4,1,Revisiting Token Pruning for Object Detection and Instance Segmentation,https://openaccess.thecvf.com/content/WACV2024/html/Liu_Revisiting_Token_Pruning_for_Object_Detection_and_Instance_Segmentation_WACV_2024_paper.html
+L135,T4-04,T4,1,Zero-TPrune: Zero-Shot Token Pruning through Leveraging of the Attention Graph in Pre-Trained Transformers,https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Zero-TPrune_Zero-Shot_Token_Pruning_through_Leveraging_of_the_Attention_Graph_CVPR_2024_paper.html
+L136,T5-24,T5,1,Don't Just Chase “Highlighted Tokens” in MLLMs: Revisiting Visual Holistic Context Retention (HoloV),https://papers.nips.cc/paper_files/paper/2025/hash/38b445e98823a02479582302ee3aa8e4-Abstract-Conference.html
+L137,T2-13,"T1,T2",2,Patch Ranking: Token Pruning as Ranking Prediction for Efficient CLIP,https://openaccess.thecvf.com/content/WACV2025/html/Wu_Patch_Ranking_Token_Pruning_as_Ranking_Prediction_for_Efficient_CLIP_WACV_2025_paper.html
+L138,T1-10,T1,1,STPM: Spatial-Temporal Token Pruning and Merging for Complex Activity Recognition,https://doi.org/10.1109/TCSVT.2024.3521454
+L139,T1-06,T1,1,From Pixels to Privacy: Temporally Consistent Video Anonymization via Token Pruning for Privacy Preserving Action Recognition,https://arxiv.org/abs/2603.26336
+L140,T2-03,T2,1,TS2-Net: Token Shift and Selection Transformer for Text-Video Retrieval,https://arxiv.org/abs/2207.07852
+L141,T1-08,T1,1,How Can Objects Help Action Recognition?,https://openaccess.thecvf.com/content/CVPR2023/html/Zhou_How_Can_Objects_Help_Action_Recognition_CVPR_2023_paper.html
+L142,T1-12,T1,1,EVEREST: Efficient Masked Video Autoencoder by Removing Redundant Spatiotemporal Tokens,https://proceedings.mlr.press/v235/hwang24d.html
+L143,T6-14,T6,1,Training-Free Action Recognition and Goal Inference with Dynamic Frame Selection (VidTFS),https://arxiv.org/abs/2401.12471
+L144,T1-15,"T1,T2",2,Make Your Training Flexible: Towards Deployment-Efficient Video Models (Flux / FluxViT),https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Make_Your_Training_Flexible_Towards_Deployment-Efficient_Video_Models_ICCV_2025_paper.html
+L145,T2-04,T2,1,Cluster-Wise Spatio-Temporal Masking for Efficient Video-Language Pretraining (ClusterSTM),https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Cluster-Wise_Spatio-Temporal_Masking_for_Efficient_Video-Language_Pretraining_CVPR_2026_paper.html
+L146,T1-18,T1,1,Learnable Motion-Focused Tokenization for Effective and Efficient Video Unsupervised Domain Adaptation (LMFT),https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Learnable_Motion-Focused_Tokenization_for_Effective_and_Efficient_Video_Unsupervised_Domain_CVPR_2026_paper.html
+L147,T6-06,T6,1,Adaptive Keyframe Sampling for Long Video Understanding,https://arxiv.org/abs/2502.21271
+L148,T5-30,T5,1,AdaTP: Attention-Debiased Token Pruning for Video Large Language Models,https://aclanthology.org/2025.findings-emnlp.174/
+L149,T5-12,T5,1,AIM: Adaptive Inference of Multi-Modal LLMs via Token Merging and Pruning,https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_AIM_Adaptive_Inference_of_Multi-Modal_LLMs_via_Token_Merging_and_ICCV_2025_paper.html
+L150,T2-16,"T2,T3,T5",3,Beyond Training: Dynamic Token Merging for Zero-Shot Video Understanding (DyTo),https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Beyond_Training_Dynamic_Token_Merging_for_Zero-Shot_Video_Understanding_ICCV_2025_paper.html
+L151,T5-13,T5,1,Keyframe-oriented Vision Token Pruning: Enhancing Efficiency of Large Vision Language Models on Long-Form Video Processing (KVTP),https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Keyframe-oriented_Vision_Token_Pruning_Enhancing_Efficiency_of_Large_Vision_Language_ICCV_2025_paper.html
+L152,T5-15,T5,1,PVC: Progressive Visual Token Compression for Unified Image and Video Processing in Large Vision-Language Models,https://openaccess.thecvf.com/content/CVPR2025/html/Yang_PVC_Progressive_Visual_Token_Compression_for_Unified_Image_and_Video_CVPR_2025_paper.html
+L153,T6-08,T6,1,Q-Frame: Query-aware Frame Selection and Multi-Resolution Adaptation for Video-LLMs,https://arxiv.org/abs/2506.22139
+L154,T5-28,T5,1,Scaling Video-Language Models to 10K Frames via Hierarchical Differential Distillation (ViLAMP),https://openreview.net/forum?id=1CK1kuH1he
+L155,T5-16,T5,1,Video Compression Commander: Plug-and-Play Inference Acceleration for Video Large Language Models (VidCom2),https://aclanthology.org/2025.emnlp-main.98/
+L156,T5-35,T5,1,EchoPrune: Interpreting Redundancy as Temporal Echoes for Efficient VideoLLMs,https://arxiv.org/abs/2605.10050
+L157,T5-22,T5,1,FlashVID: Efficient Video Large Language Models via Training-free Tree-based Spatiotemporal Token Merging,https://arxiv.org/abs/2602.08024
+L158,T5-06,T5,1,MeToM: Metadata-Guided Token Merging for Efficient Video LLMs,https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MeToM_Metadata-Guided_Token_Merging_for_Efficient_Video_LLMs_CVPR_2026_paper.html
+L159,T5-21,T5,1,MoPrune: Scene-Guided Motion-Aware Token Pruning for Efficient Video Large Language Models,https://aclanthology.org/2026.findings-acl.344/
+L160,T5-05,T5,1,StreamingTOM: Streaming Token Compression for Efficient Video Understanding,https://arxiv.org/abs/2510.18269
+L161,T7-03,T7,1,Human Action Recognition without Human,https://doi.org/10.1007/978-3-319-49409-8_2
+L162,T7-11,T7,1,Rethinking Zero-Shot Video Classification: End-to-End Training for Realistic Applications,https://openaccess.thecvf.com/content_CVPR_2020/html/Brattoli_Rethinking_Zero-Shot_Video_Classification_End-to-End_Training_for_Realistic_Applications_CVPR_2020_paper.html
+L163,T7-10,T7,1,A Deeper Dive Into What Deep Spatiotemporal Networks Encode: Quantifying Static vs. Dynamic Information,https://openaccess.thecvf.com/content/CVPR2022/html/Kowal_A_Deeper_Dive_Into_What_Deep_Spatiotemporal_Networks_Encode_Quantifying_CVPR_2022_paper.html
+L164,T6-11,T6,1,"Revisiting the ""Video"" in Video-Language Understanding",https://arxiv.org/abs/2206.01720
+L165,T7-08,T7,1,Mitigating and Evaluating Static Bias of Action Representations in the Background and the Foreground,https://openaccess.thecvf.com/content/ICCV2023/html/Li_Mitigating_and_Evaluating_Static_Bias_of_Action_Representations_in_the_ICCV_2023_paper.html
+L166,T5-32,T5,1,Reducing Token Redundancy in LVLMs: A Systematic Review of Token Pruning Methods,https://aclanthology.org/2026.acl-long.328/
+L167,T7-13,T7,1,ShuffleNet V2: Practical Guidelines for Efficient CNN Architecture Design,https://doi.org/10.1007/978-3-030-01264-9_8
+L168,T2-08,T2,1,Dual-Path Adaptation from Image to Video Transformers (DualPath),https://openaccess.thecvf.com/content/CVPR2023/html/Park_Dual-Path_Adaptation_From_Image_to_Video_Transformers_CVPR_2023_paper.html
+L169,T3-13,T3,1,Align Before Adapt: Leveraging Entity-to-Region Alignments for Generalizable Video Action Recognition (ALT),https://arxiv.org/abs/2311.15619
+L170,T3-15,T3,1,Generating Action-conditioned Prompts for Open-vocabulary Video Action Recognition (AP-CLIP),https://arxiv.org/abs/2312.02226
+L171,T3-14,T3,1,VicTR: Video-conditioned Text Representations for Activity Recognition,https://arxiv.org/abs/2304.02560
+L172,T3-20,T3,1,MoCLIP-Lite: Efficient Video Recognition by Fusing CLIP with Motion Vectors,https://arxiv.org/abs/2509.17084
+L173,T3-19,T3,1,EV-CLIP: Efficient Visual Prompt Adaptation for CLIP in Few-shot Action Recognition under Visual Challenges,https://arxiv.org/abs/2604.22595
+L174,T3-17,T3,1,Video-STAR: Reinforcing Open-Vocabulary Action Recognition with Tools,https://arxiv.org/abs/2510.08480
+L175,T1-13,T1,1,Token Turing Machines (TTM),https://openaccess.thecvf.com/content/CVPR2023/html/Ryoo_Token_Turing_Machines_CVPR_2023_paper.html
+L176,T2-21,T2,1,ViLA: Efficient Video-Language Alignment for Video Question Answering,https://arxiv.org/abs/2312.08367
+L177,T2-18,T2,1,Prompt-aware of Frame Sampling for Efficient Text-Video Retrieval (ProCLIP),https://arxiv.org/abs/2507.15491
+L178,T2-19,T2,1,Allocate Before You Embed: Adaptive Visual Input Allocation for Video Embeddings (AllocEmbed),https://arxiv.org/abs/2609.01778
+L179,T6-21,T6,1,You Need Multiple Exiting: Dynamic Early Exiting for Accelerating Unified Vision Language Model (MuE),https://arxiv.org/abs/2211.11152
+L180,T2-09,T2,1,RTQ: Rethinking Video-language Understanding Based on Image-text Model,https://doi.org/10.1145/3581783.3612152
+L181,T1-14,"T1,T2",2,"One Trajectory, One Token: Grounded Video Tokenization via Panoptic Sub-object Trajectory (TrajViT)",https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_One_Trajectory_One_Token_Grounded_Video_Tokenization_via_Panoptic_Sub-object_ICCV_2025_paper.html
+L182,T5-33,T5,1,HTTM: Head-wise Temporal Token Merging for Faster VGGT,https://openaccess.thecvf.com/content/CVPR2026/html/Wang_HTTM_Head-wise_Temporal_Token_Merging_for_Faster_VGGT_CVPR_2026_paper.html
+L183,T5-37,T5,1,VisionTrim: Unified Vision Token Compression for Training-Free MLLM Acceleration,https://arxiv.org/abs/2601.22674
+L184,T2-20,T2,1,Turbo: Informativity-Driven Acceleration Plug-In for Vision-Language Large Models,https://arxiv.org/abs/2312.07408
+L185,T6-16,T6,1,AdaCLIP: Towards Pragmatic Multimodal Video Retrieval,https://doi.org/10.1145/3581783.3612161
+L186,T2-06,T2,1,SMAUG: Sparse Masked Autoencoder for Efficient Video-Language Pre-Training,https://openaccess.thecvf.com/content/ICCV2023/html/Lin_SMAUG_Sparse_Masked_Autoencoder_for_Efficient_Video-Language_Pre-Training_ICCV_2023_paper.html
+L187,T2-07,T2,1,Unmasked Teacher: Towards Training-Efficient Video Foundation Models (UMT),https://openaccess.thecvf.com/content/ICCV2023/html/Li_Unmasked_Teacher_Towards_Training-Efficient_Video_Foundation_Models_ICCV_2023_paper.html
+L188,T1-17,T1,1,Attend Before Attention: Efficient and Scalable Video Understanding via Autoregressive Gazing (AutoGaze),https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.html
+L189,T6-17,T6,1,Generative Frame Sampler for Long Video Understanding (GenS),https://aclanthology.org/2025.findings-acl.921
+L190,T5-31,T5,1,Language-Guided Temporal Token Pruning for Efficient VideoLLM Processing (LGTTP),https://aclanthology.org/2025.emnlp-main.451/
+L191,T5-29,T5,1,LongVU: Spatiotemporal Adaptive Compression for Long Video-Language Understanding,https://openreview.net/forum?id=XzZC4gs1mf
+L192,T5-36,T5,1,Video Codec-Guided Training-Free Token Compression for Video Large Language Models,https://arxiv.org/abs/2610.12959
+L193,T3-16,T3,1,XOV-Action: Toward Generalizable Open-Vocabulary Action Recognition,https://arxiv.org/abs/2403.01560
+L194,T7-14,T7,1,Designing Network Design Spaces (RegNet),https://openaccess.thecvf.com/content_CVPR_2020/html/Radosavovic_Designing_Network_Design_Spaces_CVPR_2020_paper.html

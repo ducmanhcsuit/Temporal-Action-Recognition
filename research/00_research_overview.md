@@ -36,7 +36,7 @@
 | 3 | Mức tính mới cô yêu cầu, venue, hạn tốt nghiệp | Chọn Go vs Alt-1 | Hỏi cô (Q3, Q4) |
 | 4 | TC-CLIP chạy được trên 1 GPU 16GB? (code cho 4×V100, Apex, mmcv-full 1.7) | Có thể phải đổi baseline | E001, giới hạn 4 ngày |
 | 5 | Eval zero-shot có bật `wise_ft` không (docs 0,7 vs config 0,0) | Tái lập lệch số | Đọc script trước E002 |
-| 6 | Checkpoint ViFi-CLIP zero-shot K400 có công bố không | E008 (đối chứng frame-wise) | Kiểm tra repo ViFi-CLIP ở Tuần 1 |
+| 6 | Checkpoint ViFi-CLIP zero-shot K400 tải được không: README có link SharePoint, nhưng chưa tải thử được (HEAD trả 404, có thể do server không hỗ trợ HEAD) [chưa xác minh] | E008, E012 | Mở link bằng trình duyệt; nếu chết thì hỏi tác giả, hoặc E008 dùng CLIP gốc làm đối chứng frame-wise |
 | 7 | Code công khai của vid-TLDR, STA, TempMe | Có tái hiện baseline được không | Kiểm tra ở Tuần 1 |
 | 8 | UCF101 "thiên về ngoại cảnh" – cần dẫn nguồn | Lập luận cho HMDB51/SSv2 | Tìm nguồn ở Tuần 1; đến lúc đó ghi [Diễn giải] |
 | 9 | Kinh nghiệm PyTorch/Linux của 2 thành viên | Ước lượng thời gian | Nhóm tự đánh giá, cập nhật roadmap |

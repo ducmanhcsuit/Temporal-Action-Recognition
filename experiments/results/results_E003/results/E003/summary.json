@@ -1,0 +1,290 @@
+{
+ "exp_id": "E003",
+ "flops_convention": "fvcore, 1 MAC = 1 FLOP, per view (1 x T x 3 x 224 x 224), 101 UCF101 classes",
+ "throughput_protocol": "fp16 autocast, batch 8 views, random input on GPU (no decoding), 20 warm-up + 100 iters, 3 repeats",
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "paper_check": {
+  "tc_clip/full": {
+   "gflops_fvcore_16f": 422.25,
+   "paper": 304,
+   "rel_diff_pct": 38.9,
+   "within_5pct": false
+  },
+  "tc_clip/vision": {
+   "gflops_fvcore_16f": 300.32,
+   "paper": 304,
+   "rel_diff_pct": -1.2,
+   "within_5pct": true
+  },
+  "vanilla_clip/full": {
+   "gflops_fvcore_16f": 397.03,
+   "paper": 285,
+   "rel_diff_pct": 39.3,
+   "within_5pct": false
+  },
+  "vanilla_clip/vision": {
+   "gflops_fvcore_16f": 281.32,
+   "paper": 285,
+   "rel_diff_pct": -1.3,
+   "within_5pct": true
+  }
+ },
+ "linear_fit_vision": {
+  "tc_clip": {
+   "gflops_per_frame": 18.484,
+   "intercept": 3.774,
+   "r2": 0.999923
+  },
+  "vanilla_clip": {
+   "gflops_per_frame": 17.583,
+   "intercept": -0.003,
+   "r2": 1.0
+  }
+ },
+ "text_part_tc_clip": {
+  "4": {
+   "full_minus_vision": 121.93,
+   "share_of_full_pct": 60.8
+  },
+  "6": {
+   "full_minus_vision": 121.93,
+   "share_of_full_pct": 51.5
+  },
+  "8": {
+   "full_minus_vision": 121.92,
+   "share_of_full_pct": 44.7
+  },
+  "12": {
+   "full_minus_vision": 121.92,
+   "share_of_full_pct": 35.2
+  },
+  "16": {
+   "full_minus_vision": 121.93,
+   "share_of_full_pct": 28.9
+  }
+ },
+ "table": [
+  {
+   "trainer": "tc_clip",
+   "part": "full",
+   "num_frames": 4,
+   "gflops_fvcore": 200.43,
+   "gmac_flopcounter": 200.12,
+   "params_m": 127.48,
+   "throughput_view_per_s": 21.34,
+   "throughput_std": 0.65,
+   "peak_mem_gb": 1.3
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "full",
+   "num_frames": 6,
+   "gflops_fvcore": 236.54,
+   "gmac_flopcounter": 236.19,
+   "params_m": 127.48,
+   "throughput_view_per_s": 16.1,
+   "throughput_std": 0.15,
+   "peak_mem_gb": 1.54
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "full",
+   "num_frames": 8,
+   "gflops_fvcore": 272.89,
+   "gmac_flopcounter": 272.51,
+   "params_m": 127.48,
+   "throughput_view_per_s": 13.37,
+   "throughput_std": 0.02,
+   "peak_mem_gb": 1.78
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "full",
+   "num_frames": 12,
+   "gflops_fvcore": 346.65,
+   "gmac_flopcounter": 346.19,
+   "params_m": 127.48,
+   "throughput_view_per_s": 9.97,
+   "throughput_std": 0.06,
+   "peak_mem_gb": 2.25
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "full",
+   "num_frames": 16,
+   "gflops_fvcore": 422.25,
+   "gmac_flopcounter": 421.71,
+   "params_m": 127.48,
+   "throughput_view_per_s": 7.85,
+   "throughput_std": 0.0,
+   "peak_mem_gb": 2.72
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "vision",
+   "num_frames": 4,
+   "gflops_fvcore": 78.5,
+   "gmac_flopcounter": 78.42,
+   "params_m": 86.19,
+   "throughput_view_per_s": 49.45,
+   "throughput_std": 0.74,
+   "peak_mem_gb": 1.2
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "vision",
+   "num_frames": 6,
+   "gflops_fvcore": 114.61,
+   "gmac_flopcounter": 114.49,
+   "params_m": 86.19,
+   "throughput_view_per_s": 29.78,
+   "throughput_std": 0.53,
+   "peak_mem_gb": 1.44
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "vision",
+   "num_frames": 8,
+   "gflops_fvcore": 150.97,
+   "gmac_flopcounter": 150.81,
+   "params_m": 86.19,
+   "throughput_view_per_s": 21.18,
+   "throughput_std": 0.08,
+   "peak_mem_gb": 1.68
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "vision",
+   "num_frames": 12,
+   "gflops_fvcore": 224.73,
+   "gmac_flopcounter": 224.49,
+   "params_m": 86.19,
+   "throughput_view_per_s": 13.72,
+   "throughput_std": 0.07,
+   "peak_mem_gb": 2.15
+  },
+  {
+   "trainer": "tc_clip",
+   "part": "vision",
+   "num_frames": 16,
+   "gflops_fvcore": 300.32,
+   "gmac_flopcounter": 300.01,
+   "params_m": 86.19,
+   "throughput_view_per_s": 10.02,
+   "throughput_std": 0.05,
+   "peak_mem_gb": 2.62
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "full",
+   "num_frames": 4,
+   "gflops_fvcore": 186.05,
+   "gmac_flopcounter": 185.78,
+   "params_m": 124.32,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "full",
+   "num_frames": 6,
+   "gflops_fvcore": 221.21,
+   "gmac_flopcounter": 220.9,
+   "params_m": 124.32,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "full",
+   "num_frames": 8,
+   "gflops_fvcore": 256.38,
+   "gmac_flopcounter": 256.03,
+   "params_m": 124.32,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "full",
+   "num_frames": 12,
+   "gflops_fvcore": 326.7,
+   "gmac_flopcounter": 326.28,
+   "params_m": 124.32,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "full",
+   "num_frames": 16,
+   "gflops_fvcore": 397.03,
+   "gmac_flopcounter": 396.54,
+   "params_m": 124.32,
+   "throughput_view_per_s": 17.43,
+   "throughput_std": 0.1,
+   "peak_mem_gb": 1.54
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "vision",
+   "num_frames": 4,
+   "gflops_fvcore": 70.33,
+   "gmac_flopcounter": 70.25,
+   "params_m": 86.19,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "vision",
+   "num_frames": 6,
+   "gflops_fvcore": 105.49,
+   "gmac_flopcounter": 105.38,
+   "params_m": 86.19,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "vision",
+   "num_frames": 8,
+   "gflops_fvcore": 140.66,
+   "gmac_flopcounter": 140.51,
+   "params_m": 86.19,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "vision",
+   "num_frames": 12,
+   "gflops_fvcore": 210.99,
+   "gmac_flopcounter": 210.76,
+   "params_m": 86.19,
+   "throughput_view_per_s": null,
+   "throughput_std": null,
+   "peak_mem_gb": null
+  },
+  {
+   "trainer": "vanilla_clip",
+   "part": "vision",
+   "num_frames": 16,
+   "gflops_fvcore": 281.32,
+   "gmac_flopcounter": 281.02,
+   "params_m": 86.19,
+   "throughput_view_per_s": 18.38,
+   "throughput_std": 0.59,
+   "peak_mem_gb": 1.45
+  }
+ ],
+ "wall_time_s": 2382.9
+}

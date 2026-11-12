@@ -18,6 +18,13 @@
 ## 2. HMDB51 (tổng quát hoá – RQ7)
 Kuehne et al., ICCV 2011, DOI 10.1109/ICCV.2011.6126543. 51 lớp, 3 split chính thức. Số clip: 6.766 (theo UCF101/Kinetics paper) hoặc 6.849 (theo Open-VCLIP/FROSTER) – **[chưa xác minh]** trang chính thức (đã chuyển sang serre.lab.brown.edu). Dùng cùng checkpoint zero-shot K400 của TC-CLIP (paper báo 54,2 zero-shot).
 
+**Nguồn tải:** URL trong `docs/DATASETS.md` của TC-CLIP (`serre-lab.clps.brown.edu/.../hmdb51_org.rar`) đã chết, chuyển hướng về trang chủ (kiểm tra 04/11/2026). Dùng bản do Serre Lab phát hành trên Hugging Face: [`Serrelab/hmdb51`](https://huggingface.co/datasets/Serrelab/hmdb51) @ `1f1e6df`, `hmdb51_org.rar`, 2.124.008.126 byte, sha256 `9e714a0d…912a328e` (CC-BY-4.0). File này là rar lồng rar (51 file `<lớp>.rar`). Số `.avi` thật ghi ở `results/E011/integrity_hmdb51.json` sau khi chạy notebook `experiments/notebooks/E011_E012_hmdb51_vificlip_kaggle.ipynb`.
+
+**Đã kiểm tra local (04/11/2026)** `datasets_splits/hmdb_splits/val{1,2,3}.txt` của TC-CLIP @ `8728fe4` với `test_train_splits.rar` chính thức (sha256 `229c94f8…`, id = 2 là test):
+- Cả 3 split: 1.530 video, tập video trùng khớp; 51 lớp × 30 video (split 1).
+- **Nhãn của repo bị lệch ở 2 cặp lớp:** `val*.txt` đặt `kick`=20, `kick_ball`=21, `sword`=44, `sword_exercise`=45, nhưng `labels/hmdb_51_labels.csv` ghi `20=kick ball`, `21=kick`, `44=sword exercise`, `45=sword`. Do đó 120/1.530 video mỗi split (7,84%) bị so với tên lớp sai. File CSV của ViFi-CLIP cũng giống hệt (kiểm tra 04/11/2026), nên các số HMDB51 đã công bố nhiều khả năng cũng chịu lỗi này **[Diễn giải]**.
+- Quy ước của nhóm: báo cáo `top1` theo nhãn gốc của repo (để so với số đã công bố) **kèm** `top1_labels_fixed` (nhãn đã sửa, tính lại từ `preds.pkl`).
+
 ## 3. Kinetics-400 (chỉ là dữ liệu tiền huấn luyện của checkpoint)
 Kay et al. 2017, arXiv 1705.06950: 400 lớp, 306.245 video. **Không tải** – chỉ dùng checkpoint đã train.
 

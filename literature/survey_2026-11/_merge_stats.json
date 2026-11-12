@@ -1,0 +1,61 @@
+{
+ "stats": {
+  "rows_raw": 221,
+  "unique_total": 194,
+  "new": 131,
+  "existing_reverified": 63,
+  "full_text": 53,
+  "full_text_new": 41,
+  "preprint": 21,
+  "partial_verified": 15,
+  "forum_raw": 72,
+  "forum_unique": 58,
+  "by_track_raw": {
+   "T1": 27,
+   "T2": 23,
+   "T3": 34,
+   "T4": 29,
+   "T5": 44,
+   "T6": 28,
+   "T7": 36
+  },
+  "new_by_category": {
+   "B-frame": 8,
+   "C-merge": 22,
+   "C-prune": 15,
+   "C-videoLLM": 26,
+   "A-VLM": 16,
+   "A-VLM; E-eval": 1,
+   "C-adaptive": 7,
+   "E-eval": 18,
+   "E-eval; C-videoLLM": 1,
+   "E-eval; Dataset": 2,
+   "A-transformer": 2,
+   "C-select": 11,
+   "E-eval; A-2D": 2
+  },
+  "new_by_year": {
+   "2023": 20,
+   "2024": 20,
+   "2025": 44,
+   "2026": 31,
+   "2021": 3,
+   "2022": 6,
+   "2018": 3,
+   "2019": 1,
+   "2016": 1,
+   "2020": 2
+  },
+  "forum_by_type": {
+   "reproduction_issue": 21,
+   "practitioner_tip": 14,
+   "reviewer_critique": 15,
+   "other": 8
+  },
+  "dup_groups": 21,
+  "arxiv_checked": 86,
+  "arxiv_title_ok": 84,
+  "arxiv_mismatch": 2
+ },
+ "problems": []
+}

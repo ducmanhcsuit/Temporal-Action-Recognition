@@ -28,6 +28,9 @@ Cơ sở: TC-CLIP 304 GFLOPs/view, throughput 24 trên 1×A6000 [Paper, Table 6]
 
 | Tuần | Nền tảng | Giờ GPU đã dùng | Exp ID | Ghi chú |
 |---|---|---|---|---|
+| 1 (02/11) | Kaggle, Tesla T4 | ≥ 0,35 | E001, E002 | 0,35 h = `wall_time_s` 1275,7 của eval E002 (gồm giải mã, không gồm cài đặt/tải dữ liệu); tổng thời gian session không được ghi lại. Nguồn: `experiments/results/results_E001_E002/results/E002/wise_ft_0.0/metrics.json`. Thông lượng thực tế: 2,67 s/batch 8 video × 2 view × 16f (`log_rank0.txt`) |
+| 2 (12/11) | Kaggle, Tesla T4 | ≥ 0,66 | E003 | `wall_time_s` 2382,9 của phần đo (`results_E003/results/E003/summary.json`), không gồm cài đặt; ước lượng trước là 0,5–0,8 h |
+| 2 (12/11) | Kaggle, Tesla T4 | ≥ 2,46 | E004, E005 | Tổng `wall_time_s` của 25 lần chạy + 1 lần đo nhiễu (`results_E004_E005/results/E005/runs.csv`, `test_uniform_T16_nondet/metrics.json`), không gồm cài đặt/kiểm tra; ước lượng trước 2,5–4 h. Chế độ tất định: phần model chậm hơn 39% (637,2 s so với 456,8 s ở 16f) |
 
 ## 4. Hệ quả cho thiết kế nghiên cứu [Diễn giải]
 - Hướng chính phải **không cần train lại trên K400**: (a) phương pháp *training-free* chèn vào checkpoint có sẵn, (b) fine-tune nhẹ (few-shot K nhỏ, hoặc chỉ vài epoch trên UCF101).

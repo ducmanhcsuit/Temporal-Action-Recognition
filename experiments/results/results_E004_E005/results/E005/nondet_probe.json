@@ -1,0 +1,9 @@
+{
+ "n": 3783,
+ "pred_changed": 214,
+ "pred_changed_pct": 5.66,
+ "top1_deterministic": 80.7,
+ "top1_nondeterministic": 80.86,
+ "max_abs_logit_diff": 3.203125,
+ "note": "nondet = default PyTorch GPU algorithms (as main.py), batch still contiguous; the difference measures how sensitive TC-CLIP predictions are to numerical noise"
+}

@@ -1,0 +1,90 @@
+{
+  "columns": [
+    {
+      "field": "source",
+      "title": "source",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 1989
+    },
+    {
+      "field": "url",
+      "title": "url",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 457
+    },
+    {
+      "field": "date",
+      "title": "date",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 289
+    },
+    {
+      "field": "related_paper",
+      "title": "related_paper",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 218
+    },
+    {
+      "field": "insight",
+      "title": "insight",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 3599
+    },
+    {
+      "field": "type",
+      "title": "type",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 127
+    },
+    {
+      "field": "reliability",
+      "title": "reliability",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 593
+    }
+  ],
+  "views": {
+    "Datagrid": {
+      "plugin": "Datagrid",
+      "plugin_config": {},
+      "settings": false,
+      "row_pivots": [],
+      "column_pivots": [],
+      "columns": [
+        "source",
+        "url",
+        "date",
+        "related_paper",
+        "insight",
+        "type",
+        "reliability"
+      ],
+      "filter": [],
+      "sort": [],
+      "expressions": [],
+      "aggregates": {}
+    }
+  },
+  "view": "Datagrid"
+}

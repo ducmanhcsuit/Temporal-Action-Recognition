@@ -1,0 +1,30 @@
+Building val dataloader
+Loading CLIP (backbone: ViT-B/16)
+Using spatial positional embedding
+Weights not found for some missing keys:  ['visual.transformer.resblocks.1.attn.local_global_bias_table', 'visual.transformer.resblocks.2.attn.local_global_bias_table', 'visual.transformer.resblocks.3.attn.local_global_bias_table', 'visual.transformer.resblocks.4.attn.local_global_bias_table', 'visual.transformer.resblocks.5.attn.local_global_bias_table', 'visual.transformer.resblocks.6.attn.local_global_bias_table', 'visual.transformer.resblocks.7.attn.local_global_bias_table', 'visual.transformer.resblocks.8.attn.local_global_bias_table', 'visual.transformer.resblocks.9.attn.local_global_bias_table', 'visual.transformer.resblocks.10.attn.local_global_bias_table', 'visual.transformer.resblocks.11.attn.local_global_bias_table']
+[34m[1mBuilding TCCLIP[0m
+Video-conditional prompt learning
+Initial context: "a photo of a"
+Number of learnable text prompt vectors: 4
+Copy CLIP transformer 11th layer weights to prompt generation layer
+Prompt generation level: [11]
+Prompt generation stop grad: True
+Using context tokens from vision layer [11]
+----------------------------------------------------
+Freezed Parameters
+----------------------------------------------------
+Number of Parameters: 127.5M
+==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])
+=> loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+[0/3783] 3s
+[400/3783] 39s
+[800/3783] 76s
+[1200/3783] 112s
+[1600/3783] 149s
+[2000/3783] 185s
+[2400/3783] 222s
+[2800/3783] 258s
+[3200/3783] 295s
+[3600/3783] 331s
+RESULT {"top1": 80.99, "top5": 96.51, "num_videos": 3783, "num_frames": 8, "sampling": "uniform", "seed": null, "wall_time_s": 347.3}
