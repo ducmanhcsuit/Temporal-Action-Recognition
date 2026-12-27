@@ -16,7 +16,7 @@
 3. **Mỗi thành viên đọc 1 paper và đề xuất 1 hướng:** Trâm – *Context-Aware Temporal Embedding of Objects* → mô hình hoá chuyển đổi trạng thái đối tượng; Mạnh – *Group Contextualization* → bộ chấm điểm GTIM + Top-K frame cho TC-CLIP.
 4. **Thăm dò cho hướng CATEO (E027–E030):** cả 3 mô hình CLIP zero-shot **gần như không dùng thứ tự frame**. Đối chứng dương VideoMAE (fine-tune SSv2) phát hiện rõ hiệu ứng chiều ở 12/12 cặp, nên kết quả này không phải lỗi đo. Trên SSv2, mô hình CLIP zero-shot **không phân biệt được cả chiều thuận** (Opening/Closing ở mức may rủi).
 5. **Hướng GC trên TC-CLIP (E023–E026): kết quả âm tính.** Bộ chấm điểm có học GTIM không hơn chọn frame đều ở tỉ lệ giữ nào trên UCF101, và kém rõ khi chỉ giữ 4 frame (−2,25 điểm [−3,20; −1,32]). HMDB51 cho cùng chiều (−1,76 [−3,46; −0,26]).
-6. **Chuyển sang SSv2 thì chọn theo nội dung có tác dụng, trong phạm vi hẹp (E031–E033).** Với VideoMAE-B **có giám sát**, chọn đoạn ngay ở đầu vào hơn tổ hợp cố định tốt nhất ở cùng GFLOPs: +6,4 điểm khi giữ 2/8 đoạn, +2,6 điểm khi giữ 3/8 đoạn. Giữ 4/8 đoạn thì không hơn. Lợi thế này **chưa thành lợi thế thời gian** khi tính cả giải mã video, và mới thử trên 24/174 lớp.
+6. **Chuyển sang SSv2 thì chọn theo nội dung có tác dụng, trong phạm vi hẹp (E031–E034).** Với VideoMAE-B **có giám sát**, chọn đoạn ngay ở đầu vào hơn tổ hợp cố định tốt nhất ở cùng GFLOPs: +6,4 điểm khi giữ 2/8 đoạn, +2,6 điểm khi giữ 3/8 đoạn. Giữ 4/8 đoạn thì không hơn. Lợi thế này **chưa thành lợi thế thời gian** khi tính cả giải mã video, và mới thử trên 24/174 lớp. Khi giấu bớt lớp lúc huấn luyện (E034), bộ chấm điểm vẫn hơn tổ hợp cố định, nhưng với nhóm lớp chưa thấy thì **không hơn cách dùng chênh lệch pixel**, vốn không cần huấn luyện.
 7. **Nhận định chung [Diễn giải]:** trên UCF101/HMDB51 zero-shot, một frame tĩnh giữ 84–88 % Top-1 (E027), nên "chọn frame nào" và "thứ tự frame" đóng góp rất ít. SSv2 là nơi cả hai câu hỏi có tín hiệu để nghiên cứu. **Cần cô quyết định hướng đi (mục 10).**
 
 ## 1. Mục tiêu của kỳ này
@@ -42,6 +42,7 @@ Lấy từ mục 9 của báo cáo #01.
 | E023–E026: huấn luyện GTIM, chọn Top-K frame trong TC-CLIP, đo chi phí, chuyển sang HMDB51; tiêu chí G1–G5 ghi trước khi chạy | M | `experiments/notebooks/E023_E026_gtim_topk_tcclip_kaggle.ipynb`, `experiments/scripts/gtim*.py`, kết quả `experiments/results/results_E023_E026/E023_E026_ket_qua.md` | Pipeline có: logits `none` trùng từng bit với E005/E006 (UCF101). Tiêu chí phương pháp G2 không đạt |
 | E031–E032: chọn đoạn theo nội dung trên SSv2, cắt trước block 4 của VideoMAE-B; tiêu chí V0–V5 ghi trước khi chạy | M | `research/08_ssv2_chon_frame_theo_noi_dung.md`, `experiments/scripts/ssv2_vmae_subsets.py`, `ssv2_select_analyze.py`, kết quả `experiments/results/results_E031_E032/E031_E032_ket_qua.md` | Có – V0 đạt: dự đoán trùng 100 % với E030 |
 | E033: chọn đoạn ngay ở đầu vào; tiêu chí W0–W4 và quy tắc dừng ghi trước khi chạy | M | `research/09_ssv2_chon_tu_dau_vao.md`, `experiments/scripts/ssv2_input_*.py`, `ssv2_decode_cost.py`, kết quả `experiments/results/results_E033/E033_ket_qua.md` | Có – W0 đạt (trùng ≥ 99,85 % với E031); số chính đã tính lại bằng script độc lập |
+| E034: huấn luyện lại bộ chấm điểm khi giấu bớt lớp, đánh giá trên lớp bị giấu; tiêu chí Y1–Y3 ghi trước khi chạy | M | `research/10_ssv2_px_tren_lop_moi.md`, `experiments/scripts/ssv2_px_holdout.py`, `ssv2_px_holdout_verify.py`, kết quả `experiments/results/results_E034/E034_ket_qua.md` | Có – Y1, Y2 đạt; số chính đã tính lại bằng script độc lập |
 | E027–E030: thăm dò thứ tự frame / chiều chuyển đổi (UCF101, HMDB51, SSv2) + đối chứng dương VideoMAE | T (+ M: backend VideoMAE, subset SSv2) | `experiments/notebooks/E027_E029_order_state_probe_kaggle.ipynb`, `experiments/scripts/order_probe.py`, `probe_analyze.py`, `make_ssv2_subset.py`, kết quả `experiments/results/results_E027_E029/E027_E029_ket_qua.md` | Có – test CPU `test_probe.py` pass; `orig` khớp các lần chạy trước; gate E030 đạt |
 | Tải SSv2 chính thức (Qualcomm), cắt 5.335 video validation của 24 lớp, đưa lên Kaggle dạng **Private** | M | `data/ssv2_e029/` (không commit), `project/huong_dan_E029_ssv2_doi_chung_duong.md` | Có – 5.335/5.335 video, 0 lỗi giải mã |
 
@@ -111,9 +112,21 @@ Số ở đây **không so được** với số zero-shot ở 4a–4d. Tập te
 
 - **E032:** GTIM hơn tổ hợp cố định khi giữ 2 đoạn (+5,42 [CI97,5 2,89; 7,94]) nhưng không hơn khi giữ 4 đoạn. Ở cùng GFLOPs, đưa ít đoạn từ đầu vào vẫn tốt hơn GTIM 9,45 và 1,91 điểm, vì 3 block đầu vẫn xử lý đủ 8 đoạn. Tiêu chí V5 (có lợi ở cùng chi phí) không đạt.
 - **E033:** tiêu chí chính W2 đạt khi giữ 2 và 3 đoạn, nên quy tắc dừng không kích hoạt. Tiêu chí overhead W4 **không đạt**: bộ chấm điểm chỉ thêm ≤ 0,33 % GFLOPs nhưng làm latency GPU tăng 4,0–9,2 % (ngưỡng 3 %).
+- **E034:** kiểm tra bộ chấm điểm `px` trên lớp chưa thấy khi huấn luyện, vẫn trong 24 lớp trên. Có hai cách giấu: theo nhóm (3 nhóm: camera, dịch chuyển, trạng thái và chứa đựng; phép thử chính, khó hơn) và theo cặp (12 lần). Kết quả gộp lại đủ 1.440 video test, TB 3 seed; tổ hợp cố định cũng được chọn lại mà không dùng lớp bị giấu.
+
+| Top-1 (%) hoặc chênh lệch (điểm) | Giấu nhóm, giữ 2 đoạn | Giấu nhóm, giữ 3 đoạn | Giấu cặp, giữ 2 đoạn | Giấu cặp, giữ 3 đoạn |
+|---|---|---|---|---|
+| Tổ hợp cố định, nội suy ở cùng GFLOPs | 53,49 | 68,86 | 55,23 | 70,59 |
+| Chênh lệch pixel (không huấn luyện) | 58,13 | 72,01 | 58,13 | 72,01 |
+| `px`, lớp chưa thấy | 57,11 | 71,88 | 60,14 | 72,57 |
+| `px`, lớp đã thấy (E033) | 61,64 | 73,52 | 61,64 | 73,52 |
+| `px` chưa thấy − tổ hợp cố định [CI97,5] | **+3,61 [0,98; 6,33]** | **+3,01 [0,89; 5,19]** | **+4,91 [2,46; 7,40]** | **+1,98 [0,12; 3,80]** |
+| `px` chưa thấy − chênh lệch pixel [CI95] | −1,02 [−2,85; 0,79] | −0,14 [−1,67; 1,32] | +2,01 [0,18; 3,80] | +0,56 [−1,06; 2,11] |
+
+  Tiêu chí Y1 (giấu nhóm) và Y2 (giấu cặp) đều đạt ở cả hai mức. Phép so với chênh lệch pixel không thuộc tiêu chí đặt trước.
 
 **Điều kiện đo:**
-- Top-1 (E006–E030): Kaggle Tesla T4, batch 8, fp16 `torch.autocast`, 224 px, 1 view trừ E013 (2 view). TC-CLIP chạy ở chế độ tất định; X-CLIP và VideoMAE dùng `warn_only`. Top-1 (E031–E033): RTX 5050 Laptop 8 GB, batch 8, fp16, 224 px, 1 view.
+- Top-1 (E006–E030): Kaggle Tesla T4, batch 8, fp16 `torch.autocast`, 224 px, 1 view trừ E013 (2 view). TC-CLIP chạy ở chế độ tất định; X-CLIP và VideoMAE dùng `warn_only`. Top-1 (E031–E034): RTX 5050 Laptop 8 GB, batch 8, fp16, 224 px, 1 view.
 - Số frame: TC-CLIP 16, X-CLIP 32, ViFi-CLIP 32 (E014, E027), VideoMAE 16.
 - GFLOPs: fvcore, 1 MAC = 1 FLOP, 1 view, chỉ tính phần ảnh (text encoder cố định 121,9 GFLOPs, E003).
 - Throughput (E009): T4, batch 8 view, fp16 autocast, input ngẫu nhiên đã nằm trên GPU (không tính giải mã), 20 vòng warm-up + 100 vòng × 3 lần, chế độ GPU mặc định.
@@ -165,7 +178,7 @@ Hai cặp có CI95 < 0 có hiệu ứng ngược dấu, độ lớn ≈ 0,01 log
 | CATEO-H3 | Mô hình hoá chuyển đổi trạng thái giúp phân biệt hành động cùng đối tượng | Gián tiếp: VideoMAE có giám sát phân biệt được 12/12 cặp, nghĩa là thông tin chiều *học được* | Chưa kiểm chứng |
 | CATEO-H4 | Kết hợp tương tác + trạng thái giúp tổng quát hoá | – | Chưa kiểm chứng |
 | GC-H1 | Ngữ cảnh toàn cục + biến thiên cục bộ cho tín hiệu độ quan trọng frame | E006: điểm training-free `dev`, `red` không hơn `unif`/`rand` [Diễn giải: ánh xạ sang 2 nhánh GTIM do nhóm đặt]. E023: Spearman 0,049–0,095. E032 (SSv2): tráo lựa chọn giữa các video làm mất 14,4 điểm (64,17 → 49,72) khi giữ 2 đoạn | UCF101: **không được ủng hộ**. SSv2: **được ủng hộ** khi giữ ít đoạn |
-| GC-H2 | GTIM hơn / bổ sung cho Uniform Selection | E024, E026: không hơn ở tỉ lệ nào. E032 (SSv2): hơn chọn đều 16,67 điểm khi giữ 2 đoạn, nhưng thua cách đưa ít đoạn từ đầu ở cùng GFLOPs. E033: bộ chấm điểm ở đầu vào hơn chọn đều 16,16 / 4,63 / 1,99 điểm khi giữ 2 / 3 / 4 đoạn | UCF101/HMDB51: **không được ủng hộ**. SSv2: **được ủng hộ**, rõ nhất khi giữ ít đoạn và cắt ở đầu vào |
+| GC-H2 | GTIM hơn / bổ sung cho Uniform Selection | E024, E026: không hơn ở tỉ lệ nào. E032 (SSv2): hơn chọn đều 16,67 điểm khi giữ 2 đoạn, nhưng thua cách đưa ít đoạn từ đầu ở cùng GFLOPs. E033: bộ chấm điểm ở đầu vào hơn chọn đều 16,16 / 4,63 / 1,99 điểm khi giữ 2 / 3 / 4 đoạn. E034: trên nhóm lớp chưa thấy vẫn hơn chọn đều 11,62 / 2,99 điểm (2 / 3 đoạn), nhưng không hơn chênh lệch pixel | UCF101/HMDB51: **không được ủng hộ**. SSv2: **được ủng hộ**, rõ nhất khi giữ ít đoạn và cắt ở đầu vào |
 | GC-H3 | Giảm frame trước các tầng sau → giảm FLOPs / latency / bộ nhớ | E009: throughput tăng theo tỉ lệ GFLOPs; E003: text encoder cố định 29 % chặn mức tiết kiệm; E025: latency −36 % khi giữ 8 frame, bộ nhớ đỉnh không đổi | **Ủng hộ một phần** (không giảm bộ nhớ); `unif` có cùng lợi ích |
 | GC-H4 | Giữ được độ chính xác ở một số tỉ lệ | E005, E010: 6–8 frame ≈ 16 frame (UCF101), 4–8 ≥ 16 (HMDB51); E024: giữ 8–15 frame lệch 0 đến −0,42 điểm | Ủng hộ, nhưng chọn đều làm được bằng hoặc tốt hơn |
 | GC-H5 | Lợi ích phụ thuộc vị trí chèn, tỉ lệ, overhead | E024 dev: 78,07 / 78,73 / 78,50 khi cắt ở lớp 2 / 4 / 7. SSv2: lợi ích theo GFLOPs chỉ xuất hiện khi cắt ở đầu vào (E033), không khi cắt trước block 4 (E032), và mất khi giữ 4 đoạn | **Ủng hộ** trên SSv2; trên UCF101 chỉ mô tả |
@@ -177,10 +190,13 @@ Hai cặp có CI95 < 0 có hiệu ứng ngược dấu, độ lớn ≈ 0,01 log
 - **X-CLIP không phải mô hình nhạy thứ tự trong thực tế** dù có temporal position embedding trong MIT: đảo video chỉ đổi 0,3 % dự đoán (E027), D ≈ 0 ở mọi cặp (E028, E029). Lý do chưa kiểm tra trong code **[chưa xác minh]**.
 - **Vì sao GTIM thất bại trên UCF101/HMDB51 [Diễn giải]:** gần như không còn chỗ để cải thiện. Chọn đều 8 frame chỉ kém 16 frame 0,13 điểm (E024), và chọn theo đúng mục tiêu huấn luyện cũng chỉ đưa Top-1 về gần mức 16 frame trên tập dev. Cả bản training-free (E006) lẫn bản có học (E024) đều âm tính.
 - **SSv2 có tín hiệu mà UCF101/HMDB51 không có.** Giữ 2/8 đoạn bằng chọn đều mất 35,2 điểm (E031). `px` phản ứng theo từng video: tráo lựa chọn của nó giữa các video cùng lớp làm mất 12,2 điểm khi giữ 2 đoạn và 5,6 điểm khi giữ 3 đoạn (E033).
-- **Kết quả E033 cần đọc thận trọng:**
+- **Kết quả E033–E034 cần đọc thận trọng:**
   - Lợi thế chỉ xuất hiện ở vùng mất nhiều độ chính xác: `px` kém model đầy đủ 21,1 điểm (2 đoạn) và 9,2 điểm (3 đoạn). Backbone chưa được fine-tune cho đầu vào ít đoạn.
   - Ở cùng latency GPU, mức 3 đoạn chỉ còn hơn +0,49 [−0,75; 1,78]. Ở mức này `px` cũng chưa tách được khỏi cách dùng chênh lệch pixel (+1,50 [−0,14; 3,10]).
-  - `px` được huấn luyện trên chính 24 lớp dùng để đánh giá. Tập test đã được xem ở E031–E032, nên không còn mù hoàn toàn.
+  - Ở E033, `px` được huấn luyện trên chính 24 lớp dùng để đánh giá. E034 cho thấy lợi thế so với tổ hợp cố định còn giữ được trên lớp chưa thấy, nhưng phần hơn chênh lệch pixel thì không, khi giấu cả nhóm lớp. Nếu điều này lặp lại trên 150 lớp còn lại, nên dùng chênh lệch pixel vì đơn giản hơn **[Diễn giải]**.
+  - Lợi thế ở E034 không đều giữa các lớp: khi giấu nhóm và giữ 2 đoạn, bootstrap theo lớp cho CI95 [−0,15; 7,66], chứa 0. Nhóm trạng thái và chứa đựng không có lợi ích rõ ở mức nào (+2,36 [−1,81; 6,39] và −0,07 [−3,54; 3,54], so với tổ hợp cố định cùng số đoạn).
+  - E034 chỉ là phép thử gần đúng: vẫn trong 24 lớp cặp ngược chiều, và backbone đã học cả 174 lớp. Giấu nhóm còn làm giảm dữ liệu huấn luyện (2.055–3.567 so với 3.895 video), nên một phần mức giảm có thể do thiếu dữ liệu.
+  - Tập test đã được xem ở E031–E033, nên không còn mù hoàn toàn.
 - **Tiêu chí S1-ref′ (E030)** được ghi vào header notebook **trước** khi chạy, nhưng mới ở dạng đề xuất; nhóm cần xác nhận chính thức.
 - **VideoMAE đạt 82,71 % trên 24 lớp này** (1 view), cao hơn 70,6 % trên model card (toàn bộ validation). Điều này hợp lý vì đây là các lớp có chuyển động rõ **[Diễn giải, chưa xác minh]**. Phần tiền xử lý nhóm tự viết khớp processor của transformers (sai khác tối đa 2,4·10⁻⁷).
 
@@ -192,7 +208,7 @@ Hai cặp có CI95 < 0 có hiệu ứng ngược dấu, độ lớn ≈ 0,01 log
 | Không có mô hình CLIP-based nào nhạy thứ tự để làm đối chứng | Phép thăm dò HMDB51 (E028) không đọc được | Dùng VideoMAE (không phải CLIP) làm đối chứng dương | Không |
 | Hướng CATEO cần huấn luyện trên SSv2 (≈ 169k video train [chưa xác minh]) | GPU miễn phí có thể không đủ [Giả thuyết] | Chưa ước lượng chi tiết | **Có** – GPU lab (mục 10) |
 | Output E029 giải nén đè `setup/` của lần chạy E027 | Mất `inputs.json` của lần 14/12 (thông tin checkpoint ViFi-CLIP); `versions.json` không đổi | Ghi chú trong `E027_E029_ket_qua.md` | Không |
-| GPU miễn phí kỳ này: ≈ 15,30 giờ T4 (E006 3,19 + E007 1,01 + E008 1,40 + E010 0,31 + E013–E016 1,69 + E023–E026 4,75 + E027–E030 2,95); luỹ kế ≈ 18,8 giờ. Thêm ≈ 3,3 giờ trên máy cá nhân (E031–E033). `project/compute_budget.md` §3 chưa có dòng cho E006–E016 | Còn trong hạn mức | – | Chờ cô trả lời về GPU lab |
+| GPU miễn phí kỳ này: ≈ 15,30 giờ T4 (E006 3,19 + E007 1,01 + E008 1,40 + E010 0,31 + E013–E016 1,69 + E023–E026 4,75 + E027–E030 2,95); luỹ kế ≈ 18,8 giờ. Thêm ≈ 4,5 giờ trên máy cá nhân (E031–E034). `project/compute_budget.md` §3 chưa có dòng cho E006–E016 | Còn trong hạn mức | – | Chờ cô trả lời về GPU lab |
 | Bộ chọn ở đầu vào phải giải mã đủ 16 frame (E033) | Nhanh hơn model đầy đủ, nhưng không còn lợi thế so với tổ hợp cố định khi tính thời gian đầu–cuối | Đo riêng thời gian giải mã (Bảng 3) | Không |
 
 ## 8. Các quyết định đã đưa ra
@@ -206,6 +222,7 @@ Hai cặp có CI95 < 0 có hiệu ứng ngược dấu, độ lớn ≈ 0,01 log
 | 18/12 [nhóm xác nhận] | Dừng tinh chỉnh bộ chấm điểm frame cho UCF101/HMDB51 zero-shot | E006 và E024 cùng âm tính; E026 cùng chiều | Đổi kiến trúc hoặc mục tiêu huấn luyện của GTIM |
 | 20/12 | Thử chọn frame theo nội dung trên SSv2 với VideoMAE có giám sát (E031–E032) | SSv2 nhạy với thông tin thời gian (E030); chưa cần huấn luyện backbone | – |
 | 20/12 | Chuyển điểm cắt về đầu vào (E033), đặt trước quy tắc dừng | E032: cắt trước block 4 thua cách đưa ít đoạn từ đầu ở cùng GFLOPs | Cải tiến bộ chấm điểm ở block 4 (với 2 đoạn, oracle cũng không hơn cách đưa ít đoạn từ đầu) |
+| 20/12 | Thử trên lớp bị giấu trong 24 lớp trước (E034), rồi mới chạy 150 lớp còn lại (E035) | E033 huấn luyện và đánh giá trên cùng 24 lớp; video của 150 lớp còn lại không có trên máy | Fine-tune backbone ngay |
 
 ## 9. Kế hoạch 2 tuần tới (21/12 – 03/01)
 Phụ thuộc quyết định của cô ở mục 10. Các việc đánh dấu (chung) làm được cho mọi phương án.
@@ -214,14 +231,14 @@ Phụ thuộc quyết định của cô ở mục 10. Các việc đánh dấu (
 |---|---|---|---|---|
 | (chung) Paper note cho CATEO, GC, VideoMAE; thêm 2 dòng mới vào `literature_matrix.csv` | T, M | `literature/paper_notes/…` | Mỗi note có ≥ 1 bảng số chép kèm số Table; venue đã xác minh | 24/12 |
 | (chung) Bổ sung `compute_budget.md` §3 cho E006–E016; nhóm chốt tiêu chí S1-ref′ | M | `project/compute_budget.md`, log E030 | Số giờ khớp `experiment_log.csv` | 22/12 |
-| (nếu chọn phương án (a), mục 10) Đánh giá `px` và tổ hợp cố định **đã có** trên các lớp SSv2 còn lại, không huấn luyện lại | M | Kế hoạch trong `research/`, kết quả trong `experiments/results/` | Tiêu chí ghi trước khi chạy; `px` hơn tổ hợp cố định ở cùng GFLOPs khi giữ 2 hoặc 3 đoạn. Ước lượng ≤ 1 giờ trên máy cá nhân cho 5.000 video [Giả thuyết] | 27/12 |
+| (nếu chọn phương án (a), mục 10) **E035:** đánh giá `px` và tổ hợp cố định **đã có** trên 150 lớp SSv2 còn lại, không huấn luyện lại | M | `research/10_ssv2_px_tren_lop_moi.md` §3, notebook `E035_px_150_lop_ssv2_kaggle.ipynb` (đã chuẩn bị, **chưa chạy**) | Tiêu chí đã ghi trước: `px` hơn tổ hợp cố định ở cùng GFLOPs khi giữ 2 hoặc 3 đoạn (X1), và hơn chênh lệch pixel ở cùng mức đó (X2). Ước lượng ≈ 1–1,2 giờ T4 [Giả thuyết] | 27/12 |
 | (chỉ khi bước trên đạt) Ước lượng chi phí fine-tune backbone với đầu vào 2–3 đoạn | M | Mục mới trong `project/compute_budget.md` | Có ước lượng giờ GPU cho ít nhất 1 cấu hình | 03/01 |
 | (nếu chọn CATEO) Đọc 4 paper trong báo cáo CATEO (Look for the Change, Something-Else, Action Genome, Joint Discovery of Object States) | T | Paper notes | Xác định giao thức đánh giá và dataset (SSv2 / ChangeIt / Action Genome) | 01/01 |
 | (nếu chọn CATEO) Ước lượng chi phí huấn luyện trên SSv2 và tìm checkpoint CLIP đã học SSv2 để lặp lại thăm dò E029 | T + M | Mục mới trong `project/compute_budget.md` | Có ước lượng giờ GPU cho ít nhất 1 cấu hình; ghi rõ checkpoint nào đã kiểm tra | 01/01 |
 
 ## 10. Câu hỏi cần cô góp ý
 1. **Chọn hướng đi tiếp.** Trên UCF101/HMDB51 zero-shot, cả bản training-free lẫn bản có học của bộ chọn frame đều không hơn chọn đều, nên nhóm đề xuất không tiếp tục hướng GC trên hai dataset này. Còn 3 phương án:
-   (a) **Chọn frame theo nội dung trên SSv2:** đã có kết quả dương đầu tiên (E033) và chi phí thử tiếp thấp. Rủi ro: lợi ích mới thấy theo GFLOPs, ở mức độ chính xác còn thấp, trên 24 lớp.
+   (a) **Chọn frame theo nội dung trên SSv2:** đã có kết quả dương đầu tiên (E033), còn giữ được so với tổ hợp cố định trên lớp chưa thấy (E034), và chi phí thử tiếp thấp. Rủi ro: lợi ích mới thấy theo GFLOPs, ở mức độ chính xác còn thấp, trên 24 lớp; với nhóm lớp chưa thấy, bộ chấm điểm có học không hơn chênh lệch pixel.
    (b) **CATEO:** mô hình hoá chuyển đổi trạng thái trên SSv2. Khoảng trống lớn và đã đo được (E029–E030), nhưng cần huấn luyện, tức cần nhiều GPU.
    (c) **Kết hợp:** bộ chọn frame có ý thức trạng thái, đánh giá cả độ chính xác lẫn chi phí. [Giả thuyết]
    Cả ba đều phải bỏ giao thức zero-shot hiện tại. Nhóm nghiêng về làm (a) trước, vì bước kiểm tra tiếp theo rẻ và cho biết có nên đầu tư fine-tune hay không. [nhóm xác nhận] Cô thấy hướng này có phù hợp không?
