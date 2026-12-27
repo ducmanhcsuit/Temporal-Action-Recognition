@@ -1,0 +1,24 @@
+{
+ "exp_id": "E023",
+ "ann": "/kaggle/working/results/configs/ucf101_gtim_train_pool.txt",
+ "num_videos": 3030,
+ "layers": [
+  2,
+  4,
+  7
+ ],
+ "num_frames": 16,
+ "descriptor": "gtim.frame_descriptor = [CLS, mean patch] of the input of block l (output of block l-1), fp16",
+ "frame_logits": "logit_scale.exp() * cos(final CLS_t, per-video text embeddings), fp32",
+ "teacher_top1_on_pool": 79.8,
+ "mean_frame_top1_on_pool": 78.98,
+ "sampling": "uniform (segment centres), 1 view, 224 px",
+ "precision": "fp16 autocast (model fp32)",
+ "deterministic": true,
+ "ckpt_sha256": "5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a",
+ "checkpoint_keys": "resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])",
+ "wall_time_s": 531.1,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "command": "python /kaggle/tmp/scripts/gtim_cache.py --ckpt /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth --ckpt-sha256 5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a --ann /kaggle/working/results/configs/ucf101_gtim_train_pool.txt --root /kaggle/tmp/ucf101_flat --layers 2 4 7 --out /kaggle/working/results/E023/ucf101_train_pool.npz --batch-size 8 --workers 2"
+}

@@ -1,0 +1,88 @@
+19 configs, 0 already done, 19 to run
+Building val dataloader
+Loading CLIP (backbone: ViT-B/16)
+Using spatial positional embedding
+Weights not found for some missing keys:  ['visual.transformer.resblocks.1.attn.local_global_bias_table', 'visual.transformer.resblocks.2.attn.local_global_bias_table', 'visual.transformer.resblocks.3.attn.local_global_bias_table', 'visual.transformer.resblocks.4.attn.local_global_bias_table', 'visual.transformer.resblocks.5.attn.local_global_bias_table', 'visual.transformer.resblocks.6.attn.local_global_bias_table', 'visual.transformer.resblocks.7.attn.local_global_bias_table', 'visual.transformer.resblocks.8.attn.local_global_bias_table', 'visual.transformer.resblocks.9.attn.local_global_bias_table', 'visual.transformer.resblocks.10.attn.local_global_bias_table', 'visual.transformer.resblocks.11.attn.local_global_bias_table']
+[34m[1mBuilding TCCLIP[0m
+Video-conditional prompt learning
+Initial context: "a photo of a"
+Number of learnable text prompt vectors: 4
+Copy CLIP transformer 11th layer weights to prompt generation layer
+Prompt generation level: [11]
+Prompt generation stop grad: True
+Using context tokens from vision layer [11]
+----------------------------------------------------
+Freezed Parameters
+----------------------------------------------------
+Number of Parameters: 127.5M
+==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])
+=> loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+[0/1000] 23s
+[400/1000] 940s
+[800/1000] 1859s
+RESULT none 79.9  budget 1.0
+RESULT G_L2_r0.75_unif 78.9  budget 0.7708
+RESULT G_L2_r0.75_gtim_tch 79.2  budget 0.7708
+RESULT G_L2_r0.5_unif 77.9  budget 0.5417
+RESULT G_L2_r0.5_gtim_tch 78.9  budget 0.5417
+RESULT G_L2_r0.25_unif 76.6  budget 0.3125
+RESULT G_L2_r0.25_gtim_tch 76.1  budget 0.3125
+RESULT G_L4_r0.75_unif 78.7  budget 0.8125
+RESULT G_L4_r0.75_gtim_tch 79.6  budget 0.8125
+RESULT G_L4_r0.5_unif 78.3  budget 0.625
+RESULT G_L4_r0.5_gtim_tch 78.2  budget 0.625
+RESULT G_L4_r0.25_unif 77.0  budget 0.4375
+RESULT G_L4_r0.25_gtim_tch 78.4  budget 0.4375
+RESULT G_L7_r0.75_unif 78.5  budget 0.875
+RESULT G_L7_r0.75_gtim_tch 80.0  budget 0.875
+RESULT G_L7_r0.5_unif 77.8  budget 0.75
+RESULT G_L7_r0.5_gtim_tch 78.3  budget 0.75
+RESULT G_L7_r0.25_unif 77.1  budget 0.625
+RESULT G_L7_r0.25_gtim_tch 77.2  budget 0.625
+IDENTITY CHECK {'config': 'none', 'bitwise_equal': True, 'max_abs_diff': 0.0}
+23 configs, 1 already done, 22 to run
+Building val dataloader
+Loading CLIP (backbone: ViT-B/16)
+Using spatial positional embedding
+Weights not found for some missing keys:  ['visual.transformer.resblocks.1.attn.local_global_bias_table', 'visual.transformer.resblocks.2.attn.local_global_bias_table', 'visual.transformer.resblocks.3.attn.local_global_bias_table', 'visual.transformer.resblocks.4.attn.local_global_bias_table', 'visual.transformer.resblocks.5.attn.local_global_bias_table', 'visual.transformer.resblocks.6.attn.local_global_bias_table', 'visual.transformer.resblocks.7.attn.local_global_bias_table', 'visual.transformer.resblocks.8.attn.local_global_bias_table', 'visual.transformer.resblocks.9.attn.local_global_bias_table', 'visual.transformer.resblocks.10.attn.local_global_bias_table', 'visual.transformer.resblocks.11.attn.local_global_bias_table']
+[34m[1mBuilding TCCLIP[0m
+Video-conditional prompt learning
+Initial context: "a photo of a"
+Number of learnable text prompt vectors: 4
+Copy CLIP transformer 11th layer weights to prompt generation layer
+Prompt generation level: [11]
+Prompt generation stop grad: True
+Using context tokens from vision layer [11]
+----------------------------------------------------
+Freezed Parameters
+----------------------------------------------------
+Number of Parameters: 127.5M
+==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])
+=> loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+[0/1000] 28s
+[400/1000] 1258s
+[800/1000] 2487s
+RESULT G_L4_r0.9_unif 79.2  budget 0.9531
+RESULT G_L4_r0.9_gtim_tch 80.0  budget 0.9531
+RESULT G_L4_r0.9_rand_s0 79.6  budget 0.9531
+RESULT G_L4_r0.9_gtim_tf 79.0  budget 0.9531
+RESULT G_L4_r0.9_gtim_sup 78.9  budget 0.9531
+RESULT G_L4_r0.9_oracle_tch 79.7  budget 0.9531
+RESULT G_L4_r0.9_oracle_gt 80.5  budget 0.9531
+RESULT G_L4_r0.75_rand_s0 78.8  budget 0.8125
+RESULT G_L4_r0.75_gtim_tf 78.7  budget 0.8125
+RESULT G_L4_r0.75_gtim_sup 78.3  budget 0.8125
+RESULT G_L4_r0.75_oracle_tch 79.3  budget 0.8125
+RESULT G_L4_r0.75_oracle_gt 82.8  budget 0.8125
+RESULT G_L4_r0.5_rand_s0 77.8  budget 0.625
+RESULT G_L4_r0.5_gtim_tf 78.7  budget 0.625
+RESULT G_L4_r0.5_gtim_sup 79.0  budget 0.625
+RESULT G_L4_r0.5_oracle_tch 79.8  budget 0.625
+RESULT G_L4_r0.5_oracle_gt 85.9  budget 0.625
+RESULT G_L4_r0.25_rand_s0 76.7  budget 0.4375
+RESULT G_L4_r0.25_gtim_tf 76.8  budget 0.4375
+RESULT G_L4_r0.25_gtim_sup 77.7  budget 0.4375
+RESULT G_L4_r0.25_oracle_tch 79.4  budget 0.4375
+RESULT G_L4_r0.25_oracle_gt 87.1  budget 0.4375

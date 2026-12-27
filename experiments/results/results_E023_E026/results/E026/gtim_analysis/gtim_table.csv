@@ -1,0 +1,9 @@
+layer,rho,final_frames,score,seed,config,top1,diagnostic,diff_vs_unif_pt,unif_ci95_lo,unif_ci95_hi,mcnemar_vs_unif_p,diff_vs_rand_pt,rand_ci95_lo,rand_ci95_hi,rand_signflip_p,diff_vs_none_pt,mcnemar_vs_none_p,gflops_vision,gflops_source,uniform_input_uniform_interp_top1,uniform_input_uniform_mix,uniform_input_diff_vs_uniform_pt,uniform_input_ci95_lo,uniform_input_ci95_hi,gflops_full,throughput_b8,latency_ms_b1,peak_mem_gb_b8,rand_mean,rand_std
+4,0.5,8,gtim_tch,,G_L4_r0.5_gtim_tch,51.9,False,-0.72,-2.03,0.78,0.3469,-0.98,-2.29,0.39,0.1862,0.13,0.9267,188.83,fvcore,52.5,0.75xT8+0.25xT16,-0.6,-1.96,0.85,310.76,15.29,65.19,2.62,,
+4,0.5,8,gtim_tf,,G_L4_r0.5_gtim_tf,51.63,False,-0.98,-2.22,0.26,0.1633,-1.24,-2.55,0.07,0.0834,-0.13,0.9161,187.7,estimated (300.32 x budget),52.5,0.75xT8+0.25xT16,-0.87,-2.02,0.29,,,,,,
+4,0.5,8,rand,0,G_L4_r0.5_rand_s0,52.88,False,0.26,-0.92,1.44,0.7493,,,,,1.11,0.1074,187.7,estimated (300.32 x budget),52.5,0.75xT8+0.25xT16,0.37,-0.77,1.53,,,,,52.88,
+4,0.5,8,unif,,G_L4_r0.5_unif,52.61,False,,,,,-0.26,-1.44,0.92,0.7455,0.85,0.1875,188.83,fvcore,52.5,0.75xT8+0.25xT16,0.12,-0.96,1.16,310.75,15.36,65.1,2.62,,
+4,0.25,4,gtim_tch,,G_L4_r0.25_gtim_tch,50.52,False,-1.76,-3.46,-0.26,0.0364,-1.37,-3.14,0.26,0.1406,-1.24,0.195,134.74,fvcore,52.69,0.45xT6+0.55xT8,-2.16,-3.85,-0.59,256.67,21.63,47.17,2.62,,
+4,0.25,4,gtim_tf,,G_L4_r0.25_gtim_tf,49.15,False,-3.14,-4.84,-1.5,0.0002,-2.75,-4.38,-1.18,0.0022,-2.61,0.0018,131.39,estimated (300.32 x budget),52.67,0.54xT6+0.46xT8,-3.52,-5.0,-2.09,,,,,,
+4,0.25,4,rand,0,G_L4_r0.25_rand_s0,51.9,False,-0.39,-1.76,0.98,0.6455,,,,,0.13,0.9302,131.39,estimated (300.32 x budget),52.67,0.54xT6+0.46xT8,-0.78,-2.1,0.54,,,,,51.9,
+4,0.25,4,unif,,G_L4_r0.25_unif,52.29,False,,,,,0.39,-0.98,1.76,0.6509,0.52,0.5363,134.74,fvcore,52.69,0.45xT6+0.55xT8,-0.4,-1.57,0.82,256.67,21.67,50.15,2.62,,

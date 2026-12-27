@@ -1,0 +1,17 @@
+{
+ "variant": "orig",
+ "top1": 47.78,
+ "top5": 72.03,
+ "num_videos": 1530,
+ "model": "xclip_hf",
+ "num_frames": 32,
+ "hf": "microsoft/xclip-base-patch16-zero-shot@6746d6a5202bf24300cd9bf36f457f174483d41b",
+ "pipeline": "X-CLIP repo val_pipeline (segment centres, Resize 256, CenterCrop 224), 1 view",
+ "precision": "fp16 autocast",
+ "deterministic": "True (warn_only)",
+ "ann": "/kaggle/tmp/tc-clip/datasets_splits/hmdb_splits/val1.txt",
+ "model_time_s": 171.9,
+ "batch_size": 8,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130"
+}

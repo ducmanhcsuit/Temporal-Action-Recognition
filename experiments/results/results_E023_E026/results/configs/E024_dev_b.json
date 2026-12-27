@@ -1,0 +1,221 @@
+[
+ {
+  "name": "none",
+  "mode": "none"
+ },
+ {
+  "name": "G_L4_r0.9_unif",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "unif"
+ },
+ {
+  "name": "G_L4_r0.9_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_tch.pt"
+ },
+ {
+  "name": "G_L4_r0.9_rand_s0",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "rand",
+  "seed": 0
+ },
+ {
+  "name": "G_L4_r0.9_gtim_tf",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "gtim_tf"
+ },
+ {
+  "name": "G_L4_r0.9_gtim_sup",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_sup.pt"
+ },
+ {
+  "name": "G_L4_r0.9_oracle_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "oracle",
+  "target": "tch"
+ },
+ {
+  "name": "G_L4_r0.9_oracle_gt",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "oracle",
+  "target": "gt"
+ },
+ {
+  "name": "G_L4_r0.75_rand_s0",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.75,
+  "score": "rand",
+  "seed": 0
+ },
+ {
+  "name": "G_L4_r0.75_gtim_tf",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.75,
+  "score": "gtim_tf"
+ },
+ {
+  "name": "G_L4_r0.75_gtim_sup",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.75,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_sup.pt"
+ },
+ {
+  "name": "G_L4_r0.75_oracle_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.75,
+  "score": "oracle",
+  "target": "tch"
+ },
+ {
+  "name": "G_L4_r0.75_oracle_gt",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.75,
+  "score": "oracle",
+  "target": "gt"
+ },
+ {
+  "name": "G_L4_r0.5_rand_s0",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.5,
+  "score": "rand",
+  "seed": 0
+ },
+ {
+  "name": "G_L4_r0.5_gtim_tf",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.5,
+  "score": "gtim_tf"
+ },
+ {
+  "name": "G_L4_r0.5_gtim_sup",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.5,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_sup.pt"
+ },
+ {
+  "name": "G_L4_r0.5_oracle_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.5,
+  "score": "oracle",
+  "target": "tch"
+ },
+ {
+  "name": "G_L4_r0.5_oracle_gt",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.5,
+  "score": "oracle",
+  "target": "gt"
+ },
+ {
+  "name": "G_L4_r0.25_rand_s0",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "rand",
+  "seed": 0
+ },
+ {
+  "name": "G_L4_r0.25_gtim_tf",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "gtim_tf"
+ },
+ {
+  "name": "G_L4_r0.25_gtim_sup",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_sup.pt"
+ },
+ {
+  "name": "G_L4_r0.25_oracle_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "oracle",
+  "target": "tch"
+ },
+ {
+  "name": "G_L4_r0.25_oracle_gt",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "oracle",
+  "target": "gt"
+ }
+]

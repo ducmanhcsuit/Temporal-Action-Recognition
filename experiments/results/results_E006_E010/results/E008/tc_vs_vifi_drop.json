@@ -1,0 +1,45 @@
+{
+ "what": "post-hoc (16/11/2026): paired difference of accuracy drops, (TC-CLIP config - TC-CLIP none) - (ViFi-CLIP config - ViFi-CLIP none), same 3783 videos, 16 input frames, argmax Top-1; bootstrap 2000 resamples seed 0 (ee_common.bootstrap_mean_ci)",
+ "rows": [
+  {
+   "config": "A_L2_r0.1875_unif",
+   "tc_drop_pt": -2.64,
+   "vifi_drop_pt": -3.38,
+   "diff_of_drops_pt": 0.74,
+   "ci95": [
+    -0.42,
+    1.82
+   ]
+  },
+  {
+   "config": "A_L2_r0.25_unif",
+   "tc_drop_pt": -1.08,
+   "vifi_drop_pt": -2.56,
+   "diff_of_drops_pt": 1.48,
+   "ci95": [
+    0.4,
+    2.54
+   ]
+  },
+  {
+   "config": "A_L3_r0.25_unif",
+   "tc_drop_pt": -1.4,
+   "vifi_drop_pt": -2.56,
+   "diff_of_drops_pt": 1.16,
+   "ci95": [
+    0.11,
+    2.17
+   ]
+  },
+  {
+   "config": "A_L4_r0.25_unif",
+   "tc_drop_pt": -0.95,
+   "vifi_drop_pt": -2.56,
+   "diff_of_drops_pt": 1.61,
+   "ci95": [
+    0.58,
+    2.62
+   ]
+  }
+ ]
+}

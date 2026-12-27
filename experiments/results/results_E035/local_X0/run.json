@@ -1,0 +1,8 @@
+{
+ "n": 1440,
+ "wall_time_s": 335.5,
+ "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+ "precision": "fp16",
+ "batch_size": 8,
+ "command": "experiments/scripts/ssv2_px_rest.py run --list experiments/results/results_E035/kaggle_bundle/X0_videos.txt --videos data/ssv2_e029/videos --e033 experiments/results/results_E035/kaggle_bundle --out experiments/results/results_E035/local_X0 --workers 0"
+}

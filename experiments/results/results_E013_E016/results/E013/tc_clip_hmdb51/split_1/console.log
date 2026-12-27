@@ -1,0 +1,69 @@
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W1114 21:27:05.829203621 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+[11-14 21:27:06 TCCLIP](main.py 252): INFO working dir: /kaggle/working/results/E013/tc_clip_hmdb51/split_1
+[11-14 21:27:06 TCCLIP](main.py 257): INFO [34m[1mSingle GPU[0m
+Setting random seed: 1024
+Using CuDNN Benchmark
+[11-14 21:27:06 TCCLIP](main.py 269): INFO Total batch size (256) = num_gpus (1) * batch_size (4) * accumulation_steps (64)
+[11-14 21:27:06 TCCLIP](print_utils.py 41): INFO [34m[1mSelected Options[0m
+[11-14 21:27:06 TCCLIP](print_utils.py 43): INFO 	-trainer: tc_clip
+[11-14 21:27:06 TCCLIP](print_utils.py 43): INFO 	-optimizer: adamw
+[11-14 21:27:06 TCCLIP](print_utils.py 43): INFO 	-logging: wandb
+[11-14 21:27:06 TCCLIP](print_utils.py 43): INFO 	-data: e013_hmdb51_val1
+[11-14 21:27:06 TCCLIP](print_utils.py 43): INFO 	-common: default
+[11-14 21:27:06 TCCLIP](print_utils.py 43): INFO 	-aug: default_aug
+[11-14 21:27:06 TCCLIP](print_utils.py 44): INFO [34m[1mOverrides[0m
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-data: e013_hmdb51_val1
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-trainer: tc_clip
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-eval: test
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-resume: /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-output: /kaggle/working/results/E013/tc_clip_hmdb51/split_1
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-wise_ft: 0.0
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-seed: 1024
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-hmdb51.root: /kaggle/tmp/hmdb51_flat
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-opt_level: O0
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-use_wandb: false
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-test_batch_size: 8
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-+amp_fp16: true
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-+dump_preds: true
+[11-14 21:27:06 TCCLIP](print_utils.py 47): INFO 	-+gather_filename: true
+[11-14 21:27:06 TCCLIP](print_utils.py 48): INFO 
+[11-14 21:27:06 TCCLIP](main.py 148): INFO ======== Testing with multi-view inference: 16x2x1 ========
+[11-14 21:27:06 TCCLIP](main.py 161): INFO ======== Start evaluation on [34m[1mhmdb51_val1[0m =======
+[11-14 21:27:06 TCCLIP](build.py 144): INFO Building val dataloader
+[11-14 21:27:06 TCCLIP](build_trainer.py 56): INFO Loading CLIP (backbone: ViT-B/16)
+Using spatial positional embedding
+Weights not found for some missing keys:  ['visual.transformer.resblocks.1.attn.local_global_bias_table', 'visual.transformer.resblocks.2.attn.local_global_bias_table', 'visual.transformer.resblocks.3.attn.local_global_bias_table', 'visual.transformer.resblocks.4.attn.local_global_bias_table', 'visual.transformer.resblocks.5.attn.local_global_bias_table', 'visual.transformer.resblocks.6.attn.local_global_bias_table', 'visual.transformer.resblocks.7.attn.local_global_bias_table', 'visual.transformer.resblocks.8.attn.local_global_bias_table', 'visual.transformer.resblocks.9.attn.local_global_bias_table', 'visual.transformer.resblocks.10.attn.local_global_bias_table', 'visual.transformer.resblocks.11.attn.local_global_bias_table']
+[11-14 21:27:09 TCCLIP](build_trainer.py 59): INFO [34m[1mBuilding TCCLIP[0m
+[11-14 21:27:09 TCCLIP](tc_clip_prompt_learner.py 54): INFO Video-conditional prompt learning
+[11-14 21:27:09 TCCLIP](tc_clip_prompt_learner.py 55): INFO Initial context: "a photo of a"
+[11-14 21:27:09 TCCLIP](tc_clip_prompt_learner.py 56): INFO Number of learnable text prompt vectors: 4
+[11-14 21:27:09 TCCLIP](tc_clip_text_encoder.py 96): INFO Copy CLIP transformer 11th layer weights to prompt generation layer
+[11-14 21:27:09 TCCLIP](tc_clip_text_encoder.py 106): INFO Prompt generation level: [11]
+[11-14 21:27:09 TCCLIP](tc_clip_text_encoder.py 107): INFO Prompt generation stop grad: True
+[11-14 21:27:09 TCCLIP](tc_clip.py 27): INFO Using context tokens from vision layer [11]
+[11-14 21:27:09 TCCLIP](build_trainer.py 97): INFO ----------------------------------------------------
+[11-14 21:27:09 TCCLIP](build_trainer.py 98): INFO Freezed Parameters
+[11-14 21:27:09 TCCLIP](build_trainer.py 102): INFO ----------------------------------------------------
+[11-14 21:27:09 TCCLIP](build_trainer.py 105): INFO Number of Parameters: 127.5M
+[11-14 21:27:09 TCCLIP](tools.py 180): INFO ==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+[11-14 21:27:10 TCCLIP](tools.py 208): INFO resume model: _IncompatibleKeys(missing_keys=['module.prompt_learner.token_prefix', 'module.prompt_learner.token_suffix'], unexpected_keys=[])
+[11-14 21:27:10 TCCLIP](tools.py 218): INFO => loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+[11-14 21:27:10 TCCLIP](main.py 179): INFO Loaded checkpoint at epoch 10 with max accuracy 81.3
+[11-14 21:27:10 TCCLIP](engine.py 86): INFO 2 views inference
+[11-14 21:27:13 TCCLIP](logger.py 188): INFO Val:  [  0/192]  eta: 0:10:39  acc1: 25.0000 (25.0000)  acc5: 62.5000 (62.5000)  time: 3.3313  data: 0.4286  max mem: 2967
+[11-14 21:29:22 TCCLIP](logger.py 188): INFO Val:  [ 50/192]  eta: 0:06:09  acc1: 50.0000 (53.4314)  acc5: 87.5000 (77.6961)  time: 2.5847  data: 0.4770  max mem: 2967
+[11-14 21:31:32 TCCLIP](logger.py 188): INFO Val:  [100/192]  eta: 0:03:59  acc1: 50.0000 (51.3614)  acc5: 87.5000 (77.8465)  time: 2.6012  data: 0.4812  max mem: 2967
+[11-14 21:33:42 TCCLIP](logger.py 188): INFO Val:  [150/192]  eta: 0:01:49  acc1: 50.0000 (52.0695)  acc5: 75.0000 (78.5596)  time: 2.5837  data: 0.4719  max mem: 2967
+[11-14 21:35:27 TCCLIP](logger.py 188): INFO Val:  [191/192]  eta: 0:00:02  acc1: 62.5000 (52.3529)  acc5: 75.0000 (78.0392)  time: 2.5085  data: 0.4639  max mem: 2967
+[11-14 21:35:27 TCCLIP](logger.py 202): INFO Val: Total time: 0:08:17 (2.5896 s / it)
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[11-14 21:35:27 TCCLIP](engine.py 133): INFO  * Acc@1 52.353 Acc@5 78.039
+[11-14 21:35:27 TCCLIP](main.py 190): INFO Accuracy of the checkpoint on [34m[1mhmdb51_val1[0m test videos (size: 1530): Acc@1 52.4, Acc@5 78.0
+[11-14 21:35:27 TCCLIP](main.py 214): INFO Accuracy of the checkpoint on hmdb51_val test videos: Acc@1 52.4, Acc@5 78.0
+
+[rank0]:[W1114 21:35:27.781834825 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())

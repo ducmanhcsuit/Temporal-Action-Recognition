@@ -1,0 +1,5 @@
+config,mode,layers,rho,score,sim,seed,absorb,final_frames,vision_budget_analytic,top1,top1_labels_fixed,num_videos,model_time_s
+none,none,,1.0,,,,False,16,1.0,51.96,52.35,1530,233.1
+A_L4_r0.25_unif,prune,4,0.25,unif,,,False,4,0.4375,52.29,52.61,1530,115.8
+A_L2_r0.25_unif,prune,2,0.25,unif,,,False,4,0.3125,52.29,52.22,1530,89.4
+A_L3+7_r0.5_rand_s0,prune,3+7,0.5,rand,,0,False,4,0.4583,50.85,51.5,1530,118.9

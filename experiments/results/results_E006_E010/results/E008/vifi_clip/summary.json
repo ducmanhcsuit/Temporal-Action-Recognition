@@ -1,0 +1,9 @@
+{
+ "identity_check": {
+  "config": "none",
+  "max_abs_logit_diff_vs_repo_forward": 0.015985488891601562,
+  "same_argmax": true
+ },
+ "wall_time_s": 241.6,
+ "command": "/kaggle/tmp/scripts/vificlip_reduce_eval.py --vifi-dir /kaggle/tmp/ViFi-CLIP --ckpt /kaggle/tmp/ckpt/vifi_clip_10_epochs_k400_full_finetuned.pth --ckpt-sha256 ff6a69a2641532518cbcd4497a2f246c67ac5e0a930cc7ae90e7fd200ddf5714 --dataset ucf101 --ann /kaggle/tmp/tc-clip/datasets_splits/ucf_splits/val1.txt --root /kaggle/tmp/ucf101_flat --configs /kaggle/working/results/configs/E008_vifi.json --out /kaggle/working/results/E008/vifi_clip --num-frames 16 --batch 8 --workers 2"
+}

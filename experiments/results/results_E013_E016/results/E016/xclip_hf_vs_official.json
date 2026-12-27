@@ -1,0 +1,64 @@
+[
+ {
+  "dataset": "ucf101",
+  "split": 1,
+  "n_common": 3782,
+  "top1_official": 74.09,
+  "top1_hf": 74.06,
+  "top1_agreement_pct": 99.79
+ },
+ {
+  "dataset": "ucf101",
+  "split": 2,
+  "n_common": 3734,
+  "top1_official": 73.67,
+  "top1_hf": 73.65,
+  "top1_agreement_pct": 99.84
+ },
+ {
+  "dataset": "ucf101",
+  "split": 3,
+  "n_common": 3696,
+  "top1_official": 73.11,
+  "top1_hf": 73.08,
+  "top1_agreement_pct": 99.78
+ },
+ {
+  "dataset": "hmdb51",
+  "split": 1,
+  "n_common": 1530,
+  "top1_official": 47.71,
+  "top1_hf": 47.78,
+  "top1_agreement_pct": 99.67
+ },
+ {
+  "dataset": "hmdb51",
+  "split": 2,
+  "n_common": 1530,
+  "top1_official": 46.6,
+  "top1_hf": 46.54,
+  "top1_agreement_pct": 99.54
+ },
+ {
+  "dataset": "hmdb51",
+  "split": 3,
+  "n_common": 1530,
+  "top1_official": 46.6,
+  "top1_hf": 46.67,
+  "top1_agreement_pct": 99.74
+ },
+ {
+  "dataset": "ucf101",
+  "split": "mean",
+  "delta_top1_hf_minus_official": -0.03,
+  "criterion": "|delta| <= 1.0 (pre-set by the team)",
+  "pass": true
+ },
+ {
+  "dataset": "hmdb51",
+  "split": "mean",
+  "delta_top1_hf_minus_official": 0.03,
+  "criterion": "|delta| <= 1.0 (pre-set by the team)",
+  "pass": true
+ }
+]

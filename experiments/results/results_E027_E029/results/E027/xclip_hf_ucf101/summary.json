@@ -1,0 +1,17 @@
+{
+ "exp_id": "E027",
+ "model": "xclip_hf",
+ "ann": "/kaggle/working/results/configs/E027_ucf101_list.txt",
+ "num_videos": 3783,
+ "top1": {
+  "orig": 74.04,
+  "rev": 73.96,
+  "shuf_s0": 74.04,
+  "static": 63.36,
+  "half1": 71.66,
+  "half2": 72.38
+ },
+ "wall_time_s_last_run": 2595.8,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py xclip_hf --xclip-dir /kaggle/tmp/VideoX/X-CLIP --label-file /kaggle/tmp/VideoX/X-CLIP/labels/ucf_101_labels.csv --hf-repo microsoft/xclip-base-patch16-zero-shot --hf-revision 6746d6a5202bf24300cd9bf36f457f174483d41b --ann /kaggle/working/results/configs/E027_ucf101_list.txt --root /kaggle/tmp/ucf101_flat --variants orig rev shuf_s0 static half1 half2 --out /kaggle/working/results/E027/xclip_hf_ucf101 --batch-size 8 --workers 2 --exp-id E027"
+}

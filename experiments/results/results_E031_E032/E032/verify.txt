@@ -1,0 +1,8 @@
+K2: internal-unif vs input-unif pred agreement 75.4%  top1 47.50 45.35 correct-only-internal 87 only-input 56
+  top fixed on pool [((3, 5), 51.3, 'test 58.75'), ((2, 4), 50.63, 'test 57.50'), ((3, 4), 48.19, 'test 56.32')] | best fixed ON TEST 58.75
+  gtim 64.17 | same sets shuffled across videos 49.72 | gtim-shuffled +14.44 [+12.94,+15.90] | -fixed video CI97.5 +5.42 [+3.05,+7.87] class-cluster CI95 +5.42 [+3.31,+7.45] | -unif class-cluster +16.67 [+10.72,+22.94]
+  per class gtim-fixed: wins 21 /24; worst [(-6.7, 'Moving [something] away from [something]'), (-5.6, 'Moving [something] closer to [something]'), (-2.8, 'Turning the camera downwards while filming [something]')] best [(10.6, 'Covering [something] with [something]'), (10.6, 'Moving [something] and [something] closer to each other'), (12.8, 'Putting [something] into [something]'), (17.2, 'Moving [something] down')]
+K4: internal-unif vs input-unif pred agreement 95.8%  top1 75.49 75.49 correct-only-internal 14 only-input 14
+  top fixed on pool [((0, 2, 4, 6), 74.89, 'test 78.06'), ((1, 3, 4, 6), 74.61, 'test 76.74'), ((0, 3, 4, 6), 74.4, 'test 78.19')] | best fixed ON TEST 78.19
+  gtim 77.43 | same sets shuffled across videos 68.10 | gtim-shuffled +9.33 [+8.19,+10.44] | -fixed video CI97.5 -0.63 [-2.27,+1.00] class-cluster CI95 -0.63 [-2.69,+1.37] | -unif class-cluster +1.94 [-0.69,+4.38]
+  per class gtim-fixed: wins 10 /24; worst [(-15.6, 'Moving [something] away from [something]'), (-8.3, 'Folding [something]'), (-5.6, 'Pushing [something] from right to left')] best [(2.8, 'Turning the camera right while filming [something]'), (6.1, 'Pushing [something] from left to right'), (8.3, 'Turning the camera downwards while filming [something]'), (9.4, 'Putting [something] into [something]')]

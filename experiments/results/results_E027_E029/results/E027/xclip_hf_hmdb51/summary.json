@@ -1,0 +1,17 @@
+{
+ "exp_id": "E027",
+ "model": "xclip_hf",
+ "ann": "/kaggle/tmp/tc-clip/datasets_splits/hmdb_splits/val1.txt",
+ "num_videos": 1530,
+ "top1": {
+  "orig": 47.78,
+  "rev": 47.78,
+  "shuf_s0": 47.65,
+  "static": 39.93,
+  "half1": 45.49,
+  "half2": 46.08
+ },
+ "wall_time_s_last_run": 1048.9,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py xclip_hf --xclip-dir /kaggle/tmp/VideoX/X-CLIP --label-file /kaggle/tmp/VideoX/X-CLIP/labels/hmdb_51_labels.csv --hf-repo microsoft/xclip-base-patch16-zero-shot --hf-revision 6746d6a5202bf24300cd9bf36f457f174483d41b --ann /kaggle/tmp/tc-clip/datasets_splits/hmdb_splits/val1.txt --root /kaggle/tmp/hmdb51_flat --variants orig rev shuf_s0 static half1 half2 --out /kaggle/working/results/E027/xclip_hf_hmdb51 --batch-size 8 --workers 2 --exp-id E027"
+}

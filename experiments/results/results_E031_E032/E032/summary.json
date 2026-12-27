@@ -1,0 +1,262 @@
+{
+ "n_test": 1440,
+ "n_pool": 3895,
+ "full_top1_test": 82.71,
+ "full_top1_pool": 79.46,
+ "fixed": {
+  "2": {
+   "unif": [
+    2,
+    6
+   ],
+   "ends": [
+    0,
+    7
+   ],
+   "fixed": [
+    3,
+    5
+   ],
+   "fixed_acc*": [
+    3,
+    5
+   ]
+  },
+  "4": {
+   "unif": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "ends": [
+    0,
+    2,
+    5,
+    7
+   ],
+   "fixed": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "fixed_acc*": [
+    0,
+    2,
+    4,
+    6
+   ]
+  }
+ },
+ "gtim": {
+  "gtim_tch_k2_s0": {
+   "best_epoch": 12,
+   "val_logp": -1.9607925415039062,
+   "val_spearman": 0.441880341880342,
+   "final_train_loss": 0.17920186142098377,
+   "test_top1": 63.89,
+   "n_distinct_sets_test": 27,
+   "most_common_set_share_test": 0.276
+  },
+  "gtim_tch_k2_s1": {
+   "best_epoch": 3,
+   "val_logp": -1.7727774381637573,
+   "val_spearman": 0.48846153846153845,
+   "final_train_loss": 0.12261367303753716,
+   "test_top1": 64.03,
+   "n_distinct_sets_test": 26,
+   "most_common_set_share_test": 0.308
+  },
+  "gtim_tch_k2_s2": {
+   "best_epoch": 4,
+   "val_logp": -1.8003956079483032,
+   "val_spearman": 0.4837606837606838,
+   "final_train_loss": 0.11685282967655193,
+   "test_top1": 64.58,
+   "n_distinct_sets_test": 23,
+   "most_common_set_share_test": 0.312
+  },
+  "gtim_sup_k2_s0": {
+   "best_epoch": 7,
+   "val_logp": -1.9859474897384644,
+   "val_spearman": 0.4772283272283273,
+   "final_train_loss": 0.15982231799614072,
+   "test_top1": 63.4,
+   "n_distinct_sets_test": 26,
+   "most_common_set_share_test": 0.206
+  },
+  "gtim_sup_k2_s1": {
+   "best_epoch": 3,
+   "val_logp": -1.8793666362762451,
+   "val_spearman": 0.4895604395604396,
+   "final_train_loss": 0.1100522795264289,
+   "test_top1": 63.96,
+   "n_distinct_sets_test": 25,
+   "most_common_set_share_test": 0.286
+  },
+  "gtim_sup_k2_s2": {
+   "best_epoch": 3,
+   "val_logp": -1.8454140424728394,
+   "val_spearman": 0.494932844932845,
+   "final_train_loss": 0.12394894309203737,
+   "test_top1": 63.4,
+   "n_distinct_sets_test": 26,
+   "most_common_set_share_test": 0.272
+  },
+  "gtim_tch_k4_s0": {
+   "best_epoch": 18,
+   "val_logp": -1.0585718154907227,
+   "val_spearman": 0.3715506715506716,
+   "final_train_loss": 0.20365671458496007,
+   "test_top1": 76.81,
+   "n_distinct_sets_test": 67,
+   "most_common_set_share_test": 0.159
+  },
+  "gtim_tch_k4_s1": {
+   "best_epoch": 1,
+   "val_logp": -0.8671050071716309,
+   "val_spearman": 0.4161782661782662,
+   "final_train_loss": 0.10951928225121382,
+   "test_top1": 78.19,
+   "n_distinct_sets_test": 61,
+   "most_common_set_share_test": 0.159
+  },
+  "gtim_tch_k4_s2": {
+   "best_epoch": 8,
+   "val_logp": -0.9208070635795593,
+   "val_spearman": 0.3975579975579977,
+   "final_train_loss": 0.11430264240537322,
+   "test_top1": 77.29,
+   "n_distinct_sets_test": 64,
+   "most_common_set_share_test": 0.197
+  },
+  "gtim_sup_k4_s0": {
+   "best_epoch": 20,
+   "val_logp": -1.2634326219558716,
+   "val_spearman": 0.3866300366300367,
+   "final_train_loss": 0.18537504653872844,
+   "test_top1": 78.12,
+   "n_distinct_sets_test": 67,
+   "most_common_set_share_test": 0.153
+  },
+  "gtim_sup_k4_s1": {
+   "best_epoch": 7,
+   "val_logp": -1.1181221008300781,
+   "val_spearman": 0.4342490842490843,
+   "final_train_loss": 0.12490512948913683,
+   "test_top1": 78.47,
+   "n_distinct_sets_test": 49,
+   "most_common_set_share_test": 0.213
+  },
+  "gtim_sup_k4_s2": {
+   "best_epoch": 4,
+   "val_logp": -1.1406511068344116,
+   "val_spearman": 0.41025641025641035,
+   "final_train_loss": 0.13281302044590598,
+   "test_top1": 78.19,
+   "n_distinct_sets_test": 42,
+   "most_common_set_share_test": 0.193
+  }
+ },
+ "freq": {
+  "2": {
+   "motion": [
+    130,
+    219,
+    343,
+    535,
+    574,
+    535,
+    362,
+    182
+   ],
+   "gtim_tf": [
+    1426,
+    1304,
+    24,
+    19,
+    29,
+    30,
+    47,
+    1
+   ],
+   "oracle_add*": [
+    185,
+    174,
+    332,
+    575,
+    569,
+    460,
+    310,
+    275
+   ],
+   "oracle_tch*": [
+    208,
+    199,
+    378,
+    486,
+    512,
+    431,
+    356,
+    310
+   ]
+  },
+  "4": {
+   "motion": [
+    322,
+    469,
+    723,
+    1001,
+    1061,
+    971,
+    766,
+    447
+   ],
+   "gtim_tf": [
+    1440,
+    1429,
+    699,
+    597,
+    326,
+    437,
+    695,
+    137
+   ],
+   "oracle_add*": [
+    485,
+    524,
+    700,
+    895,
+    976,
+    867,
+    679,
+    634
+   ],
+   "oracle_tch*": [
+    588,
+    602,
+    734,
+    797,
+    804,
+    759,
+    743,
+    733
+   ]
+  }
+ },
+ "input_unif_top1_test": {
+  "1": 14.37,
+  "2": 45.35,
+  "3": 68.96,
+  "4": 75.49,
+  "5": 79.24,
+  "6": 80.42,
+  "7": 80.56,
+  "8": 82.71
+ },
+ "uniform_input_mix": {
+  "2": "0.29 x K3 + 0.71 x K4 at 73.63 GFLOPs",
+  "4": "0.91 x K5 + 0.09 x K6 at 105.00 GFLOPs"
+ }
+}

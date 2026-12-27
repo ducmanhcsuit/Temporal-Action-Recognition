@@ -1,0 +1,8 @@
+{
+ "tcclip_ckpt": "https://huggingface.co/byminji/TC-CLIP/resolve/b6dba44770bf01c4814a7e602a971fa623eb30ad/zero_shot_k400/zero_shot_k400_tc_clip.pth",
+ "clip_vit_b16": "downloaded by the repos (OpenAI URL, sha256 checked by clip.py)",
+ "vifi_ckpt": "/kaggle/tmp/ckpt/vifi_clip_10_epochs_k400_full_finetuned.pth",
+ "vifi_ckpt_sha256": "ff6a69a2641532518cbcd4497a2f246c67ac5e0a930cc7ae90e7fd200ddf5714",
+ "ucf101": "Kaggle input /kaggle/input/datasets/pevogam/ucf101/UCF101/UCF-101",
+ "hmdb51": "https://huggingface.co/datasets/Serrelab/hmdb51/resolve/1f1e6df3fccdfe34a230e60c00a799b82905b35f/hmdb51_org.rar (sha256 9e714a0d8b76104d76e932764a7ca636f929fff66279cda3f2e326fa912a328e)"
+}

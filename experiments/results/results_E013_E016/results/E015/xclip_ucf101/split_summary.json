@@ -1,0 +1,27 @@
+{
+ "exp_id": "E015",
+ "model": "xclip",
+ "dataset": "ucf101",
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "num_frames": 32,
+ "views": "1x1",
+ "top1": [
+  74.09,
+  73.67,
+  73.11
+ ],
+ "mean": 73.62,
+ "std_ddof0": 0.4,
+ "std_ddof1": 0.49,
+ "resume_keys_ok": [
+  true,
+  true,
+  true
+ ],
+ "paper_ref": "72.0 (X-CLIP README zero-shot table, 32x224; std [chua xac minh])"
+}

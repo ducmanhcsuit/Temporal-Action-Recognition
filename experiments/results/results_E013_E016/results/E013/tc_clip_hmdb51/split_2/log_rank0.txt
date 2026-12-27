@@ -1,0 +1,57 @@
+[11-14 21:35:37 TCCLIP] (main.py 252): INFO working dir: /kaggle/working/results/E013/tc_clip_hmdb51/split_2
+[11-14 21:35:37 TCCLIP] (main.py 257): INFO [34m[1mSingle GPU[0m
+[11-14 21:35:37 TCCLIP] (main.py 269): INFO Total batch size (256) = num_gpus (1) * batch_size (4) * accumulation_steps (64)
+[11-14 21:35:37 TCCLIP] (print_utils.py 41): INFO [34m[1mSelected Options[0m
+[11-14 21:35:37 TCCLIP] (print_utils.py 43): INFO 	-trainer: tc_clip
+[11-14 21:35:37 TCCLIP] (print_utils.py 43): INFO 	-optimizer: adamw
+[11-14 21:35:37 TCCLIP] (print_utils.py 43): INFO 	-logging: wandb
+[11-14 21:35:37 TCCLIP] (print_utils.py 43): INFO 	-data: e013_hmdb51_val2
+[11-14 21:35:37 TCCLIP] (print_utils.py 43): INFO 	-common: default
+[11-14 21:35:37 TCCLIP] (print_utils.py 43): INFO 	-aug: default_aug
+[11-14 21:35:37 TCCLIP] (print_utils.py 44): INFO [34m[1mOverrides[0m
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-data: e013_hmdb51_val2
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-trainer: tc_clip
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-eval: test
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-resume: /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-output: /kaggle/working/results/E013/tc_clip_hmdb51/split_2
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-wise_ft: 0.0
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-seed: 1024
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-hmdb51.root: /kaggle/tmp/hmdb51_flat
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-opt_level: O0
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-use_wandb: false
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-test_batch_size: 8
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-+amp_fp16: true
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-+dump_preds: true
+[11-14 21:35:37 TCCLIP] (print_utils.py 47): INFO 	-+gather_filename: true
+[11-14 21:35:37 TCCLIP] (print_utils.py 48): INFO 
+[11-14 21:35:37 TCCLIP] (main.py 148): INFO ======== Testing with multi-view inference: 16x2x1 ========
+[11-14 21:35:37 TCCLIP] (main.py 161): INFO ======== Start evaluation on [34m[1mhmdb51_val2[0m =======
+[11-14 21:35:37 TCCLIP] (build.py 144): INFO Building val dataloader
+[11-14 21:35:37 TCCLIP] (build_trainer.py 56): INFO Loading CLIP (backbone: ViT-B/16)
+[11-14 21:35:40 TCCLIP] (build_trainer.py 59): INFO [34m[1mBuilding TCCLIP[0m
+[11-14 21:35:40 TCCLIP] (tc_clip_prompt_learner.py 54): INFO Video-conditional prompt learning
+[11-14 21:35:40 TCCLIP] (tc_clip_prompt_learner.py 55): INFO Initial context: "a photo of a"
+[11-14 21:35:40 TCCLIP] (tc_clip_prompt_learner.py 56): INFO Number of learnable text prompt vectors: 4
+[11-14 21:35:40 TCCLIP] (tc_clip_text_encoder.py 96): INFO Copy CLIP transformer 11th layer weights to prompt generation layer
+[11-14 21:35:40 TCCLIP] (tc_clip_text_encoder.py 106): INFO Prompt generation level: [11]
+[11-14 21:35:40 TCCLIP] (tc_clip_text_encoder.py 107): INFO Prompt generation stop grad: True
+[11-14 21:35:40 TCCLIP] (tc_clip.py 27): INFO Using context tokens from vision layer [11]
+[11-14 21:35:40 TCCLIP] (build_trainer.py 97): INFO ----------------------------------------------------
+[11-14 21:35:40 TCCLIP] (build_trainer.py 98): INFO Freezed Parameters
+[11-14 21:35:40 TCCLIP] (build_trainer.py 102): INFO ----------------------------------------------------
+[11-14 21:35:40 TCCLIP] (build_trainer.py 105): INFO Number of Parameters: 127.5M
+[11-14 21:35:41 TCCLIP] (tools.py 180): INFO ==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+[11-14 21:35:41 TCCLIP] (tools.py 208): INFO resume model: _IncompatibleKeys(missing_keys=['module.prompt_learner.token_prefix', 'module.prompt_learner.token_suffix'], unexpected_keys=[])
+[11-14 21:35:41 TCCLIP] (tools.py 218): INFO => loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+[11-14 21:35:41 TCCLIP] (main.py 179): INFO Loaded checkpoint at epoch 10 with max accuracy 81.3
+[11-14 21:35:41 TCCLIP] (engine.py 86): INFO 2 views inference
+[11-14 21:35:44 TCCLIP] (logger.py 188): INFO Val:  [  0/192]  eta: 0:10:51  acc1: 12.5000 (12.5000)  acc5: 50.0000 (50.0000)  time: 3.3958  data: 0.5522  max mem: 2967
+[11-14 21:37:56 TCCLIP] (logger.py 188): INFO Val:  [ 50/192]  eta: 0:06:15  acc1: 50.0000 (56.1275)  acc5: 75.0000 (79.6569)  time: 2.6246  data: 0.4942  max mem: 2967
+[11-14 21:40:06 TCCLIP] (logger.py 188): INFO Val:  [100/192]  eta: 0:04:01  acc1: 50.0000 (55.4455)  acc5: 75.0000 (78.9604)  time: 2.6046  data: 0.4774  max mem: 2967
+[11-14 21:42:17 TCCLIP] (logger.py 188): INFO Val:  [150/192]  eta: 0:01:50  acc1: 50.0000 (55.2980)  acc5: 75.0000 (79.1391)  time: 2.6109  data: 0.4806  max mem: 2967
+[11-14 21:44:03 TCCLIP] (logger.py 188): INFO Val:  [191/192]  eta: 0:00:02  acc1: 50.0000 (54.6405)  acc5: 75.0000 (78.4967)  time: 2.5146  data: 0.4645  max mem: 2967
+[11-14 21:44:03 TCCLIP] (logger.py 202): INFO Val: Total time: 0:08:21 (2.6125 s / it)
+[11-14 21:44:03 TCCLIP] (engine.py 133): INFO  * Acc@1 54.641 Acc@5 78.497
+[11-14 21:44:03 TCCLIP] (main.py 190): INFO Accuracy of the checkpoint on [34m[1mhmdb51_val2[0m test videos (size: 1530): Acc@1 54.6, Acc@5 78.5
+[11-14 21:44:03 TCCLIP] (main.py 214): INFO Accuracy of the checkpoint on hmdb51_val test videos: Acc@1 54.6, Acc@5 78.5
+

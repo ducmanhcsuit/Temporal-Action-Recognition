@@ -1,0 +1,268 @@
+{
+  "columns": [
+    {
+      "field": "exp_id",
+      "title": "exp_id",
+      "width": 96,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "alphanum",
+      "headerSort": true
+    },
+    {
+      "field": "status",
+      "title": "status",
+      "width": 93,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "date",
+      "title": "date",
+      "width": 84,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "owner",
+      "title": "owner",
+      "width": 95,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "rq",
+      "title": "rq",
+      "width": 70,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "hypothesis",
+      "title": "hypothesis",
+      "width": 756,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "independent_var",
+      "title": "independent_var",
+      "width": 462,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "controlled_vars",
+      "title": "controlled_vars",
+      "width": 850,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "config_file",
+      "title": "config_file",
+      "width": 497,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "command",
+      "title": "command",
+      "width": 2696,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "seed",
+      "title": "seed",
+      "width": 91,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "model_ckpt",
+      "title": "model_ckpt",
+      "width": 499,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "dataset_split",
+      "title": "dataset_split",
+      "width": 324,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "num_frames",
+      "title": "num_frames",
+      "width": 132,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "views",
+      "title": "views",
+      "width": 90,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "top1",
+      "title": "top1",
+      "width": 119,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "gflops_per_view",
+      "title": "gflops_per_view",
+      "width": 362,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "throughput_view_per_s",
+      "title": "throughput_view_per_s",
+      "width": 198,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "params_m",
+      "title": "params_m",
+      "width": 176,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "number",
+      "headerSort": true
+    },
+    {
+      "field": "peak_mem_gb",
+      "title": "peak_mem_gb",
+      "width": 153,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "number",
+      "headerSort": true
+    },
+    {
+      "field": "gpu",
+      "title": "gpu",
+      "width": 81,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "precision",
+      "title": "precision",
+      "width": 112,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "alphanum",
+      "headerSort": true
+    },
+    {
+      "field": "batch_size",
+      "title": "batch_size",
+      "width": 120,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "gpu_hours",
+      "title": "gpu_hours",
+      "width": 121,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "results_path",
+      "title": "results_path",
+      "width": 405,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "interpretation",
+      "title": "interpretation",
+      "width": 4469,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "conclusion",
+      "title": "conclusion",
+      "width": 1296,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true
+    },
+    {
+      "field": "next_action",
+      "title": "next_action",
+      "width": 755,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "alphanum",
+      "headerSort": true
+    }
+  ]
+}
+    },
+    {
+      "field": "next_action",
+      "title": "next_action",
+      "width": 755,
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "alphanum",
+      "headerSort": true
+    }
+  ]
+}

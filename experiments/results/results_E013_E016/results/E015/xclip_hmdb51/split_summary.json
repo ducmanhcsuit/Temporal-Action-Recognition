@@ -1,0 +1,35 @@
+{
+ "exp_id": "E015",
+ "model": "xclip",
+ "dataset": "hmdb51",
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "num_frames": 32,
+ "views": "1x1",
+ "top1": [
+  47.71,
+  46.6,
+  46.6
+ ],
+ "mean": 46.97,
+ "std_ddof0": 0.52,
+ "std_ddof1": 0.64,
+ "resume_keys_ok": [
+  true,
+  true,
+  true
+ ],
+ "paper_ref": "44.6 (X-CLIP README zero-shot table, 32x224; std [chua xac minh])",
+ "top1_labels_fixed": [
+  49.87,
+  49.67,
+  48.24
+ ],
+ "mean_labels_fixed": 49.26,
+ "std_labels_fixed_ddof0": 0.73,
+ "std_labels_fixed_ddof1": 0.89
+}

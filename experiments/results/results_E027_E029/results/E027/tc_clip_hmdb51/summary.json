@@ -1,0 +1,17 @@
+{
+ "exp_id": "E027",
+ "model": "tc_clip",
+ "ann": "/kaggle/tmp/tc-clip/datasets_splits/hmdb_splits/val1.txt",
+ "num_videos": 1530,
+ "top1": {
+  "orig": 51.76,
+  "rev": 52.29,
+  "shuf_s0": 52.22,
+  "static": 45.75,
+  "half1": 49.74,
+  "half2": 53.4
+ },
+ "wall_time_s_last_run": 1430.3,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py tcclip --ckpt /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth --ckpt-sha256 5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a --label-file labels/hmdb_51_labels.csv --ann /kaggle/tmp/tc-clip/datasets_splits/hmdb_splits/val1.txt --root /kaggle/tmp/hmdb51_flat --variants orig rev shuf_s0 static half1 half2 --out /kaggle/working/results/E027/tc_clip_hmdb51 --batch-size 8 --workers 2 --exp-id E027"
+}

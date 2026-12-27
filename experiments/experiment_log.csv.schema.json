@@ -1,0 +1,147 @@
+{
+  "fields": [
+    {
+      "name": "exp_id",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "format": "default"
+    },
+    {
+      "name": "owner",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "rq",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "hypothesis",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "independent_var",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "controlled_vars",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "config_file",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "command",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "seed",
+      "type": "any",
+      "format": "default"
+    },
+    {
+      "name": "model_ckpt",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "dataset_split",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "num_frames",
+      "type": "integer",
+      "format": "default"
+    },
+    {
+      "name": "views",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "top1",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "gflops_per_view",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "throughput_view_per_s",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "params_m",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "peak_mem_gb",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "gpu",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "precision",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "batch_size",
+      "type": "integer",
+      "format": "default"
+    },
+    {
+      "name": "gpu_hours",
+      "type": "any",
+      "format": "default"
+    },
+    {
+      "name": "results_path",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "interpretation",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "conclusion",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "next_action",
+      "type": "string",
+      "format": "default"
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

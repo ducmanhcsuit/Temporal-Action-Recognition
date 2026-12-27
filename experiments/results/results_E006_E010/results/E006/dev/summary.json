@@ -1,0 +1,14 @@
+{
+ "exp_id": "E006",
+ "configs_file": "/kaggle/working/results/configs/E006_grid.json",
+ "ann": "/kaggle/tmp/scripts/ucf101_dev1000.txt",
+ "num_videos": 1000,
+ "identity_check": {
+  "config": "none",
+  "bitwise_equal": true,
+  "max_abs_diff": 0.0
+ },
+ "wall_time_s_last_run": 3350.5,
+ "wall_time_includes": "decoding (once) + all configs of this run; excludes model build / ckpt load",
+ "command": "python /kaggle/tmp/scripts/tcclip_reduce_eval.py --ckpt /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth --ckpt-sha256 5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a --configs /kaggle/working/results/configs/E006_grid.json --out /kaggle/working/results/E006/dev --ann /kaggle/tmp/scripts/ucf101_dev1000.txt --root /kaggle/tmp/ucf101_flat --batch-size 8 --workers 2 --exp-id E006"
+}

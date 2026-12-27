@@ -1,0 +1,8 @@
+{
+ "json": "/kaggle/input/datasets/manhtruong142/ssv2-dataset/data/ssv2_e029/labels/something-something-v2-validation.json",
+ "n_videos": 1440,
+ "per_class": 60,
+ "missing_classes": [],
+ "decode_failed": [],
+ "n_webm_indexed": 5335
+}

@@ -1,0 +1,108 @@
+[
+ {
+  "name": "none",
+  "mode": "none"
+ },
+ {
+  "name": "A_L4_r0.25_unif",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "unif",
+  "seed": 0,
+  "frames_per_block": [
+   16,
+   16,
+   16,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "budget_analytic": 0.4375
+ },
+ {
+  "name": "A_L2_r0.25_unif",
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.25,
+  "score": "unif",
+  "seed": 0,
+  "frames_per_block": [
+   16,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "budget_analytic": 0.3125
+ },
+ {
+  "name": "A_L3+7_r0.5_rand_s0",
+  "mode": "prune",
+  "layers": [
+   3,
+   7
+  ],
+  "rho": 0.5,
+  "score": "rand",
+  "seed": 0,
+  "frames_per_block": [
+   16,
+   16,
+   8,
+   8,
+   8,
+   8,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "budget_analytic": 0.4583
+ },
+ {
+  "name": "A_L3+7_r0.5_attn",
+  "mode": "prune",
+  "layers": [
+   3,
+   7
+  ],
+  "rho": 0.5,
+  "score": "attn",
+  "seed": 0,
+  "frames_per_block": [
+   16,
+   16,
+   8,
+   8,
+   8,
+   8,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "budget_analytic": 0.4583
+ }
+]

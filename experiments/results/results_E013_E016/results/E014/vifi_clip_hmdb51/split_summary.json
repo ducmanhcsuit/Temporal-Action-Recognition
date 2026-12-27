@@ -1,0 +1,35 @@
+{
+ "exp_id": "E014",
+ "model": "vifi_clip",
+ "dataset": "hmdb51",
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "num_frames": 32,
+ "views": "1x1",
+ "top1": [
+  51.37,
+  51.76,
+  51.31
+ ],
+ "mean": 51.48,
+ "std_ddof0": 0.2,
+ "std_ddof1": 0.24,
+ "resume_keys_ok": [
+  true,
+  true,
+  true
+ ],
+ "paper_ref": "51.3 \u00b1 0.6 (ViFi-CLIP paper Table 1, 32f single view)",
+ "top1_labels_fixed": [
+  52.75,
+  53.86,
+  51.76
+ ],
+ "mean_labels_fixed": 52.79,
+ "std_labels_fixed_ddof0": 0.86,
+ "std_labels_fixed_ddof1": 1.05
+}

@@ -1,0 +1,130 @@
+{
+ "full": {
+  "latency_ms_b1": 27.65,
+  "repeats_b1": [
+   27.13,
+   27.65,
+   27.19,
+   32.56,
+   28.27
+  ],
+  "latency_ms_b8": 208.03,
+  "repeats_b8": [
+   208.03,
+   204.88,
+   214.07,
+   221.45,
+   204.85
+  ]
+ },
+ "input_unif_K4": {
+  "latency_ms_b1": 21.7,
+  "repeats_b1": [
+   21.7,
+   27.68,
+   19.79,
+   49.11,
+   20.44
+  ],
+  "latency_ms_b8": 108.96,
+  "repeats_b8": [
+   108.14,
+   108.96,
+   112.19,
+   118.75,
+   105.25
+  ]
+ },
+ "input_unif_K2": {
+  "latency_ms_b1": 23.87,
+  "repeats_b1": [
+   23.87,
+   26.06,
+   21.37,
+   32.26,
+   17.8
+  ],
+  "latency_ms_b8": 71.97,
+  "repeats_b8": [
+   71.93,
+   71.67,
+   74.41,
+   79.2,
+   71.97
+  ]
+ },
+ "unif_K4": {
+  "latency_ms_b1": 26.5,
+  "repeats_b1": [
+   27.48,
+   26.5,
+   29.07,
+   23.4,
+   23.42
+  ],
+  "latency_ms_b8": 133.32,
+  "repeats_b8": [
+   130.33,
+   130.48,
+   139.73,
+   135.1,
+   133.32
+  ]
+ },
+ "unif_K2": {
+  "latency_ms_b1": 24.64,
+  "repeats_b1": [
+   26.27,
+   23.45,
+   41.85,
+   23.21,
+   24.64
+  ],
+  "latency_ms_b8": 109.15,
+  "repeats_b8": [
+   104.38,
+   114.85,
+   118.14,
+   109.15,
+   105.85
+  ]
+ },
+ "gtim_K4": {
+  "latency_ms_b1": 26.51,
+  "repeats_b1": [
+   26.51,
+   25.21,
+   28.45,
+   21.63,
+   27.6
+  ],
+  "latency_ms_b8": 134.36,
+  "repeats_b8": [
+   132.13,
+   139.94,
+   149.2,
+   132.65,
+   134.36
+  ]
+ },
+ "gtim_K2": {
+  "latency_ms_b1": 23.89,
+  "repeats_b1": [
+   23.89,
+   23.64,
+   21.48,
+   26.02,
+   26.36
+  ],
+  "latency_ms_b8": 107.43,
+  "repeats_b8": [
+   107.43,
+   113.9,
+   120.64,
+   106.23,
+   106.94
+  ]
+ },
+ "protocol": "batch 1 and 8, fp16 autocast, random input\nalready on the GPU (no decoding), 5 repeats with configs interleaved; each repeat = 3 s warm-up + 4 s timed, median.",
+ "device": "NVIDIA GeForce RTX 5050 Laptop GPU"
+}

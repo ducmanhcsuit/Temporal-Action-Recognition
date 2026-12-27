@@ -8,6 +8,7 @@
 *.tar.gz
 data/
 datasets/
+20bn-something-something-v2-*
 
 # Checkpoint / trọng số mô hình (tải từ HF / Google Drive, xem project/environment.md)
 *.pth

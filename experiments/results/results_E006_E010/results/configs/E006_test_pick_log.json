@@ -1,0 +1,65 @@
+{
+ "rule": "(fixed BEFORE any test run; all choices use dev only):\n  E006 pick: per schedule, the non-random score (unif / red / dev / attn) with the highest dev Top-1 (ties -> unif,\n             then red, dev, attn); the test run also contains unif and rand seeds 0-2 at that schedule, and 'none'.\n  E007 pick: per schedule, the similarity (cls / pos) with the highest dev Top-1 (ties -> cls); + 'none'.\n  E008     : per schedule of E006, A (prune, E006-picked score) vs A+ (prune_ctx, same score), + 'none';\n             ViFi-CLIP gets the same prune configs (attn is TC-CLIP only -> replaced by red, flagged).\n  E010     : the --top configs by UCF101 test Top-1 among all reduced configs (transfer check on HMDB51), + 'none'.",
+ "picks": [
+  {
+   "schedule": "L2_r0.1875",
+   "picked": "A_L2_r0.1875_unif",
+   "dev_top1": {
+    "A_L2_r0.1875_unif": 76.0,
+    "A_L2_r0.1875_red": 74.1,
+    "A_L2_r0.1875_dev": 73.3,
+    "A_L2_r0.1875_attn": 74.4
+   }
+  },
+  {
+   "schedule": "L2_r0.25",
+   "picked": "A_L2_r0.25_unif",
+   "dev_top1": {
+    "A_L2_r0.25_unif": 76.8,
+    "A_L2_r0.25_red": 76.2,
+    "A_L2_r0.25_dev": 76.2,
+    "A_L2_r0.25_attn": 75.9
+   }
+  },
+  {
+   "schedule": "L3_r0.25",
+   "picked": "A_L3_r0.25_unif",
+   "dev_top1": {
+    "A_L3_r0.25_unif": 77.0,
+    "A_L3_r0.25_red": 74.3,
+    "A_L3_r0.25_dev": 75.1,
+    "A_L3_r0.25_attn": 75.3
+   }
+  },
+  {
+   "schedule": "L2+6_r0.5",
+   "picked": "A_L2+6_r0.5_dev",
+   "dev_top1": {
+    "A_L2+6_r0.5_unif": 76.3,
+    "A_L2+6_r0.5_red": 75.7,
+    "A_L2+6_r0.5_dev": 78.1,
+    "A_L2+6_r0.5_attn": 75.2
+   }
+  },
+  {
+   "schedule": "L4_r0.25",
+   "picked": "A_L4_r0.25_unif",
+   "dev_top1": {
+    "A_L4_r0.25_unif": 76.9,
+    "A_L4_r0.25_red": 76.0,
+    "A_L4_r0.25_dev": 74.9,
+    "A_L4_r0.25_attn": 76.2
+   }
+  },
+  {
+   "schedule": "L3+7_r0.5",
+   "picked": "A_L3+7_r0.5_attn",
+   "dev_top1": {
+    "A_L3+7_r0.5_unif": 76.0,
+    "A_L3+7_r0.5_red": 76.0,
+    "A_L3+7_r0.5_dev": 76.1,
+    "A_L3+7_r0.5_attn": 77.1
+   }
+  }
+ ]
+}

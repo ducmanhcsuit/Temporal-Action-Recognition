@@ -1,0 +1,14 @@
+{
+ "rule": "argmax_L mean dev Top-1 of gtim_tch over rho in [0.75, 0.5, 0.25], ties -> earlier L",
+ "mean_dev_top1_gtim_tch": {
+  "2": 78.06666666666666,
+  "4": 78.73333333333333,
+  "7": 78.5
+ },
+ "mean_dev_top1_unif (not used for the pick)": {
+  "2": 77.8,
+  "4": 78.0,
+  "7": 77.8
+ },
+ "picked_layer": 4
+}

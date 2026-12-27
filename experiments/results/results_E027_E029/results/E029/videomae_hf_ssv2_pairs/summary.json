@@ -1,0 +1,13 @@
+{
+ "exp_id": "E030",
+ "model": "videomae_hf",
+ "ann": "/kaggle/working/results/configs/E029_ssv2_pairs.txt",
+ "num_videos": 1440,
+ "top1": {
+  "orig": 89.86,
+  "rev": 2.15
+ },
+ "wall_time_s_last_run": 105.2,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py videomae_hf --label-file /kaggle/working/results/E029/ssv2_pairs_labels.csv --videomae-repo MCG-NJU/videomae-base-finetuned-ssv2 --videomae-revision e3f23b7a9bcc6f6b0bbf44da097c0f94548c6ec5 --ann /kaggle/working/results/configs/E029_ssv2_pairs.txt --root /kaggle/tmp/ssv2_flat --variants orig rev --out /kaggle/working/results/E029/videomae_hf_ssv2_pairs --batch-size 8 --workers 2 --exp-id E030"
+}

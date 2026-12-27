@@ -1,0 +1,31 @@
+Building val dataloader
+Loading CLIP (backbone: ViT-B/16)
+  0%|                                               | 0.00/351M [00:00<?, ?iB/s]  7%|██▉                                    | 26.0M/351M [00:00<00:01, 260MiB/s] 16%|██████                                 | 54.7M/351M [00:00<00:01, 276MiB/s] 24%|█████████▎                             | 84.2M/351M [00:00<00:00, 285MiB/s] 32%|████████████▊                           | 113M/351M [00:00<00:00, 285MiB/s] 40%|████████████████                        | 141M/351M [00:00<00:00, 272MiB/s] 49%|███████████████████▍                    | 171M/351M [00:00<00:00, 278MiB/s] 57%|██████████████████████▋                 | 198M/351M [00:00<00:00, 273MiB/s] 65%|█████████████████████████▉              | 227M/351M [00:00<00:00, 278MiB/s] 73%|█████████████████████████████▏          | 256M/351M [00:00<00:00, 280MiB/s] 81%|████████████████████████████████▍       | 284M/351M [00:01<00:00, 267MiB/s] 89%|███████████████████████████████████▍    | 311M/351M [00:01<00:00, 261MiB/s] 97%|██████████████████████████████████████▊ | 340M/351M [00:01<00:00, 270MiB/s]100%|████████████████████████████████████████| 351M/351M [00:01<00:00, 273MiB/s]
+Using spatial positional embedding
+Weights not found for some missing keys:  ['visual.transformer.resblocks.1.attn.local_global_bias_table', 'visual.transformer.resblocks.2.attn.local_global_bias_table', 'visual.transformer.resblocks.3.attn.local_global_bias_table', 'visual.transformer.resblocks.4.attn.local_global_bias_table', 'visual.transformer.resblocks.5.attn.local_global_bias_table', 'visual.transformer.resblocks.6.attn.local_global_bias_table', 'visual.transformer.resblocks.7.attn.local_global_bias_table', 'visual.transformer.resblocks.8.attn.local_global_bias_table', 'visual.transformer.resblocks.9.attn.local_global_bias_table', 'visual.transformer.resblocks.10.attn.local_global_bias_table', 'visual.transformer.resblocks.11.attn.local_global_bias_table']
+[34m[1mBuilding TCCLIP[0m
+Video-conditional prompt learning
+Initial context: "a photo of a"
+Number of learnable text prompt vectors: 4
+Copy CLIP transformer 11th layer weights to prompt generation layer
+Prompt generation level: [11]
+Prompt generation stop grad: True
+Using context tokens from vision layer [11]
+----------------------------------------------------
+Freezed Parameters
+----------------------------------------------------
+Number of Parameters: 127.5M
+==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])
+=> loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+6 variants, 6 to run: ['orig', 'rev', 'shuf_s0', 'static', 'half1', 'half2']
+[8] 18s
+[408] 386s
+[808] 758s
+[1208] 1131s
+RESULT orig 51.76 1530
+RESULT rev 52.29 1530
+RESULT shuf_s0 52.22 1530
+RESULT static 45.75 1530
+RESULT half1 49.74 1530
+RESULT half2 53.4 1530

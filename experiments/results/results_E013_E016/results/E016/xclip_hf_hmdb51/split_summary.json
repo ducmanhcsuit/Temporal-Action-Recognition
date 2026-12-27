@@ -1,0 +1,35 @@
+{
+ "exp_id": "E016",
+ "model": "xclip_hf",
+ "dataset": "hmdb51",
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "num_frames": 32,
+ "views": "1x1",
+ "top1": [
+  47.78,
+  46.54,
+  46.67
+ ],
+ "mean": 47.0,
+ "std_ddof0": 0.56,
+ "std_ddof1": 0.68,
+ "resume_keys_ok": [
+  null,
+  null,
+  null
+ ],
+ "paper_ref": "44.6 (X-CLIP README zero-shot table, 32x224; std [chua xac minh]) / HF model card: same value",
+ "top1_labels_fixed": [
+  49.93,
+  49.61,
+  48.3
+ ],
+ "mean_labels_fixed": 49.28,
+ "std_labels_fixed_ddof0": 0.71,
+ "std_labels_fixed_ddof1": 0.86
+}

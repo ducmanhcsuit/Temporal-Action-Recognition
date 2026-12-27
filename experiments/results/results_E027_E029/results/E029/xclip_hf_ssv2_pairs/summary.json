@@ -1,0 +1,13 @@
+{
+ "exp_id": "E029",
+ "model": "xclip_hf",
+ "ann": "/kaggle/working/results/configs/E029_ssv2_pairs.txt",
+ "num_videos": 1440,
+ "top1": {
+  "orig": 6.94,
+  "rev": 6.94
+ },
+ "wall_time_s_last_run": 371.0,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py xclip_hf --xclip-dir /kaggle/tmp/VideoX/X-CLIP --label-file /kaggle/working/results/E029/ssv2_pairs_labels.csv --hf-repo microsoft/xclip-base-patch16-zero-shot --hf-revision 6746d6a5202bf24300cd9bf36f457f174483d41b --ann /kaggle/working/results/configs/E029_ssv2_pairs.txt --root /kaggle/tmp/ssv2_flat --variants orig rev --out /kaggle/working/results/E029/xclip_hf_ssv2_pairs --batch-size 8 --workers 2 --exp-id E029"
+}

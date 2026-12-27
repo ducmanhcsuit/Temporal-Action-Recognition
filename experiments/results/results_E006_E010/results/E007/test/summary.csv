@@ -1,0 +1,8 @@
+config,mode,layers,rho,score,sim,seed,absorb,final_frames,vision_budget_analytic,top1,top1_labels_fixed,num_videos,model_time_s
+none,none,,1.0,,,,False,16,1.0,80.68,,3783,610.7
+B_L2_r0.1875_pos,merge,2,0.1875,,pos,,False,3,0.2552,62.97,,3783,251.2
+B_L2_r0.25_pos,merge,2,0.25,,pos,,False,4,0.3125,69.52,,3783,279.1
+B_L3_r0.25_pos,merge,3,0.25,,pos,,False,4,0.375,66.22,,3783,311.5
+B_L2+6_r0.5_cls,merge,2+6,0.5,,cls,,False,4,0.3958,73.25,,3783,321.5
+B_L4_r0.25_cls,merge,4,0.25,,cls,,False,4,0.4375,68.04,,3783,343.8
+B_L3+7_r0.5_cls,merge,3+7,0.5,,cls,,False,4,0.4583,73.54,,3783,354.7

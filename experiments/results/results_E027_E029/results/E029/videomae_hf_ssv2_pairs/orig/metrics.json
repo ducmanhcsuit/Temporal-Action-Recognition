@@ -1,0 +1,66 @@
+{
+ "variant": "orig",
+ "top1": 89.86,
+ "top5": 97.92,
+ "num_videos": 1440,
+ "model": "videomae_hf",
+ "num_frames": 16,
+ "hf": "MCG-NJU/videomae-base-finetuned-ssv2@e3f23b7a9bcc6f6b0bbf44da097c0f94548c6ec5",
+ "pipeline": "decord, segment centres, short side 224 (PIL bilinear) + CenterCrop 224, ImageNet norm, 1 view",
+ "preprocessor_config": {
+  "do_center_crop": true,
+  "do_normalize": true,
+  "do_resize": true,
+  "feature_extractor_type": "VideoMAEFeatureExtractor",
+  "image_mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "image_std": [
+   0.229,
+   0.224,
+   0.225
+  ],
+  "resample": 2,
+  "size": 224
+ },
+ "preprocessing_check": {
+  "processor": "VideoMAEImageProcessor",
+  "max_abs_diff": 2.384185791015625e-07
+ },
+ "label_columns": [
+  46,
+  5,
+  14,
+  172,
+  6,
+  171,
+  106,
+  148,
+  45,
+  43,
+  93,
+  94,
+  86,
+  87,
+  42,
+  40,
+  37,
+  36,
+  0,
+  32,
+  166,
+  167,
+  168,
+  165
+ ],
+ "precision": "fp16 autocast",
+ "deterministic": "True (warn_only)",
+ "top1_174": 82.71,
+ "ann": "/kaggle/working/results/configs/E029_ssv2_pairs.txt",
+ "model_time_s": 46.6,
+ "batch_size": 8,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130"
+}

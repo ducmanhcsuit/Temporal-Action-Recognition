@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/186 [00:00<?, ?it/s]Loading weights: 100%|██████████| 186/186 [00:00<00:00, 13267.25it/s]
+preprocessing check {'processor': 'VideoMAEImageProcessor', 'max_abs_diff': 2.384185791015625e-07}
+2 variants, 2 to run: ['orig', 'rev']
+[8] 2s
+[408] 31s
+[808] 61s
+[1208] 89s
+RESULT orig 89.86 1440
+RESULT rev 2.15 1440

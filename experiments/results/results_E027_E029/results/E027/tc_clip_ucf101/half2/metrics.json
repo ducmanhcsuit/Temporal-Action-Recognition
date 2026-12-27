@@ -1,0 +1,18 @@
+{
+ "variant": "half2",
+ "top1": 79.78,
+ "top5": 96.03,
+ "num_videos": 3783,
+ "model": "tc_clip",
+ "num_frames": 16,
+ "ckpt_sha256": "5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a",
+ "checkpoint_keys": "resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])",
+ "pipeline": "tc-clip val dataset: segment centres, Resize 256, CenterCrop 224, 1 view",
+ "precision": "fp16 autocast (model fp32)",
+ "deterministic": true,
+ "ann": "/kaggle/working/results/configs/E027_ucf101_list.txt",
+ "model_time_s": 626.4,
+ "batch_size": 8,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130"
+}

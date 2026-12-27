@@ -1,0 +1,10 @@
+{
+ "variant": "rev",
+ "top1": 77.58,
+ "top5": 93.34,
+ "num_videos": 3783,
+ "model": "vifi_clip",
+ "num_frames": 32,
+ "source": "cache /kaggle/working/results/E027/vifi_cache/ucf101 feats_u32",
+ "note": "frame-wise encoder + temporal mean: rev/shuf equal orig by construction"
+}

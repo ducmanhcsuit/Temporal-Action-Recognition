@@ -1,0 +1,1 @@
+vs E030: n=1440 top1 82.71 vs 82.71, pred agreement 100.00%, max|dlogit| 0.012

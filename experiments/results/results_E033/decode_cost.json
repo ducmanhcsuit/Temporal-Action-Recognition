@@ -1,0 +1,19 @@
+{
+ "fixed_K2": {
+  "decode_ms": 26.13,
+  "resize_ms": 8.0
+ },
+ "fixed_K3": {
+  "decode_ms": 29.32,
+  "resize_ms": 9.41
+ },
+ "fixed_K4": {
+  "decode_ms": 29.63,
+  "resize_ms": 12.25
+ },
+ "all_16f": {
+  "decode_ms": 33.43,
+  "resize_ms": 23.1
+ },
+ "protocol": "E033 (post-hoc): CPU time to decode + resize only the frames a fixed subset needs, vs all 16 frames that px needs.\npython ssv2_decode_cost.py <videos dir> <E031/table.npz> <out.json>   (run alone)\n200 random test videos, decord num_threads=1, one process, files pre-read into the OS cache, configs interleaved, 3 repeats;\nper video the median over repeats, then mean over videos. Resize = order_probe rule (PIL bilinear, short side 224 + crop)."
+}

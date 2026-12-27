@@ -1,0 +1,19 @@
+{
+ "exp_id": "E033",
+ "model": "MCG-NJU/videomae-base-finetuned-ssv2@e3f23b7a9bcc6f6b0bbf44da097c0f94548c6ec5",
+ "cut_before_block": 1,
+ "n_videos": 5335,
+ "W0_unif_pred_agreement_with_E031_pct": {
+  "2": 99.89,
+  "3": 99.85,
+  "4": 99.94
+ },
+ "wall_time_s_this_run": 6434.8,
+ "n_videos_this_run": 5335,
+ "precision": "fp16 autocast",
+ "batch_size": 8,
+ "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+ "torch": "2.11.0+cu130",
+ "peak_mem_gb": 1.22,
+ "command": "experiments/scripts/ssv2_input_subsets.py --e031 experiments/results/results_E031_E032/E031 --data data/ssv2_e029 --px data/ssv2_e033_px.npy --out experiments/results/results_E033"
+}

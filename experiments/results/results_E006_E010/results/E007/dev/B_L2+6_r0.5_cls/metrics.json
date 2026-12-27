@@ -1,0 +1,67 @@
+{
+ "exp_id": "E007",
+ "config": "B_L2+6_r0.5_cls",
+ "spec": {
+  "mode": "merge",
+  "layers": [
+   2,
+   6
+  ],
+  "rho": 0.5,
+  "score": "unif",
+  "sim": "cls",
+  "seed": 0,
+  "absorb": false,
+  "name": "B_L2+6_r0.5_cls",
+  "extra": {
+   "frames_per_block": [
+    16,
+    8,
+    8,
+    8,
+    8,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "budget_analytic": 0.3958
+  }
+ },
+ "top1": 71.0,
+ "top5": 93.7,
+ "num_videos": 1000,
+ "ann_file": "/kaggle/tmp/scripts/ucf101_dev1000.txt",
+ "frames_per_block": [
+  16,
+  8,
+  8,
+  8,
+  8,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "final_frames": 4,
+ "vision_budget_analytic": 0.3958,
+ "num_frames_input": 16,
+ "views": "1x1",
+ "input_size": 224,
+ "sampling": "uniform (segment centres)",
+ "wise_ft": 0.0,
+ "precision": "fp16 torch.autocast (model fp32, opt_level=O0)",
+ "batch_size": 8,
+ "deterministic": true,
+ "ckpt_sha256": "5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a",
+ "checkpoint_keys": "resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])",
+ "model_time_s": 85.1,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130"
+}

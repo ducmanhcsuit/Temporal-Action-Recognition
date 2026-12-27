@@ -1,0 +1,18 @@
+{
+ "input": {
+  "1": 17.605,
+  "2": 36.625,
+  "3": 57.062,
+  "4": 78.915,
+  "5": 102.185,
+  "6": 126.87,
+  "7": 152.972,
+  "8": 180.489
+ },
+ "scorer": {
+  "px": 0.1206,
+  "emb": 1.3893,
+  "b4*": 0.0
+ },
+ "note": "emb = patch embedding of the dropped tubelets (K-dependent, value for K = 2) + GTIM; b4* not a valid method (0)"
+}

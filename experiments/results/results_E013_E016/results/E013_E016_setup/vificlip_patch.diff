@@ -1,0 +1,150 @@
+diff --git a/datasets/build.py b/datasets/build.py
+index 5e78fbd..97e4a95 100644
+--- a/datasets/build.py
++++ b/datasets/build.py
+@@ -217,7 +217,8 @@ class SubsetRandomSampler(torch.utils.data.Sampler):
+         self.indices = indices
+ 
+     def __iter__(self):
+-        return (self.indices[i] for i in torch.randperm(len(self.indices)))
++        self.order = [self.indices[i] for i in torch.randperm(len(self.indices))]  # [NCKH patch] record order
++        return iter(self.order)
+ 
+     def __len__(self):
+         return len(self.indices)
+@@ -276,7 +277,7 @@ def build_dataloader(logger, config):
+     train_loader = DataLoader(
+         train_data, sampler=sampler_train,
+         batch_size=config.TRAIN.BATCH_SIZE,
+-        num_workers=16,
++        num_workers=4,  # [NCKH patch] Kaggle 4 vCPU
+         pin_memory=True,
+         drop_last=True,
+         collate_fn=partial(mmcv_collate, samples_per_gpu=config.TRAIN.BATCH_SIZE),
+@@ -305,7 +306,7 @@ def build_dataloader(logger, config):
+     val_loader = DataLoader(
+         val_data, sampler=sampler_val,
+         batch_size=2,
+-        num_workers=16,
++        num_workers=4,  # [NCKH patch] Kaggle 4 vCPU
+         pin_memory=True,
+         drop_last=True,
+         collate_fn=partial(mmcv_collate, samples_per_gpu=2),
+diff --git a/datasets/pipeline.py b/datasets/pipeline.py
+index a1e2e2d..e09b5c4 100644
+--- a/datasets/pipeline.py
++++ b/datasets/pipeline.py
+@@ -1938,7 +1938,7 @@ class SampleFrames:
+             ratio = (num_frames - ori_clip_len + 1.0) / self.num_clips
+             clip_offsets = np.around(np.arange(self.num_clips) * ratio)
+         else:
+-            clip_offsets = np.zeros((self.num_clips, ), dtype=np.int)
++            clip_offsets = np.zeros((self.num_clips, ), dtype=int)
+ 
+         return clip_offsets
+ 
+@@ -1960,11 +1960,11 @@ class SampleFrames:
+         avg_interval = (num_frames - ori_clip_len + 1) / float(self.num_clips)
+         if num_frames > ori_clip_len - 1:
+             base_offsets = np.arange(self.num_clips) * avg_interval
+-            clip_offsets = (base_offsets + avg_interval / 2.0).astype(np.int)
++            clip_offsets = (base_offsets + avg_interval / 2.0).astype(int)
+             if self.twice_sample:
+                 clip_offsets = np.concatenate([clip_offsets, base_offsets])
+         else:
+-            clip_offsets = np.zeros((self.num_clips, ), dtype=np.int)
++            clip_offsets = np.zeros((self.num_clips, ), dtype=int)
+         return clip_offsets
+ 
+     def _sample_clips(self, num_frames):
+@@ -2044,7 +2044,7 @@ class SampleFrames:
+             start_index = results['start_index']
+             frame_inds = np.concatenate(frame_inds) + start_index
+ 
+-        results['frame_inds'] = frame_inds.astype(np.int)
++        results['frame_inds'] = frame_inds.astype(int)
+         results['clip_len'] = self.clip_len
+         results['frame_interval'] = self.frame_interval
+         results['num_clips'] = self.num_clips
+diff --git a/main.py b/main.py
+index fe48ef1..59cf8d8 100644
+--- a/main.py
++++ b/main.py
+@@ -15,7 +15,8 @@ from utils.logger import create_logger
+ import time
+ import numpy as np
+ import random
+-from apex import amp
++amp = None  # [NCKH patch] Apex not installed; eval uses OPT_LEVEL O0 + torch.autocast fp16
++import pickle  # [NCKH patch]
+ from timm.loss import LabelSmoothingCrossEntropy, SoftTargetCrossEntropy
+ from datasets.blending import CutmixMixupBlending
+ from utils.config import get_config
+@@ -38,7 +39,8 @@ def parse_option():
+     parser.add_argument('--batch-size', type=int)
+     parser.add_argument('--accumulation-steps', type=int)
+ 
+-    parser.add_argument("--local_rank", type=int, default=-1, help='local rank for DistributedDataParallel')
++    parser.add_argument("--local_rank", type=int, default=int(os.environ.get("LOCAL_RANK", -1)),  # [NCKH patch]
++                         help='local rank for DistributedDataParallel')
+     args = parser.parse_args()
+ 
+     config = get_config(args)
+@@ -196,6 +198,7 @@ def validate(val_loader, model, config):
+     model.eval()
+ 
+     acc1_meter, acc5_meter = AverageMeter(), AverageMeter()
++    dump = {'video': [], 'label': [], 'logits': []}  # [NCKH patch]
+     with torch.no_grad():
+         logger.info(f"{config.TEST.NUM_CLIP * config.TEST.NUM_CROP} views inference")
+         for idx, batch_data in enumerate(val_loader):
+@@ -209,6 +212,7 @@ def validate(val_loader, model, config):
+             _image = _image.view(b, n, t, c, h, w)
+ 
+             tot_similarity = torch.zeros((b, config.DATA.NUM_CLASSES)).cuda()
++            view_logits = []  # [NCKH patch]
+             for i in range(n):
+                 image = _image[:, i, :, :, :, :]  # [b,t,c,h,w]
+                 label_id = label_id.cuda(non_blocking=True)
+@@ -217,11 +221,15 @@ def validate(val_loader, model, config):
+                 if config.TRAIN.OPT_LEVEL == 'O2':
+                     image_input = image_input.half()
+ 
+-                output = model(image_input)
++                with torch.autocast('cuda', dtype=torch.float16):  # [NCKH patch] stands in for Apex O1
++                    output = model(image_input)
++                view_logits.append(output.view(b, -1).float().cpu())  # [NCKH patch]
+ 
+                 similarity = output.view(b, -1).softmax(dim=-1)
+                 tot_similarity += similarity
+ 
++            dump['label'].append(label_id.cpu())
++            dump['logits'].append(torch.stack(view_logits, 1))
+             values_1, indices_1 = tot_similarity.topk(1, dim=-1)
+             values_5, indices_5 = tot_similarity.topk(5, dim=-1)
+             acc1, acc5 = 0, 0
+@@ -241,6 +249,11 @@ def validate(val_loader, model, config):
+     acc1_meter.sync()
+     acc5_meter.sync()
+     logger.info(f' * Acc@1 {acc1_meter.avg:.3f} Acc@5 {acc5_meter.avg:.3f}')
++    if dump['logits']:  # [NCKH patch] single process only (1 GPU); drop_last=True -> only the first n videos ran
++        n_done = sum(len(l) for l in dump['label'])
++        videos = [os.path.basename(val_loader.dataset.video_infos[i]['filename']) for i in val_loader.sampler.order[:n_done]]
++        pickle.dump({'video': videos, 'label': torch.cat(dump['label']).numpy(),
++                     'logits': torch.cat(dump['logits']).numpy()}, open(os.path.join(config.OUTPUT, 'preds.pkl'), 'wb'))
+     return acc1_meter.avg
+ 
+ 
+diff --git a/utils/tools.py b/utils/tools.py
+index dd594b7..cb6d711 100644
+--- a/utils/tools.py
++++ b/utils/tools.py
+@@ -64,7 +64,7 @@ def epoch_saving(config, epoch, model,  max_accuracy, optimizer, lr_scheduler, l
+ def load_checkpoint(config, model, optimizer, lr_scheduler, logger):
+     if os.path.isfile(config.MODEL.RESUME): 
+         logger.info(f"==============> Resuming form {config.MODEL.RESUME}....................")
+-        checkpoint = torch.load(config.MODEL.RESUME, map_location='cpu')
++        checkpoint = torch.load(config.MODEL.RESUME, map_location='cpu', weights_only=False)  # [NCKH patch]
+         load_state_dict = checkpoint['model']
+ 
+         # now remove the unwanted keys:

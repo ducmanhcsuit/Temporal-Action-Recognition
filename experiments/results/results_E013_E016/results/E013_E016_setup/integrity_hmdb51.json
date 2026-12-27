@@ -1,0 +1,44 @@
+{
+ "dataset": "hmdb51",
+ "date": "2026-11-14",
+ "source": "https://huggingface.co/datasets/Serrelab/hmdb51/resolve/1f1e6df3fccdfe34a230e60c00a799b82905b35f/hmdb51_org.rar (sha256 9e714a0d8b76104d76e932764a7ca636f929fff66279cda3f2e326fa912a328e)",
+ "num_avi_in_source": 6766,
+ "files_identical_across_repos": {
+  "datasets_splits/hmdb_splits/val1.txt": {
+   "tc-clip": true,
+   "ViFi-CLIP": true
+  },
+  "datasets_splits/hmdb_splits/val2.txt": {
+   "tc-clip": true,
+   "ViFi-CLIP": true
+  },
+  "datasets_splits/hmdb_splits/val3.txt": {
+   "tc-clip": true,
+   "ViFi-CLIP": true
+  },
+  "labels/hmdb_51_labels.csv": {
+   "tc-clip": true,
+   "ViFi-CLIP": true,
+   "X-CLIP": true
+  }
+ },
+ "splits": {
+  "val1": {
+   "lines": 1530,
+   "missing": [],
+   "decode_failed": []
+  },
+  "val2": {
+   "lines": 1530,
+   "missing": [],
+   "decode_failed": []
+  },
+  "val3": {
+   "lines": 1530,
+   "missing": [],
+   "decode_failed": []
+  }
+ },
+ "decode_check": "decord.VideoReader + get_batch([0, n//2, n-1])",
+ "decode_check_seconds": 55.7
+}

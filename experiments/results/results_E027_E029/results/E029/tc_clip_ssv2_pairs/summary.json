@@ -1,0 +1,13 @@
+{
+ "exp_id": "E029",
+ "model": "tc_clip",
+ "ann": "/kaggle/working/results/configs/E029_ssv2_pairs.txt",
+ "num_videos": 1440,
+ "top1": {
+  "orig": 7.85,
+  "rev": 7.85
+ },
+ "wall_time_s_last_run": 465.0,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py tcclip --ckpt /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth --ckpt-sha256 5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a --label-file /kaggle/working/results/E029/ssv2_pairs_labels.csv --ann /kaggle/working/results/configs/E029_ssv2_pairs.txt --root /kaggle/tmp/ssv2_flat --variants orig rev --out /kaggle/working/results/E029/tc_clip_ssv2_pairs --batch-size 8 --workers 2 --exp-id E029"
+}

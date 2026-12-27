@@ -1,0 +1,13 @@
+{
+ "exp_id": "E028",
+ "model": "xclip_hf",
+ "ann": "/kaggle/working/results/configs/E028_hmdb51_pairs.txt",
+ "num_videos": 324,
+ "top1": {
+  "orig": 7.1,
+  "rev": 7.41
+ },
+ "wall_time_s_last_run": 78.2,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py xclip_hf --xclip-dir /kaggle/tmp/VideoX/X-CLIP --label-file /kaggle/tmp/VideoX/X-CLIP/labels/hmdb_51_labels.csv --hf-repo microsoft/xclip-base-patch16-zero-shot --hf-revision 6746d6a5202bf24300cd9bf36f457f174483d41b --ann /kaggle/working/results/configs/E028_hmdb51_pairs.txt --root /kaggle/tmp/hmdb51_flat --variants orig rev --out /kaggle/working/results/E028/xclip_hf_hmdb51_pairs --batch-size 8 --workers 2 --exp-id E028"
+}

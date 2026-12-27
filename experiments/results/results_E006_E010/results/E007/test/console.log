@@ -1,0 +1,38 @@
+7 configs, 0 already done, 7 to run
+Building val dataloader
+Loading CLIP (backbone: ViT-B/16)
+Using spatial positional embedding
+Weights not found for some missing keys:  ['visual.transformer.resblocks.1.attn.local_global_bias_table', 'visual.transformer.resblocks.2.attn.local_global_bias_table', 'visual.transformer.resblocks.3.attn.local_global_bias_table', 'visual.transformer.resblocks.4.attn.local_global_bias_table', 'visual.transformer.resblocks.5.attn.local_global_bias_table', 'visual.transformer.resblocks.6.attn.local_global_bias_table', 'visual.transformer.resblocks.7.attn.local_global_bias_table', 'visual.transformer.resblocks.8.attn.local_global_bias_table', 'visual.transformer.resblocks.9.attn.local_global_bias_table', 'visual.transformer.resblocks.10.attn.local_global_bias_table', 'visual.transformer.resblocks.11.attn.local_global_bias_table']
+[34m[1mBuilding TCCLIP[0m
+Video-conditional prompt learning
+Initial context: "a photo of a"
+Number of learnable text prompt vectors: 4
+Copy CLIP transformer 11th layer weights to prompt generation layer
+Prompt generation level: [11]
+Prompt generation stop grad: True
+Using context tokens from vision layer [11]
+----------------------------------------------------
+Freezed Parameters
+----------------------------------------------------
+Number of Parameters: 127.5M
+==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])
+=> loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+[0/3783] 9s
+[400/3783] 272s
+[800/3783] 536s
+[1200/3783] 800s
+[1600/3783] 1063s
+[2000/3783] 1327s
+[2400/3783] 1590s
+[2800/3783] 1854s
+[3200/3783] 2118s
+[3600/3783] 2382s
+RESULT none 80.68  budget 1.0
+RESULT B_L2_r0.1875_pos 62.97  budget 0.2552
+RESULT B_L2_r0.25_pos 69.52  budget 0.3125
+RESULT B_L3_r0.25_pos 66.22  budget 0.375
+RESULT B_L2+6_r0.5_cls 73.25  budget 0.3958
+RESULT B_L4_r0.25_cls 68.04  budget 0.4375
+RESULT B_L3+7_r0.5_cls 73.54  budget 0.4583
+IDENTITY CHECK {'config': 'none', 'bitwise_equal': True, 'max_abs_diff': 0.0}

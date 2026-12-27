@@ -1,0 +1,12 @@
+{
+ "tcclip_ckpt": "https://huggingface.co/byminji/TC-CLIP/resolve/b6dba44770bf01c4814a7e602a971fa623eb30ad/zero_shot_k400/zero_shot_k400_tc_clip.pth",
+ "clip_vit_b16": "downloaded by the repos (OpenAI URL, sha256 checked by clip.py)",
+ "ucf101": "Kaggle input /kaggle/input/datasets/pevogam/ucf101/UCF101/UCF-101",
+ "hmdb51": "https://huggingface.co/datasets/Serrelab/hmdb51/resolve/1f1e6df3fccdfe34a230e60c00a799b82905b35f/hmdb51_org.rar (sha256 9e714a0d8b76104d76e932764a7ca636f929fff66279cda3f2e326fa912a328e)",
+ "gtim_train_pool": {
+  "file": "/kaggle/working/results/configs/ucf101_gtim_train_pool.txt",
+  "n": 3030,
+  "sha256": "37ae3b76030be97bc1fd293eb6613bcaf6f3e2a0d59def6480998bee72cc6c10",
+  "rule": "UCF101 groups g08-g25 minus dev1000, 30/class, random.Random(0) on sorted names"
+ }
+}

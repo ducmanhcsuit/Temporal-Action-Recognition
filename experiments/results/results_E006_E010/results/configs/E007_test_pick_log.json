@@ -1,0 +1,53 @@
+{
+ "rule": "(fixed BEFORE any test run; all choices use dev only):\n  E006 pick: per schedule, the non-random score (unif / red / dev / attn) with the highest dev Top-1 (ties -> unif,\n             then red, dev, attn); the test run also contains unif and rand seeds 0-2 at that schedule, and 'none'.\n  E007 pick: per schedule, the similarity (cls / pos) with the highest dev Top-1 (ties -> cls); + 'none'.\n  E008     : per schedule of E006, A (prune, E006-picked score) vs A+ (prune_ctx, same score), + 'none';\n             ViFi-CLIP gets the same prune configs (attn is TC-CLIP only -> replaced by red, flagged).\n  E010     : the --top configs by UCF101 test Top-1 among all reduced configs (transfer check on HMDB51), + 'none'.",
+ "picks": [
+  {
+   "schedule": "L2_r0.1875",
+   "picked": "B_L2_r0.1875_pos",
+   "dev_top1": {
+    "B_L2_r0.1875_cls": 58.3,
+    "B_L2_r0.1875_pos": 61.3
+   }
+  },
+  {
+   "schedule": "L2_r0.25",
+   "picked": "B_L2_r0.25_pos",
+   "dev_top1": {
+    "B_L2_r0.25_cls": 66.7,
+    "B_L2_r0.25_pos": 67.6
+   }
+  },
+  {
+   "schedule": "L3_r0.25",
+   "picked": "B_L3_r0.25_pos",
+   "dev_top1": {
+    "B_L3_r0.25_cls": 62.4,
+    "B_L3_r0.25_pos": 64.0
+   }
+  },
+  {
+   "schedule": "L2+6_r0.5",
+   "picked": "B_L2+6_r0.5_cls",
+   "dev_top1": {
+    "B_L2+6_r0.5_cls": 71.0,
+    "B_L2+6_r0.5_pos": 69.9
+   }
+  },
+  {
+   "schedule": "L4_r0.25",
+   "picked": "B_L4_r0.25_cls",
+   "dev_top1": {
+    "B_L4_r0.25_cls": 66.4,
+    "B_L4_r0.25_pos": 66.3
+   }
+  },
+  {
+   "schedule": "L3+7_r0.5",
+   "picked": "B_L3+7_r0.5_cls",
+   "dev_top1": {
+    "B_L3+7_r0.5_cls": 71.0,
+    "B_L3+7_r0.5_pos": 70.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+  warnings.warn(
+Loading weights:   0%|          | 0/591 [00:00<?, ?it/s]Loading weights:  44%|████▎     | 258/591 [00:00<00:00, 2579.54it/s]Loading weights:  87%|████████▋ | 516/591 [00:00<00:00, 2308.51it/s]Loading weights: 100%|██████████| 591/591 [00:00<00:00, 2398.88it/s]
+2 variants, 2 to run: ['orig', 'rev']
+[8] 4s
+[408] 106s
+[808] 209s
+[1208] 311s
+RESULT orig 6.94 1440
+RESULT rev 6.94 1440

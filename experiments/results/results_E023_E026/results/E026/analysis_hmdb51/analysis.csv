@@ -1,0 +1,9 @@
+run_dir,config,model,top1,gflops_vision,gflops_source,budget_analytic,uniform_interp_top1,uniform_mix,diff_vs_uniform_pt,ci95_lo,ci95_hi,signflip_p,diff_vs_none_pt,mcnemar_vs_none_p
+/kaggle/working/results/E026/reduce,G_L4_r0.25_gtim_tch,TC-CLIP,50.52,134.74,fvcore,0.4375,52.69,0.45xT6+0.55xT8,-2.16,-3.85,-0.59,0.009,-1.24,0.195
+/kaggle/working/results/E026/reduce,G_L4_r0.25_gtim_tf,TC-CLIP,49.15,131.39,estimated (300.32 x budget),0.4375,52.67,0.54xT6+0.46xT8,-3.52,-5.0,-2.09,0.0002,-2.61,0.0018
+/kaggle/working/results/E026/reduce,G_L4_r0.25_rand_s0,TC-CLIP,51.9,131.39,estimated (300.32 x budget),0.4375,52.67,0.54xT6+0.46xT8,-0.78,-2.1,0.54,0.2677,0.13,0.9302
+/kaggle/working/results/E026/reduce,G_L4_r0.25_unif,TC-CLIP,52.29,134.74,fvcore,0.4375,52.69,0.45xT6+0.55xT8,-0.4,-1.57,0.82,0.5217,0.52,0.5363
+/kaggle/working/results/E026/reduce,G_L4_r0.5_gtim_tch,TC-CLIP,51.9,188.83,fvcore,0.625,52.5,0.75xT8+0.25xT16,-0.6,-1.96,0.85,0.4045,0.13,0.9267
+/kaggle/working/results/E026/reduce,G_L4_r0.5_gtim_tf,TC-CLIP,51.63,187.7,estimated (300.32 x budget),0.625,52.5,0.75xT8+0.25xT16,-0.87,-2.02,0.29,0.1432,-0.13,0.9161
+/kaggle/working/results/E026/reduce,G_L4_r0.5_rand_s0,TC-CLIP,52.88,187.7,estimated (300.32 x budget),0.625,52.5,0.75xT8+0.25xT16,0.37,-0.77,1.53,0.5487,1.11,0.1074
+/kaggle/working/results/E026/reduce,G_L4_r0.5_unif,TC-CLIP,52.61,188.83,fvcore,0.625,52.5,0.75xT8+0.25xT16,0.12,-0.96,1.16,0.8116,0.85,0.1875

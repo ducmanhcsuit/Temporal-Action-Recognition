@@ -1,0 +1,10 @@
+{
+ "run": "/kaggle/working/results/E024/dev",
+ "num_videos": 1000,
+ "none_top1": 79.9,
+ "labels_fixed": false,
+ "n_configs": 41,
+ "cost_files": [],
+ "uniform_analysis": null,
+ "none_cost": null
+}

@@ -1,0 +1,25 @@
+id,name
+0,Opening something
+1,Closing something
+2,Folding something
+3,Unfolding something
+4,Covering something with something
+5,Uncovering something
+6,Putting something into something
+7,Taking something out of something
+8,Moving something up
+9,Moving something down
+10,Pushing something from left to right
+11,Pushing something from right to left
+12,Pulling something from left to right
+13,Pulling something from right to left
+14,Moving something closer to something
+15,Moving something away from something
+16,Moving something and something closer to each other
+17,Moving something and something away from each other
+18,Approaching something with your camera
+19,Moving away from something with your camera
+20,Turning the camera left while filming something
+21,Turning the camera right while filming something
+22,Turning the camera upwards while filming something
+23,Turning the camera downwards while filming something

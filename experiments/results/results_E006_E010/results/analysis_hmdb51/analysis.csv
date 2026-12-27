@@ -1,0 +1,4 @@
+run_dir,config,model,top1,gflops_vision,gflops_source,budget_analytic,uniform_interp_top1,uniform_mix,diff_vs_uniform_pt,ci95_lo,ci95_hi,signflip_p,diff_vs_none_pt,mcnemar_vs_none_p
+/kaggle/working/results/E010/reduce,A_L2_r0.25_unif,TC-CLIP,52.29,97.95,fvcore,0.3125,52.55,0.46xT4+0.54xT6,-0.27,-1.4,0.88,0.6665,0.52,0.5264
+/kaggle/working/results/E010/reduce,A_L3+7_r0.5_rand_s0,TC-CLIP,50.98,140.38,fvcore,0.4583,52.71,0.29xT6+0.71xT8,-1.73,-3.03,-0.51,0.0096,-0.78,0.3309
+/kaggle/working/results/E010/reduce,A_L4_r0.25_unif,TC-CLIP,52.29,134.74,fvcore,0.4375,52.69,0.45xT6+0.55xT8,-0.4,-1.57,0.82,0.5217,0.52,0.5363

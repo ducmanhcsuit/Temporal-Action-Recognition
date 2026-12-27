@@ -1,0 +1,16 @@
+group K2 px 57.11 fixed_eqG 53.49 motion 58.13
+    px-fixed_eqG +3.61 CI97.5 [+0.80, +6.23] CI95 [+1.19, +5.94] class CI95 [-0.44, +7.45]
+    px-motion -1.02 CI97.5 [-3.15, +1.08] CI95 [-2.87, +0.83] class CI95 [-3.68, +1.67]
+    motion-fixed_eqG +4.63 CI97.5 [+1.73, +7.47] CI95 [+2.08, +7.12] class CI95 [+0.94, +8.25]
+group K3 px 71.88 fixed_eqG 68.86 motion 72.01
+    px-fixed_eqG +3.01 CI97.5 [+0.97, +5.09] CI95 [+1.23, +4.77] class CI95 [+0.21, +5.97]
+    px-motion -0.14 CI97.5 [-1.85, +1.55] CI95 [-1.64, +1.32] class CI95 [-1.06, +0.79]
+    motion-fixed_eqG +3.15 CI97.5 [+0.58, +5.72] CI95 [+0.93, +5.37] class CI95 [-0.03, +6.55]
+pair K2 px 60.14 fixed_eqG 55.23 motion 58.13
+    px-fixed_eqG +4.91 CI97.5 [+2.46, +7.33] CI95 [+2.76, +7.01] class CI95 [+1.94, +7.75]
+    px-motion +2.01 CI97.5 [-0.05, +4.10] CI95 [+0.21, +3.82] class CI95 [-1.23, +5.19]
+    motion-fixed_eqG +2.90 CI97.5 [+0.27, +5.52] CI95 [+0.55, +5.24] class CI95 [+0.08, +5.86]
+pair K3 px 72.57 fixed_eqG 70.59 motion 72.01
+    px-fixed_eqG +1.98 CI97.5 [+0.18, +3.76] CI95 [+0.36, +3.54] class CI95 [+0.12, +3.81]
+    px-motion +0.56 CI97.5 [-1.23, +2.36] CI95 [-0.97, +2.11] class CI95 [-0.53, +1.74]
+    motion-fixed_eqG +1.42 CI97.5 [-1.01, +3.85] CI95 [-0.66, +3.57] class CI95 [-0.67, +3.44]

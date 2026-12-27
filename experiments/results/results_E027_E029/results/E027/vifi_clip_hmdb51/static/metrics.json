@@ -1,0 +1,10 @@
+{
+ "variant": "static",
+ "top1": 43.59,
+ "top5": 69.48,
+ "num_videos": 1530,
+ "model": "vifi_clip",
+ "num_frames": 32,
+ "source": "cache /kaggle/working/results/E027/vifi_cache/hmdb51 feats_u32",
+ "note": "frame-wise encoder + temporal mean: rev/shuf equal orig by construction"
+}

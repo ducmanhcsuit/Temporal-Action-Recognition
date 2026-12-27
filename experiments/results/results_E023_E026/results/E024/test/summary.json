@@ -1,0 +1,15 @@
+{
+ "exp_id": "E024",
+ "configs_file": "/kaggle/working/results/configs/E024_test.json",
+ "ann": "/kaggle/tmp/tc-clip/datasets_splits/ucf_splits/val1.txt",
+ "num_videos": 3783,
+ "identity_check": {
+  "config": "none",
+  "bitwise_equal": true,
+  "max_abs_diff": 0.0
+ },
+ "identity_rho1": null,
+ "wall_time_s_last_run": 9958.4,
+ "wall_time_includes": "decoding (once) + all configs of this run; excludes model build / ckpt load",
+ "command": "python /kaggle/tmp/scripts/tcclip_reduce_eval.py --ckpt /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth --ckpt-sha256 5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a --configs /kaggle/working/results/configs/E024_test.json --out /kaggle/working/results/E024/test --ann /kaggle/tmp/tc-clip/datasets_splits/ucf_splits/val1.txt --root /kaggle/tmp/ucf101_flat --batch-size 8 --workers 2 --exp-id E024"
+}

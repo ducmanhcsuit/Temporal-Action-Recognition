@@ -1,0 +1,565 @@
+{
+ "folds": [
+  {
+   "mode": "group",
+   "fold": "camera",
+   "K": 2,
+   "n_pool": 3567,
+   "n_test": 360,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 86.67,
+   "fixed_top1": 79.72,
+   "px-fixed": [
+    6.94,
+    3.52,
+    10.56
+   ]
+  },
+  {
+   "mode": "group",
+   "fold": "displacement",
+   "K": 2,
+   "n_pool": 2168,
+   "n_test": 600,
+   "fixed": [
+    2,
+    4
+   ],
+   "px": 58.33,
+   "fixed_top1": 55.5,
+   "px-fixed": [
+    2.83,
+    -1.06,
+    6.83
+   ]
+  },
+  {
+   "mode": "group",
+   "fold": "state_containment",
+   "K": 2,
+   "n_pool": 2055,
+   "n_test": 480,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 33.4,
+   "fixed_top1": 31.04,
+   "px-fixed": [
+    2.36,
+    -1.81,
+    6.39
+   ]
+  },
+  {
+   "mode": "group",
+   "fold": "camera",
+   "K": 3,
+   "n_pool": 3567,
+   "n_test": 360,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 91.76,
+   "fixed_top1": 89.72,
+   "px-fixed": [
+    2.04,
+    0.09,
+    4.26
+   ]
+  },
+  {
+   "mode": "group",
+   "fold": "displacement",
+   "K": 3,
+   "n_pool": 2168,
+   "n_test": 600,
+   "fixed": [
+    1,
+    3,
+    6
+   ],
+   "px": 70.83,
+   "fixed_top1": 64.67,
+   "px-fixed": [
+    6.17,
+    2.83,
+    9.22
+   ]
+  },
+  {
+   "mode": "group",
+   "fold": "state_containment",
+   "K": 3,
+   "n_pool": 2055,
+   "n_test": 480,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 58.26,
+   "fixed_top1": 58.33,
+   "px-fixed": [
+    -0.07,
+    -3.54,
+    3.54
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair0",
+   "K": 2,
+   "n_pool": 3455,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 24.72,
+   "fixed_top1": 19.17,
+   "px-fixed": [
+    5.56,
+    -1.11,
+    12.22
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair1",
+   "K": 2,
+   "n_pool": 3515,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 40.0,
+   "fixed_top1": 37.5,
+   "px-fixed": [
+    2.5,
+    -5.83,
+    10.83
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair2",
+   "K": 2,
+   "n_pool": 3286,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 47.5,
+   "fixed_top1": 43.33,
+   "px-fixed": [
+    4.17,
+    -6.4,
+    14.72
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair3",
+   "K": 2,
+   "n_pool": 3484,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 31.67,
+   "fixed_top1": 24.17,
+   "px-fixed": [
+    7.5,
+    0.28,
+    14.72
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair4",
+   "K": 2,
+   "n_pool": 3345,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 62.22,
+   "fixed_top1": 54.17,
+   "px-fixed": [
+    8.06,
+    1.39,
+    15.0
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair5",
+   "K": 2,
+   "n_pool": 3529,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 80.83,
+   "fixed_top1": 67.5,
+   "px-fixed": [
+    13.33,
+    6.11,
+    20.83
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair6",
+   "K": 2,
+   "n_pool": 3720,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 76.39,
+   "fixed_top1": 73.33,
+   "px-fixed": [
+    3.06,
+    -3.89,
+    9.72
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair7",
+   "K": 2,
+   "n_pool": 3619,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 43.06,
+   "fixed_top1": 50.83,
+   "px-fixed": [
+    -7.78,
+    -16.94,
+    0.56
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair8",
+   "K": 2,
+   "n_pool": 3535,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 50.56,
+   "fixed_top1": 52.5,
+   "px-fixed": [
+    -1.94,
+    -9.72,
+    5.83
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair9",
+   "K": 2,
+   "n_pool": 3811,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 85.56,
+   "fixed_top1": 76.67,
+   "px-fixed": [
+    8.89,
+    1.94,
+    16.11
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair10",
+   "K": 2,
+   "n_pool": 3713,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 92.22,
+   "fixed_top1": 85.0,
+   "px-fixed": [
+    7.22,
+    2.22,
+    13.06
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair11",
+   "K": 2,
+   "n_pool": 3833,
+   "n_test": 120,
+   "fixed": [
+    3,
+    5
+   ],
+   "px": 86.94,
+   "fixed_top1": 77.5,
+   "px-fixed": [
+    9.44,
+    3.89,
+    15.56
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair0",
+   "K": 3,
+   "n_pool": 3455,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 46.67,
+   "fixed_top1": 46.67,
+   "px-fixed": [
+    -0.0,
+    -5.56,
+    6.39
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair1",
+   "K": 3,
+   "n_pool": 3515,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 65.83,
+   "fixed_top1": 69.17,
+   "px-fixed": [
+    -3.33,
+    -10.56,
+    4.17
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair2",
+   "K": 3,
+   "n_pool": 3286,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 71.94,
+   "fixed_top1": 70.0,
+   "px-fixed": [
+    1.94,
+    -3.89,
+    8.33
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair3",
+   "K": 3,
+   "n_pool": 3484,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 48.89,
+   "fixed_top1": 47.5,
+   "px-fixed": [
+    1.39,
+    -4.17,
+    7.22
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair4",
+   "K": 3,
+   "n_pool": 3345,
+   "n_test": 120,
+   "fixed": [
+    1,
+    3,
+    5
+   ],
+   "px": 66.11,
+   "fixed_top1": 60.0,
+   "px-fixed": [
+    6.11,
+    0.83,
+    11.39
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair5",
+   "K": 3,
+   "n_pool": 3529,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 79.44,
+   "fixed_top1": 72.5,
+   "px-fixed": [
+    6.94,
+    1.94,
+    12.22
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair6",
+   "K": 3,
+   "n_pool": 3720,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 83.33,
+   "fixed_top1": 75.83,
+   "px-fixed": [
+    7.5,
+    1.94,
+    13.33
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair7",
+   "K": 3,
+   "n_pool": 3619,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 63.33,
+   "fixed_top1": 69.17,
+   "px-fixed": [
+    -5.83,
+    -12.22,
+    0.56
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair8",
+   "K": 3,
+   "n_pool": 3535,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 68.61,
+   "fixed_top1": 66.67,
+   "px-fixed": [
+    1.94,
+    -3.61,
+    7.5
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair9",
+   "K": 3,
+   "n_pool": 3811,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 93.06,
+   "fixed_top1": 92.5,
+   "px-fixed": [
+    0.56,
+    -3.06,
+    4.44
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair10",
+   "K": 3,
+   "n_pool": 3713,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 94.72,
+   "fixed_top1": 90.83,
+   "px-fixed": [
+    3.89,
+    -0.0,
+    8.61
+   ]
+  },
+  {
+   "mode": "pair",
+   "fold": "pair11",
+   "K": 3,
+   "n_pool": 3833,
+   "n_test": 120,
+   "fixed": [
+    2,
+    4,
+    6
+   ],
+   "px": 88.89,
+   "fixed_top1": 85.83,
+   "px-fixed": [
+    3.06,
+    0.28,
+    6.39
+   ]
+  }
+ ],
+ "loss": {
+  "2": "ranknet",
+  "3": "subset"
+ },
+ "wall_time_s": 4401.0,
+ "command": "experiments/scripts/ssv2_px_holdout.py --table experiments/results/results_E033/table.npz --px data/ssv2_e033_px.npy --e031 experiments/results/results_E031_E032/E031/table.npz --names experiments/results/results_E031_E032/E032/class_names.json --cost experiments/results/results_E033/gflops.json --e033 experiments/results/results_E033/select --out experiments/results/results_E034"
+}

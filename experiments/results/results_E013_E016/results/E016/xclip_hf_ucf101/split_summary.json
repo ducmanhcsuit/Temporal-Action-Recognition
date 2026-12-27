@@ -1,0 +1,27 @@
+{
+ "exp_id": "E016",
+ "model": "xclip_hf",
+ "dataset": "ucf101",
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "num_frames": 32,
+ "views": "1x1",
+ "top1": [
+  74.04,
+  73.65,
+  73.08
+ ],
+ "mean": 73.59,
+ "std_ddof0": 0.39,
+ "std_ddof1": 0.48,
+ "resume_keys_ok": [
+  null,
+  null,
+  null
+ ],
+ "paper_ref": "72.0 (X-CLIP README zero-shot table, 32x224; std [chua xac minh]) / HF model card: same value"
+}

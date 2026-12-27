@@ -1,0 +1,17 @@
+{
+ "exp_id": "E027",
+ "model": "tc_clip",
+ "ann": "/kaggle/working/results/configs/E027_ucf101_list.txt",
+ "num_videos": 3783,
+ "top1": {
+  "orig": 80.7,
+  "rev": 80.76,
+  "shuf_s0": 81.07,
+  "static": 69.2,
+  "half1": 78.51,
+  "half2": 79.78
+ },
+ "wall_time_s_last_run": 3768.8,
+ "wall_time_includes": "decoding (once) + every variant of this run; excludes model build",
+ "command": "python /kaggle/tmp/scripts/order_probe.py tcclip --ckpt /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth --ckpt-sha256 5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a --label-file labels/ucf_101_labels.csv --ann /kaggle/working/results/configs/E027_ucf101_list.txt --root /kaggle/tmp/ucf101_flat --variants orig rev shuf_s0 static half1 half2 --out /kaggle/working/results/E027/tc_clip_ucf101 --batch-size 8 --workers 2 --exp-id E027"
+}

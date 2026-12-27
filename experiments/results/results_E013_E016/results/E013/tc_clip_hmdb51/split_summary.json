@@ -1,0 +1,35 @@
+{
+ "exp_id": "E013",
+ "model": "tc_clip",
+ "dataset": "hmdb51",
+ "seed": 1024,
+ "splits": [
+  1,
+  2,
+  3
+ ],
+ "num_frames": 16,
+ "views": "2x1",
+ "top1": [
+  52.35,
+  54.64,
+  53.99
+ ],
+ "mean": 53.66,
+ "std_ddof0": 0.96,
+ "std_ddof1": 1.18,
+ "resume_keys_ok": [
+  null,
+  null,
+  null
+ ],
+ "paper_ref": "53.7 \u00b1 0.7 (TC-CLIP paper Table 2, no WE; 54.2 is with WE)",
+ "top1_labels_fixed": [
+  52.81,
+  55.56,
+  53.14
+ ],
+ "mean_labels_fixed": 53.84,
+ "std_labels_fixed_ddof0": 1.23,
+ "std_labels_fixed_ddof1": 1.5
+}

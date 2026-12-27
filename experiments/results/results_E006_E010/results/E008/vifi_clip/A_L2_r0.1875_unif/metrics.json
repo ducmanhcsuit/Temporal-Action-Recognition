@@ -1,0 +1,59 @@
+{
+ "exp_id": "E008",
+ "model": "ViFi-CLIP",
+ "config": "A_L2_r0.1875_unif",
+ "spec": {
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.1875,
+  "score": "unif",
+  "sim": "cls",
+  "seed": 0,
+  "absorb": false,
+  "name": "A_L2_r0.1875_unif",
+  "extra": {
+   "frames_per_block": [
+    16,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "budget_analytic": 0.2552
+  }
+ },
+ "top1": 73.75,
+ "num_videos": 3783,
+ "ann_file": "/kaggle/tmp/tc-clip/datasets_splits/ucf_splits/val1.txt",
+ "frames_per_block": [
+  16,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "vision_budget_analytic": 0.2552,
+ "gflops_vision_est": 73.17,
+ "num_frames_input": 16,
+ "views": "1x1",
+ "precision": "fp16 torch.autocast",
+ "ckpt_sha256": "ff6a69a2641532518cbcd4497a2f246c67ac5e0a930cc7ae90e7fd200ddf5714",
+ "resume_msg": "_IncompatibleKeys(missing_keys=['prompt_learner.complete_text_embeddings'], unexpected_keys=[])",
+ "deterministic": true
+}

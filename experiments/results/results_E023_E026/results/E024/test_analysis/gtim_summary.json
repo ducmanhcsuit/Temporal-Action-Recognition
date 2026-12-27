@@ -1,0 +1,24 @@
+{
+ "run": "/kaggle/working/results/E024/test",
+ "num_videos": 3783,
+ "none_top1": 80.7,
+ "labels_fixed": false,
+ "n_configs": 21,
+ "cost_files": [
+  "/kaggle/working/results/E025/cost.json"
+ ],
+ "uniform_analysis": "/kaggle/working/results/E024/analysis_ucf101/analysis.csv",
+ "none_cost": {
+  "config": "none",
+  "gflops_vision": 300.32,
+  "gflops_full": 422.25,
+  "throughput_b8": 9.2,
+  "throughput_std_b8": 0.18,
+  "latency_ms_b8": 108.7,
+  "peak_mem_gb_b8": 2.62,
+  "throughput_b1": 9.77,
+  "throughput_std_b1": 0.03,
+  "latency_ms_b1": 102.35,
+  "peak_mem_gb_b1": 0.97
+ }
+}

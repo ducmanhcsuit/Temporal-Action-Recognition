@@ -1,0 +1,47 @@
+W1220 04:47:11.923000 15040 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/186 [00:00<?, ?it/s]Loading weights: 100%|██████████| 186/186 [00:00<00:00, 11400.90it/s]
+[200/5335] 239s
+[400/5335] 476s
+[600/5335] 713s
+[800/5335] 966s
+[1000/5335] 1205s
+[1200/5335] 1437s
+[1400/5335] 1670s
+[1600/5335] 1903s
+[1800/5335] 2136s
+[2000/5335] 2490s
+[2200/5335] 2842s
+[2400/5335] 3071s
+[2600/5335] 3301s
+[2800/5335] 3530s
+[3000/5335] 3759s
+[3200/5335] 3988s
+[3400/5335] 4217s
+[3600/5335] 4446s
+[3800/5335] 4675s
+[4000/5335] 4904s
+[4200/5335] 5134s
+[4400/5335] 5363s
+[4600/5335] 5592s
+[4800/5335] 5821s
+[5000/5335] 6050s
+[5200/5335] 6279s
+{
+ "exp_id": "E033",
+ "model": "MCG-NJU/videomae-base-finetuned-ssv2@e3f23b7a9bcc6f6b0bbf44da097c0f94548c6ec5",
+ "cut_before_block": 1,
+ "n_videos": 5335,
+ "W0_unif_pred_agreement_with_E031_pct": {
+  "2": 99.89,
+  "3": 99.85,
+  "4": 99.94
+ },
+ "wall_time_s_this_run": 6434.8,
+ "n_videos_this_run": 5335,
+ "precision": "fp16 autocast",
+ "batch_size": 8,
+ "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+ "torch": "2.11.0+cu130",
+ "peak_mem_gb": 1.22,
+ "command": "experiments/scripts/ssv2_input_subsets.py --e031 experiments/results/results_E031_E032/E031 --data data/ssv2_e029 --px data/ssv2_e033_px.npy --out experiments/results/results_E033"
+}

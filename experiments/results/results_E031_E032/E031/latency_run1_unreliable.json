@@ -1,0 +1,24 @@
+{
+ "full": {
+  "latency_ms_b1": 26.74,
+  "std": 0.1
+ },
+ "unif_K4": {
+  "latency_ms_b1": 21.71,
+  "std": 1.38
+ },
+ "unif_K2": {
+  "latency_ms_b1": 22.13,
+  "std": 0.07
+ },
+ "gtim_K4": {
+  "latency_ms_b1": 20.54,
+  "std": 0.38
+ },
+ "gtim_K2": {
+  "latency_ms_b1": 22.9,
+  "std": 1.76
+ },
+ "protocol": "batch 1, fp16 autocast, random input already\non the GPU (no decoding), 20 warm-up + 50 iterations x 3 repeats, configs interleaved across repeats.",
+ "device": "NVIDIA GeForce RTX 5050 Laptop GPU"
+}

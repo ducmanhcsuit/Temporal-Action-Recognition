@@ -1,0 +1,52 @@
+21 configs, 0 already done, 21 to run
+Building val dataloader
+Loading CLIP (backbone: ViT-B/16)
+Using spatial positional embedding
+Weights not found for some missing keys:  ['visual.transformer.resblocks.1.attn.local_global_bias_table', 'visual.transformer.resblocks.2.attn.local_global_bias_table', 'visual.transformer.resblocks.3.attn.local_global_bias_table', 'visual.transformer.resblocks.4.attn.local_global_bias_table', 'visual.transformer.resblocks.5.attn.local_global_bias_table', 'visual.transformer.resblocks.6.attn.local_global_bias_table', 'visual.transformer.resblocks.7.attn.local_global_bias_table', 'visual.transformer.resblocks.8.attn.local_global_bias_table', 'visual.transformer.resblocks.9.attn.local_global_bias_table', 'visual.transformer.resblocks.10.attn.local_global_bias_table', 'visual.transformer.resblocks.11.attn.local_global_bias_table']
+[34m[1mBuilding TCCLIP[0m
+Video-conditional prompt learning
+Initial context: "a photo of a"
+Number of learnable text prompt vectors: 4
+Copy CLIP transformer 11th layer weights to prompt generation layer
+Prompt generation level: [11]
+Prompt generation stop grad: True
+Using context tokens from vision layer [11]
+----------------------------------------------------
+Freezed Parameters
+----------------------------------------------------
+Number of Parameters: 127.5M
+==============> Resuming from /kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth....................
+resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])
+=> loaded successfully '/kaggle/tmp/ckpt/zero_shot_k400_tc_clip.pth' (epoch 9)
+[0/3783] 24s
+[400/3783] 1079s
+[800/3783] 2133s
+[1200/3783] 3187s
+[1600/3783] 4238s
+[2000/3783] 5289s
+[2400/3783] 6342s
+[2800/3783] 7395s
+[3200/3783] 8447s
+[3600/3783] 9498s
+RESULT none 80.7  budget 1.0
+RESULT G_L4_r0.9_unif 81.1  budget 0.9531
+RESULT G_L4_r0.9_gtim_tf 81.1  budget 0.9531
+RESULT G_L4_r0.9_gtim_tch 80.7  budget 0.9531
+RESULT G_L4_r0.9_rand_s0 80.7  budget 0.9531
+RESULT G_L4_r0.75_unif 80.57  budget 0.8125
+RESULT G_L4_r0.75_gtim_tf 81.23  budget 0.8125
+RESULT G_L4_r0.75_gtim_tch 80.31  budget 0.8125
+RESULT G_L4_r0.75_rand_s0 80.57  budget 0.8125
+RESULT G_L4_r0.5_unif 80.57  budget 0.625
+RESULT G_L4_r0.5_gtim_tf 80.57  budget 0.625
+RESULT G_L4_r0.5_gtim_tch 80.28  budget 0.625
+RESULT G_L4_r0.5_rand_s0 79.8  budget 0.625
+RESULT G_L4_r0.5_rand_s1 79.88  budget 0.625
+RESULT G_L4_r0.5_rand_s2 79.96  budget 0.625
+RESULT G_L4_r0.25_unif 79.75  budget 0.4375
+RESULT G_L4_r0.25_gtim_tf 78.14  budget 0.4375
+RESULT G_L4_r0.25_gtim_tch 77.5  budget 0.4375
+RESULT G_L4_r0.25_rand_s0 78.22  budget 0.4375
+RESULT G_L4_r0.25_rand_s1 78.72  budget 0.4375
+RESULT G_L4_r0.25_rand_s2 78.54  budget 0.4375
+IDENTITY CHECK {'config': 'none', 'bitwise_equal': True, 'max_abs_diff': 0.0}

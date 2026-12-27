@@ -1,0 +1,46 @@
+W1220 03:11:55.203000 14300 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/186 [00:00<?, ?it/s]Loading weights: 100%|██████████| 186/186 [00:00<00:00, 20086.01it/s]
+PARITY max|official - split| 0.00e+00, keep-all 0.00e+00
+[200/5335] 147s
+[400/5335] 287s
+[600/5335] 426s
+[800/5335] 570s
+[1000/5335] 717s
+[1200/5335] 854s
+[1400/5335] 989s
+[1600/5335] 1123s
+[1800/5335] 1258s
+[2000/5335] 1394s
+[2200/5335] 1529s
+[2400/5335] 1664s
+[2600/5335] 1800s
+[2800/5335] 1935s
+[3000/5335] 2070s
+[3200/5335] 2205s
+[3400/5335] 2340s
+[3600/5335] 2475s
+[3800/5335] 2610s
+[4000/5335] 2745s
+[4200/5335] 2880s
+[4400/5335] 3016s
+[4600/5335] 3151s
+[4800/5335] 3286s
+[5000/5335] 3421s
+[5200/5335] 3556s
+{
+ "exp_id": "E031",
+ "model": "MCG-NJU/videomae-base-finetuned-ssv2@e3f23b7a9bcc6f6b0bbf44da097c0f94548c6ec5",
+ "cut_before_block": 4,
+ "n_videos": 5335,
+ "n_test": 1440,
+ "parity_max_abs": 0.0,
+ "top1_174_test_full": 82.71,
+ "wall_time_s_this_run": 3647.7,
+ "n_videos_this_run": 5335,
+ "batch_size": 8,
+ "precision": "fp16 autocast",
+ "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+ "torch": "2.11.0+cu130",
+ "peak_mem_gb": 1.19,
+ "command": "experiments/scripts/ssv2_vmae_subsets.py --data data/ssv2_e029 --test-list experiments/results/results_E027_E029/results/configs/E029_ssv2_pairs.txt --out experiments/results/results_E031_E032/E031"
+}

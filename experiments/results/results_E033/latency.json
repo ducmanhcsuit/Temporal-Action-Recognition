@@ -1,0 +1,88 @@
+{
+ "full": {
+  "latency_ms_b8": 205.26,
+  "repeats": [
+   200.95,
+   205.26,
+   211.82,
+   213.45,
+   210.92,
+   205.2,
+   203.98
+  ]
+ },
+ "unif_K2": {
+  "latency_ms_b8": 38.56,
+  "repeats": [
+   37.62,
+   38.56,
+   39.23,
+   39.51,
+   38.81,
+   37.95,
+   37.74
+  ]
+ },
+ "px_K2": {
+  "latency_ms_b8": 41.77,
+  "repeats": [
+   41.27,
+   41.75,
+   42.38,
+   42.22,
+   41.57,
+   41.77,
+   44.3
+  ]
+ },
+ "unif_K3": {
+  "latency_ms_b8": 60.77,
+  "repeats": [
+   60.4,
+   63.5,
+   62.85,
+   60.51,
+   61.38,
+   60.35,
+   60.77
+  ]
+ },
+ "px_K3": {
+  "latency_ms_b8": 66.34,
+  "repeats": [
+   66.34,
+   67.48,
+   66.47,
+   64.21,
+   68.81,
+   63.37,
+   64.17
+  ]
+ },
+ "unif_K4": {
+  "latency_ms_b8": 78.82,
+  "repeats": [
+   76.71,
+   79.07,
+   78.51,
+   79.4,
+   81.67,
+   78.0,
+   78.82
+  ]
+ },
+ "px_K4": {
+  "latency_ms_b8": 82.0,
+  "repeats": [
+   79.91,
+   82.96,
+   80.3,
+   85.65,
+   82.72,
+   81.11,
+   82.0
+  ]
+ },
+ "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+ "protocol": "batch 8, fp16, random input on GPU, no decoding, 7 repeats\n(configs interleaved, 2 s warm-up + 4 s timed each), median."
+}

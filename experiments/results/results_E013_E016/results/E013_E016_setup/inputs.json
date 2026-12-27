@@ -1,0 +1,15 @@
+{
+ "tcclip_ckpt": "https://huggingface.co/byminji/TC-CLIP/resolve/b6dba44770bf01c4814a7e602a971fa623eb30ad/zero_shot_k400/zero_shot_k400_tc_clip.pth",
+ "tcclip_ckpt_sha256": "5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a",
+ "vifi_ckpt": "https://mbzuaiac-my.sharepoint.com/:f:/g/personal/uzair_khattak_alumni_mbzuai_ac_ae/IgCY5m-Y-Er4Sa0_1D0HbfamAf5A5veuT4lVlJN8xBJQ50U?e=xyY8CC -> zero_shot_weights/vifi_clip_10_epochs_k400_full_finetuned.pth",
+ "vifi_ckpt_sha256": "ff6a69a2641532518cbcd4497a2f246c67ac5e0a930cc7ae90e7fd200ddf5714",
+ "xclip_ckpt": "https://github.com/nbl97/X-CLIP_Model_Zoo/releases/download/v1.0/zero.pth",
+ "xclip_ckpt_sha256": "361e4b93692574038989d99df7785be0229f7254841b402431d129c5f127cdc4",
+ "xclip_hf": {
+  "repo": "microsoft/xclip-base-patch16-zero-shot",
+  "revision": "6746d6a5202bf24300cd9bf36f457f174483d41b",
+  "safetensors_sha256": "0057077dd2bb6a5852fc9150f6e08f866448f4928f0acd7b267007f22a6adaf7"
+ },
+ "clip_vit_b16": "downloaded by clip._download (OpenAI URL, sha256 checked by clip.py)",
+ "skipped_models": {}
+}

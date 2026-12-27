@@ -1,0 +1,21 @@
+run_dir,config,model,top1,gflops_vision,gflops_source,budget_analytic,uniform_interp_top1,uniform_mix,diff_vs_uniform_pt,ci95_lo,ci95_hi,signflip_p,diff_vs_none_pt,mcnemar_vs_none_p
+/kaggle/working/results/E024/test,G_L4_r0.25_gtim_tch,TC-CLIP,77.5,134.74,fvcore,0.4375,80.96,0.45xT6+0.55xT8,-3.45,-4.38,-2.6,0.0002,-3.2,0.0
+/kaggle/working/results/E024/test,G_L4_r0.25_gtim_tf,TC-CLIP,78.14,131.39,estimated (300.32 x budget),0.4375,80.95,0.54xT6+0.46xT8,-2.81,-3.66,-1.97,0.0002,-2.56,0.0
+/kaggle/working/results/E024/test,G_L4_r0.25_rand_s0,TC-CLIP,78.22,131.39,estimated (300.32 x budget),0.4375,80.95,0.54xT6+0.46xT8,-2.73,-3.54,-1.97,0.0002,-2.48,0.0
+/kaggle/working/results/E024/test,G_L4_r0.25_rand_s1,TC-CLIP,78.72,131.39,estimated (300.32 x budget),0.4375,80.95,0.54xT6+0.46xT8,-2.23,-3.0,-1.48,0.0002,-1.98,0.0
+/kaggle/working/results/E024/test,G_L4_r0.25_rand_s2,TC-CLIP,78.54,131.39,estimated (300.32 x budget),0.4375,80.95,0.54xT6+0.46xT8,-2.42,-3.21,-1.64,0.0002,-2.17,0.0
+/kaggle/working/results/E024/test,G_L4_r0.25_unif,TC-CLIP,79.75,134.74,fvcore,0.4375,80.96,0.45xT6+0.55xT8,-1.21,-1.9,-0.49,0.001,-0.95,0.0192
+/kaggle/working/results/E024/test,G_L4_r0.5_gtim_tch,TC-CLIP,80.28,188.83,fvcore,0.625,80.65,0.49xT8+0.51xT12,-0.37,-1.11,0.38,0.3265,-0.42,0.3119
+/kaggle/working/results/E024/test,G_L4_r0.5_gtim_tf,TC-CLIP,80.57,187.7,estimated (300.32 x budget),0.625,80.66,0.50xT8+0.50xT12,-0.09,-0.79,0.59,0.7784,-0.13,0.7746
+/kaggle/working/results/E024/test,G_L4_r0.5_rand_s0,TC-CLIP,79.8,187.7,estimated (300.32 x budget),0.625,80.66,0.50xT8+0.50xT12,-0.86,-1.55,-0.21,0.0094,-0.9,0.0153
+/kaggle/working/results/E024/test,G_L4_r0.5_rand_s1,TC-CLIP,79.88,187.7,estimated (300.32 x budget),0.625,80.66,0.50xT8+0.50xT12,-0.78,-1.43,-0.11,0.0214,-0.82,0.0247
+/kaggle/working/results/E024/test,G_L4_r0.5_rand_s2,TC-CLIP,79.96,187.7,estimated (300.32 x budget),0.625,80.66,0.50xT8+0.50xT12,-0.7,-1.35,-0.05,0.0308,-0.74,0.0439
+/kaggle/working/results/E024/test,G_L4_r0.5_unif,TC-CLIP,80.57,188.83,fvcore,0.625,80.65,0.49xT8+0.51xT12,-0.08,-0.74,0.56,0.8104,-0.13,0.757
+/kaggle/working/results/E024/test,G_L4_r0.75_gtim_tch,TC-CLIP,80.31,243.89,fvcore,0.8125,80.43,0.75xT12+0.25xT16,-0.12,-0.78,0.53,0.7115,-0.4,0.2899
+/kaggle/working/results/E024/test,G_L4_r0.75_gtim_tf,TC-CLIP,81.23,244.01,estimated (300.32 x budget),0.8125,80.43,0.74xT12+0.26xT16,0.8,0.17,1.46,0.016,0.53,0.1304
+/kaggle/working/results/E024/test,G_L4_r0.75_rand_s0,TC-CLIP,80.57,244.01,estimated (300.32 x budget),0.8125,80.43,0.74xT12+0.26xT16,0.14,-0.5,0.77,0.6643,-0.13,0.7381
+/kaggle/working/results/E024/test,G_L4_r0.75_unif,TC-CLIP,80.57,243.89,fvcore,0.8125,80.43,0.75xT12+0.25xT16,0.14,-0.48,0.8,0.6687,-0.13,0.7433
+/kaggle/working/results/E024/test,G_L4_r0.9_gtim_tch,TC-CLIP,80.7,286.06,fvcore,0.9531,80.63,0.19xT12+0.81xT16,0.07,-0.48,0.61,0.8048,0.0,1.0
+/kaggle/working/results/E024/test,G_L4_r0.9_gtim_tf,TC-CLIP,81.1,286.23,estimated (300.32 x budget),0.9531,80.63,0.19xT12+0.81xT16,0.47,-0.11,1.03,0.1102,0.4,0.2349
+/kaggle/working/results/E024/test,G_L4_r0.9_rand_s0,TC-CLIP,80.7,286.23,estimated (300.32 x budget),0.9531,80.63,0.19xT12+0.81xT16,0.07,-0.47,0.63,0.8152,0.0,1.0
+/kaggle/working/results/E024/test,G_L4_r0.9_unif,TC-CLIP,81.1,286.05,fvcore,0.9531,80.63,0.19xT12+0.81xT16,0.47,-0.11,1.04,0.1072,0.4,0.2383

@@ -1,0 +1,10 @@
+config,mode,layers,rho,score,sim,seed,absorb,final_frames,vision_budget_analytic,top1,top1_labels_fixed,num_videos,model_time_s
+none,none,,1.0,,,,False,16,1.0,51.76,52.29,1530,242.4
+G_L4_r0.5_unif,prune,4,0.5,unif,,,False,8,0.625,52.61,52.35,1530,157.2
+G_L4_r0.5_rand_s0,prune,4,0.5,rand,,0,False,8,0.625,52.88,52.55,1530,157.3
+G_L4_r0.5_gtim_tf,prune,4,0.5,gtim_tf,,,False,8,0.625,51.63,51.7,1530,157.3
+G_L4_r0.5_gtim_tch,prune,4,0.5,gtim,,,False,8,0.625,51.9,52.09,1530,157.5
+G_L4_r0.25_unif,prune,4,0.25,unif,,,False,4,0.4375,52.29,52.61,1530,117.8
+G_L4_r0.25_rand_s0,prune,4,0.25,rand,,0,False,4,0.4375,51.9,51.76,1530,117.5
+G_L4_r0.25_gtim_tf,prune,4,0.25,gtim_tf,,,False,4,0.4375,49.15,49.28,1530,117.7
+G_L4_r0.25_gtim_tch,prune,4,0.25,gtim,,,False,4,0.4375,50.52,50.52,1530,117.9

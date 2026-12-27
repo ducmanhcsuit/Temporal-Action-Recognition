@@ -1,0 +1,44 @@
+{
+ "dataset": "ucf101",
+ "date": "2026-11-14",
+ "source": "Kaggle input /kaggle/input/datasets/pevogam/ucf101/UCF101/UCF-101",
+ "num_avi_in_source": 13320,
+ "files_identical_across_repos": {
+  "datasets_splits/ucf_splits/val1.txt": {
+   "tc-clip": true,
+   "ViFi-CLIP": true
+  },
+  "datasets_splits/ucf_splits/val2.txt": {
+   "tc-clip": true,
+   "ViFi-CLIP": true
+  },
+  "datasets_splits/ucf_splits/val3.txt": {
+   "tc-clip": true,
+   "ViFi-CLIP": true
+  },
+  "labels/ucf_101_labels.csv": {
+   "tc-clip": true,
+   "ViFi-CLIP": true,
+   "X-CLIP": true
+  }
+ },
+ "splits": {
+  "val1": {
+   "lines": 3783,
+   "missing": [],
+   "decode_failed": []
+  },
+  "val2": {
+   "lines": 3734,
+   "missing": [],
+   "decode_failed": []
+  },
+  "val3": {
+   "lines": 3696,
+   "missing": [],
+   "decode_failed": []
+  }
+ },
+ "decode_check": "decord.VideoReader + get_batch([0, n//2, n-1])",
+ "decode_check_seconds": 122.8
+}

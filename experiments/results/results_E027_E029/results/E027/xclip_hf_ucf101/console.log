@@ -1,0 +1,19 @@
+  warnings.warn(
+Loading weights:   0%|          | 0/591 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 249/591 [00:00<00:00, 2486.84it/s]Loading weights:  84%|████████▍ | 498/591 [00:00<00:00, 2463.21it/s]Loading weights: 100%|██████████| 591/591 [00:00<00:00, 2491.86it/s]
+6 variants, 6 to run: ['orig', 'rev', 'shuf_s0', 'static', 'half1', 'half2']
+[8] 7s
+[408] 282s
+[808] 556s
+[1208] 830s
+[1608] 1104s
+[2008] 1379s
+[2408] 1653s
+[2808] 1927s
+[3208] 2202s
+[3608] 2476s
+RESULT orig 74.04 3783
+RESULT rev 73.96 3783
+RESULT shuf_s0 74.04 3783
+RESULT static 63.36 3783
+RESULT half1 71.66 3783
+RESULT half2 72.38 3783

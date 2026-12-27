@@ -1,0 +1,14 @@
+{
+ "tcclip_ckpt": "https://huggingface.co/byminji/TC-CLIP/resolve/b6dba44770bf01c4814a7e602a971fa623eb30ad/zero_shot_k400/zero_shot_k400_tc_clip.pth",
+ "clip_vit_b16": "downloaded by the repos (OpenAI URL, sha256 checked by clip.py)",
+ "xclip_hf": {
+  "repo": "microsoft/xclip-base-patch16-zero-shot",
+  "revision": "6746d6a5202bf24300cd9bf36f457f174483d41b",
+  "safetensors_sha256": "0057077dd2bb6a5852fc9150f6e08f866448f4928f0acd7b267007f22a6adaf7"
+ },
+ "videomae_hf": {
+  "repo": "MCG-NJU/videomae-base-finetuned-ssv2",
+  "revision": "e3f23b7a9bcc6f6b0bbf44da097c0f94548c6ec5",
+  "bin_sha256": "b960dafd7b3051e8be4ce7ca1bcbc051012eee2a0767f22dd6b7ca77507b82fb"
+ }
+}

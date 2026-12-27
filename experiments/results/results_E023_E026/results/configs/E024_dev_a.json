@@ -1,0 +1,177 @@
+[
+ {
+  "name": "none",
+  "mode": "none"
+ },
+ {
+  "name": "G_L2_r0.75_unif",
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.75,
+  "score": "unif"
+ },
+ {
+  "name": "G_L2_r0.75_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.75,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L2_tch.pt"
+ },
+ {
+  "name": "G_L2_r0.5_unif",
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.5,
+  "score": "unif"
+ },
+ {
+  "name": "G_L2_r0.5_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.5,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L2_tch.pt"
+ },
+ {
+  "name": "G_L2_r0.25_unif",
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.25,
+  "score": "unif"
+ },
+ {
+  "name": "G_L2_r0.25_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   2
+  ],
+  "rho": 0.25,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L2_tch.pt"
+ },
+ {
+  "name": "G_L4_r0.75_unif",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.75,
+  "score": "unif"
+ },
+ {
+  "name": "G_L4_r0.75_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.75,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_tch.pt"
+ },
+ {
+  "name": "G_L4_r0.5_unif",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.5,
+  "score": "unif"
+ },
+ {
+  "name": "G_L4_r0.5_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.5,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_tch.pt"
+ },
+ {
+  "name": "G_L4_r0.25_unif",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "unif"
+ },
+ {
+  "name": "G_L4_r0.25_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.25,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L4_tch.pt"
+ },
+ {
+  "name": "G_L7_r0.75_unif",
+  "mode": "prune",
+  "layers": [
+   7
+  ],
+  "rho": 0.75,
+  "score": "unif"
+ },
+ {
+  "name": "G_L7_r0.75_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   7
+  ],
+  "rho": 0.75,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L7_tch.pt"
+ },
+ {
+  "name": "G_L7_r0.5_unif",
+  "mode": "prune",
+  "layers": [
+   7
+  ],
+  "rho": 0.5,
+  "score": "unif"
+ },
+ {
+  "name": "G_L7_r0.5_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   7
+  ],
+  "rho": 0.5,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L7_tch.pt"
+ },
+ {
+  "name": "G_L7_r0.25_unif",
+  "mode": "prune",
+  "layers": [
+   7
+  ],
+  "rho": 0.25,
+  "score": "unif"
+ },
+ {
+  "name": "G_L7_r0.25_gtim_tch",
+  "mode": "prune",
+  "layers": [
+   7
+  ],
+  "rho": 0.25,
+  "score": "gtim",
+  "gtim_ckpt": "/kaggle/working/results/E023/ckpt/gtim_L7_tch.pt"
+ }
+]

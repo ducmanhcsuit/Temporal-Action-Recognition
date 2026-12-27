@@ -1,0 +1,50 @@
+{
+ "exp_id": "E024",
+ "config": "G_L4_r0.9_rand_s0",
+ "spec": {
+  "mode": "prune",
+  "layers": [
+   4
+  ],
+  "rho": 0.9,
+  "score": "rand",
+  "sim": "cls",
+  "seed": 0,
+  "absorb": false,
+  "name": "G_L4_r0.9_rand_s0",
+  "extra": {}
+ },
+ "top1": 79.6,
+ "top5": 96.8,
+ "num_videos": 1000,
+ "ann_file": "/kaggle/tmp/scripts/ucf101_dev1000.txt",
+ "frames_per_block": [
+  16,
+  16,
+  16,
+  15,
+  15,
+  15,
+  15,
+  15,
+  15,
+  15,
+  15,
+  15
+ ],
+ "final_frames": 15,
+ "vision_budget_analytic": 0.9531,
+ "num_frames_input": 16,
+ "views": "1x1",
+ "input_size": 224,
+ "sampling": "uniform (segment centres)",
+ "wise_ft": 0.0,
+ "precision": "fp16 torch.autocast (model fp32, opt_level=O0)",
+ "batch_size": 8,
+ "deterministic": true,
+ "ckpt_sha256": "5890a58aa020886690a7ed4976ea8d6d43de0644e25bc91739995261d70c5e5a",
+ "checkpoint_keys": "resume model: _IncompatibleKeys(missing_keys=['prompt_learner.token_prefix', 'prompt_learner.token_suffix'], unexpected_keys=[])",
+ "model_time_s": 165.8,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130"
+}
